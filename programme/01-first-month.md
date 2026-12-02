@@ -1,262 +1,328 @@
-# First Month Plan
 
-**Mon 2026-12-07 → Sun 2027-01-03 · 4 weeks · Rules in [`00-bible.md`](00-bible.md)**
+# Month 1 — 4-Week Ordered Plan
 
-All four weeks fall inside the Sri Lankan school year-end vacation (Dec 5, 2026 – Jan 3, 2027), before Grade 11 Term 1 opens on **Mon 2027-01-04**. Holiday Rhythm applies throughout Month 1.
+**Mode:** Standard (§11.3, §15.2). If a week collapses, switch to Minimum per §15.2 and carry displaced blocks forward per §2.2.
 
----
+**Duration:** 4 weeks (Weeks 1–4). Assume school vacation: **all days are Holi Day defaults** unless attendance changes. If a day's attendance flips to School Day, apply the attendance-flip rule (§2.2) — that day's technical block rotates to the next available Holi Day; no block is dropped, only re-timed. If no open slot remains without exceeding the two-technical-block daily limit, the displaced block carries to the first available Holi Day of the following week and remains outstanding until completed.
 
-## Month Overview
+**Dates:** Four weeks, approximate. The user supplies the exact start date; treat "Week 1 Day 1" as the first day of Month 1. ISO dates in `programme/tracker.csv` are filled from the actual calendar.
 
-| Week | Dates | Literature (Sat 3h Paper) | CE (Hardware + C) | Math (18.01 Review + 18.06SC) | Quantum (60% Physics / 40% Qiskit) | CP (Fri, 4 Problems) | School Papers (Sun) |
-|---|---|---|---|---|---|---|---|
-| **1** | Dec 7–13 | *Wave* · Nature poems · *VoS* Ch 6–8 | N2T P1 (basic gates) · Beej Ch 1–2 + `gdb` | **18.01 Review:** Differentiation, Integration & Taylor · 18.06 L1–2 + PS1 start | **Phase 1:** 8.04 L1–2 (2-state superposition) · IBM Lesson 1 + `qiskit-aer` | CPH Ch 1–2 · CSES Intro (4) | History |
-| **2** | Dec 14–20 | *Twilight of a Crane* · Conflict poems · *VoS* Ch 9–11 | N2T P1 done + P2 start · Beej Ch 3–4 | **18.01 Review:** Complex exponentials ($e^{i\theta}$) & separable ODEs · 18.06 L3 + PS1 finish | **Phase 1:** 8.04 PSet 1 (finite-state) · IBM Lesson 2 (Bell states in Qiskit) | CPH Ch 3–4 · Sorting/Maps (4) | Mathematics · ICT |
-| **3** | Dec 21–27 | Finish *VoS* · *Prince & Pauper* Ch 1–6 · Society poems | N2T P2 (ALU passing) · Beej Ch 5 (pointers) | 18.06 L4–5 ($A=LU$, $R^n$) + PS2 start | **Phase 2** *(unlocked by 18.01 + 18.06)*: 8.04 L3–4 (wavefunctions/Fourier) · IBM Lesson 3 | CPH Ch 5 · Complete Search (4) | Science · Buddhism |
-| **4** | Dec 28–Jan 3 | *Prince & Pauper* Ch 7–14 · Life & Humour poems · Full mock | N2T P3 (RAM8–PC) · Beej Ch 6–12 (`malloc`) | 18.06 L6 (column/nullspace) + PS2 finish | **Phase 2:** 8.04 L5–6 (operators/wavepacket script) · IBM Lesson 4 (CHSH/teleport) | CPH Ch 6 · Greedy / weak-topic (4) | BAS · Sinhala (I–III) |
+**Literature header notes (read before Week 1):**
+- **No *Prince and the Pauper* (P&P) questions on any Saturday paper in Weeks 1–4.** The P&P midpoint gate (Chapters 16–17) is reached only on **Sunday of Week 4**, after that Saturday's paper. Saturday papers therefore test the poetry groups, previously covered prose/drama, and *Wave*/*Twilight of a Crane* once read.
+- *Wave* (if still unread) is read in **Week 1**; *Twilight of a Crane* (if still unread) is read in **Week 2**. If either has already been read, skip that reading task; its paper-question prerequisite is satisfied.
+- *The Vendor of Sweets* is deferred indefinitely (§7.2).
+- Weekly P&P themes: Week 1 identity, Week 2 disguise, Week 3 power, Week 4 recognition.
 
----
+**Standard weekly technical allocation (§11.3):** CE = 4 blocks (Mon A, Tue B, Fri C, Sun integration); CP = 1.5 (Fri full 2 problems, Sun short 2 problems); Quantum = 1.5 (Thu full, Sat short); Mathematics = 1 (Wed only). Total = 8 blocks. No stream sits in a slot not named in §11.3.
 
-## Week 1 · Dec 7–13 · 18.01 Refresh, Unread Prose, and Toolchain
-
-**Literature across the week:** *Wave* (unread prose) · Nature poems (*To the Nile*, *A Bird Came Down the Walk*, *The Eagle*, *To the Evening Star*) · *The Vendor of Sweets* Ch 6–8 in nightly 15-min reading.
-
-**German Early A1 (all week):** Stem-changing present verbs (*fahren, lesen, sprechen, sehen*) and nominative vs. accusative articles (*der/die/das/ein/kein*) via *Grimm Grammar* (`https://coerll.utexas.edu/dib/`), *mein-deutschbuch.de*, Schubert *Online-Aufgaben A1* (`https://aufgaben.schubert-verlag.de/`: *Verben im Präsens*, *Artikel/Akkusativ*), *Deutsch im Blick* Ch 1 dialogues, and *Dino lernt Deutsch: Café in Berlin* Ch 1–2.
-
-**Monday (Dec 7)**
-1. **School — History:** 1 chapter + source/end questions.
-2. **CE — Digital Hardware:** Verify JDK, `gcc`, `gdb`, Nand2Tetris tools/Web IDE (`https://nand2tetris.github.io/web-ide`), and Logisim Evolution on EndeavourOS; read Nand2Tetris Ch 1; build and pass `.tst` for `Not`, `And`, `Or`, `Xor`, `Mux`, `DMux`.
-3. **German:** *Grimm Grammar* stem-changing verbs + Schubert *Verben im Präsens* drill + 6 hand-written sentences + *Deutsch im Blick* Ch 1 audio shadowing & 3 spoken Q&A.
-4. **English (Syntax):** *Style: Lessons in Clarity and Grace* Lesson 1 (Actions) + Purdue OWL verb check; rewrite 150 words of past writing.
-5. **15-min reading:** *The Vendor of Sweets* Ch 6.
-
-**Tuesday (Dec 8)**
-1. **School — Science:** 1 chapter + textbook exercises.
-2. **CE — Systems C:** Beej Ch 1–2 (`https://beej.us/guide/bgc/`); compile temperature table + prime sieve with `-std=c17 -Wall -Wextra -Werror -g -fsanitize=address,undefined`; step both in `gdb`.
-3. **German:** *mein-deutschbuch.de* nominative articles + Schubert *Artikel* drill + 6 sentences + *Café in Berlin* Ch 1 with audio shadowing.
-4. **French (Sitting 1):** Language Transfer Tracks 1–3 (`https://www.languagetransfer.org`) + *Français interactif* (`https://laits.utexas.edu/fi/`) Chapitre 0 alphabet, accents, nasal vowels, and liaison audio.
-5. **English (Speaking):** Shadow 1 BBC *Tim's Pronunciation Workshop* clip (`https://www.bbc.co.uk/learningenglish/`) + record a 2-min unscripted summary of today's C/Science work; verify uncertain pronunciation in Oxford Learner's Dictionary.
-6. **15-min reading:** *The Vendor of Sweets* Ch 7.
-
-**Wednesday (Dec 9)**
-1. **School — BAS:** Syllabus/class topic study (no fixed chapter quota).
-2. **Mathematics (18.01 Review + 18.06SC):** Work 18.01SC (`https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/`) review problems on chain rule, integration by substitution/parts, and Taylor expansions; then watch 18.06SC (`https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/`) Lectures 1–2 (*Geometry of Linear Equations*, *Elimination*) and start PS1.
-3. **German:** *Grimm Grammar* accusative case (*den/einen*) + Schubert *Akkusativ* drill + 6 sentences + *Deutsch im Blick* Ch 1 dialogue shadowing.
-4. **English (Lexicon):** Select 3 phrases from this week's reading, verify nuance in Oxford Learner's Dictionary, enter source sentence + 2 original sentences each in Lexicon Notebook.
-5. **15-min reading:** *The Vendor of Sweets* Ch 8.
-
-**Thursday (Dec 10)**
-1. **School — Buddhism:** Syllabus/class topic study (no fixed chapter quota).
-2. **Quantum (Phase 1 — Finite-State):** MIT 8.04 (`https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2013/`) Lectures 1–2 (Mach-Zehnder / Stern-Gerlach superposition, 2-state complex amplitudes). Set up Python `venv` with `qiskit` + `qiskit-aer`; complete IBM Learning Course 1 Lesson 1 (`https://learning.quantum.ibm.com/course/basics-of-quantum-information`, *Single Systems*) locally.
-3. **German:** *Café in Berlin* Ch 2 + audio shadowing + 6 written sentences + 3 spoken Q&A.
-4. **English (Speaking):** Shadow 90s clip + record 2-min unscripted explanation of two-state quantum superposition vs. classical coins.
-5. **15-min reading:** Non-school literary prose/non-fiction.
-
-**Friday (Dec 11)**
-1. **School — ICT:** Syllabus/class topic study (no fixed chapter quota).
-2. **Literature re-read:** *Wave* + Nature poems refreshed before Saturday.
-3. **Competitive Programming:** CPH (`https://cses.fi/book/book.pdf`) Ch 1–2 + USACO Bronze Intro (`https://usaco.guide/`); solve **4** CSES Introductory Problems (`https://cses.fi/problemset/`) in `cp/intro/`.
-4. **German:** Easy German (`https://www.youtube.com/@EasyGerman`) 1 A1 clip (shadowing) + week's sentence review aloud.
-5. **15-min reading:** *The Vendor of Sweets*.
-
-**Saturday (Dec 12)**
-1. **O/L Literature Paper (3 hours, closed book, handwritten):** Full baseline paper (*Vendor of Sweets* for Fiction; *Wave* & Nature included).
-2. **Self-mark & rewrite:** Mark yourself same day; rewrite lowest-scoring Paper II essay.
-3. **German:** Review Week 1 grammar tables + Schubert mixed A1 present/accusative drill + 6 sentences.
-4. **French (Sitting 2):** Language Transfer Tracks 4–6 + *Français interactif* Chapitre 1 greetings, silent finals, *vous/tu* dialogues + 4 written exchanges.
-5. **15-min reading:** Non-school book.
-
-**Sunday (Dec 13)**
-1. **School — Sinhala:** Parts I & II syllabus study + Part III 1 chapter.
-2. **Timed School Paper:** **History** → self-mark same day and log score + top 2 error patterns.
-3. **German weekly paragraph:** Write 8–10 sentences on your daily routine using stem-changing verbs and accusative objects; self-check verb position and endings.
-4. **English (Writing Craft):** Write 350–450 words explaining matrix elimination or logic gates clearly without jargon; edit pass with *The Elements of Style*.
-5. **Tracker:** Fill Week 1 row in `programme/tracker.csv` (freeform diary notes only if needed).
-6. **15-min reading:** Nightly reading.
-
-**Week 1 done means:** *Wave* completed · 6 basic gates passing · 2 C programs verified in `gdb` · 18.01 differentiation/integration/Taylor review done + 18.06 L1–2 & PS1 started · 8.04 L1–2 + IBM Lesson 1 running locally · 4 CSES problems committed · History & Lit papers sat and self-marked · French sittings 1–2 done.
+**Self-marking:** All papers are handwritten, closed-book, sat at official duration, and self-marked by the user the same weekend. Scores and the top two error patterns are logged in `programme/tracker.csv`. No AI marking, no AI-generated model papers.
 
 ---
 
-## Week 2 · Dec 14–20 · Complex Calculus Warm-Up, ALU Start, and Unread Drama
+## Month overview
 
-**Literature across the week:** *Twilight of a Crane* (unread drama) · Conflict poems (*War is Kind*, *The Terrorist, He's Watching*, *Farewell to Barn and Stack and Tree*, *Breakfast*) · *The Vendor of Sweets* Ch 9–11 in nightly 15-min reading.
-
-**German Early A1 (all week):** Negation (*nicht* vs. *kein*), W-questions, yes/no inversion, and V2 word order via *Grimm Grammar*, Schubert *Online-Aufgaben A1* (*Negation*, *Satzbau/Fragen*), *Deutsch im Blick* Ch 2, and *Café in Berlin* Ch 3–4.
-
-**Monday (Dec 14)**
-1. **School — History:** Next chapter + questions.
-2. **CE — Digital Hardware:** Finish Nand2Tetris Project 1 (`Not16..DMux8Way`) and build Project 2 `HalfAdder`, `FullAdder`.
-3. **German:** *Grimm Grammar* negation + Schubert *Negation* drill + 6 sentences + *Deutsch im Blick* Ch 2 dialogue shadowing.
-4. **English (Syntax):** *Style* Lesson 2 (Characters) + Purdue OWL clause clarity; rewrite 150 words from History/Lit writing.
-5. **15-min reading:** *The Vendor of Sweets* Ch 9.
-
-**Tuesday (Dec 15)**
-1. **School — Science:** Next chapter + exercises.
-2. **CE — Systems C:** Beej Ch 3–4 (functions, arrays, strings); write `my_strlen`, `my_reverse`, and `stdin` word/line counter compiled with ASan/UBSan; inspect bounds in `gdb`.
-3. **German:** *mein-deutschbuch.de* W-questions & V2 inversion + Schubert *Satzbau* drill + 6 sentences + *Café in Berlin* Ch 3 audio shadowing.
-4. **French (Sitting 3):** Language Transfer Tracks 7–9 + *Français interactif* Chapitre 1 numbers 0–60, days/months, and *être* listening drills.
-5. **English (Speaking):** Shadow BBC *Tim's Pronunciation Workshop* clip + 2-min unscripted summary of *Twilight of a Crane* opening conflict.
-6. **15-min reading:** *The Vendor of Sweets* Ch 10.
-
-**Wednesday (Dec 16)**
-1. **School — BAS:** Syllabus/class study.
-2. **Mathematics (18.01 Review + 18.06SC):** Complete 18.01SC review drills on Euler's formula/complex exponentials ($e^{i\theta}$) and separable first-order ODEs (**unlocks 8.04 wavefunctions next week**); finish 18.06SC PS1, then watch Lecture 3 (*Multiplication & Inverse Matrices*).
-3. **German:** *Café in Berlin* Ch 4 + audio shadowing + 6 translation/original sentences + 3 spoken Q&A.
-4. **English (Lexicon):** 3 contextual entries from reading + 2 original sentences each in Lexicon Notebook.
-5. **15-min reading:** *The Vendor of Sweets* Ch 11.
-
-**Thursday (Dec 17)**
-1. **School — Buddhism:** Syllabus/class study.
-2. **Quantum (Phase 1 — Finite-State):** Work MIT 8.04 finite-state / superposition problems from PSet 1. Complete IBM Learning Course 1 Lesson 2 (*Multiple Systems* — tensor products, CNOT, Bell states) and build all 4 Bell states + histograms in local `qiskit-aer`.
-3. **German:** *Deutsch im Blick* Ch 2 second video/dialogue + Schubert mixed V2 drill + 6 sentences.
-4. **English (Speaking):** Shadow 90s clip + 2-min unscripted recording explaining tensor products vs. classical joint states.
-5. **15-min reading:** Non-school reading.
-
-**Friday (Dec 18)**
-1. **School — ICT:** Syllabus/class study.
-2. **Literature re-read:** *Twilight of a Crane* + Conflict poems refreshed.
-3. **Competitive Programming:** CPH Ch 3–4 (Sorting, Data Structures); solve **4** CSES Sorting & Searching / USACO Bronze problems (or live Codeforces Div 3/4 contest).
-4. **German:** Easy German 1 A1 clip (shadowing) + week's negation/V2 sentences aloud.
-5. **15-min reading:** *The Vendor of Sweets*.
-
-**Saturday (Dec 19)**
-1. **O/L Literature Paper (3 hours, closed book, handwritten):** Full paper (*Twilight of a Crane*, Conflict poetry, *Vendor of Sweets*).
-2. **Self-mark & rewrite:** Mark yourself same day; rewrite lowest-scoring Paper II essay.
-3. **German:** Grammar review + 6 sentences contrasting *nicht* vs. *kein* + *Café in Berlin* Ch 3–4 re-listen.
-4. **French (Sitting 4):** Language Transfer Tracks 10–12 + *Français interactif* Chapitre 2 *avoir*, *un/une/des*, and 5 written *ne…pas* sentences.
-5. **15-min reading:** Non-school reading.
-
-**Sunday (Dec 20)**
-1. **School — Sinhala:** Parts I & II syllabus study + Part III 1 chapter.
-2. **Timed School Papers:** **Mathematics** (Grade 11 paper) + **ICT** → self-mark both same day (if long, shift ICT marking to Monday before History).
-3. **German weekly paragraph:** Write 10 sentences asking/answering preferences using *nicht*/*kein* and V2 inversion; self-check.
-4. **English (Writing Craft):** Write 400 words analyzing the central dramatic sacrifice in *Twilight of a Crane*; edit pass for active verbs and sentence rhythm.
-5. **Tracker:** Fill Week 2 row in `programme/tracker.csv`.
-6. **15-min reading:** Nightly reading.
-
-**Week 2 done means:** *Twilight of a Crane* covered · N2T Project 1 done + adders started · 3 C string/array tools verified in `gdb` · 18.01 complex exponential/ODE review done + 18.06 PS1 & L3 done · Bell states running in Qiskit · 4 CP problems done · Maths, ICT & Lit papers sat and self-marked · French sittings 3–4 done.
+| Week | Lit focus | CE-A (Mon) | CE-B (Tue) | CE-C (Fri) | Sun integration | Math (Wed) | Quantum (Thu / Sat) | CP (Fri / Sun) | School paper (Sun) | German |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | P&P Ch 1–4; Wave (if unread) | N2T Project 1 (Not, And, Or, Xor) | Beej Ch 2–3 (Hello World, variables, functions) | Logisim rebuild of Project 1 components | Understanding: why Project 1's Mux works, with truth table | 18.01SC differentiation | IBM C1 L1 Single Systems / Sat short review | 2 problems CPH complexity-sorting / 2 upsolved | Mathematics | Stage 1 |
+| 2 | P&P Ch 5–8; Twilight (if unread) | N2T Project 1 finish (Mux, DMux, `.tst` pass) | Beej Ch 4–6 (pointers, arrays) | Logisim rebuild continues | Transfer: C program mirroring Project 1 Mux with boolean ops | 18.01SC integration (by parts, substitution) | IBM C1 L2 Multiple Systems / Sat short review | 2 problems sorting-searching / 2 upsolved | Science | Stage 1 |
+| 3 | P&P Ch 9–12 | N2T Project 2 start (HalfAdder, FullAdder) | Beej Ch 7–8 (strings, structs) | Logisim rebuild continues | Logisim `Mux16` from Project 1 passed `.tst` | 18.01SC Taylor series | IBM C1 L3 Circuits / Sat short review | 2 problems / 2 upsolved | History | Stage 2 |
+| 4 | P&P Ch 13–17 (midpoint gate Sun) | N2T Project 2 continues (Add16; ALU extends to Month 2) | Beej Ch 9–10 (file I/O, typedef) | Logisim rebuild continues | Connecting A & B: reconcile ALU control-bit semantics vs Beej bitwise ops | 18.01SC review/consolidation (18.06SC preview only if CE needs it) | IBM C1 L4 Entanglement in Action / Sat short review | 2 problems (or Codeforces round) / 2 upsolved | BAS | Stage 2 |
 
 ---
 
-## Week 3 · Dec 21–27 · ALU, Pointers, and Wave Quantum Mechanics Unlocked
+## Week-by-week day-by-day plan
 
-**Literature across the week:** Finish *The Vendor of Sweets* · Start *The Prince and the Pauper* Ch 1–6 in nightly 15-min reading · Society poems (*Once Upon a Time*, *I Know Why the Caged Bird Sings*, *Richard Cory*, *Big Match, 1983*).
+### Week 1
 
-**German Early A1 (all week):** Modal verbs (*können, müssen, wollen, dürfen, sollen*) + *Satzklammer* (verb bracket) via *Grimm Grammar*, Schubert *Online-Aufgaben A1* (*Modalverben*), *Deutsch im Blick* Ch 3, and *Café in Berlin* Ch 5–6.
+**Literature:** P&P Ch 1–4 nightly (identity, birth, class). *Wave* read this week if still unread. Character notebook: one-line note per chapter for Tom Canty, Edward Tudor, Miles/John/Hugh Canty/Hendon as they appear; 2–3 quotations per chapter with chapter/page ref. Saturday paper tests Nature poetry group + previously covered prose/drama + *Wave* if read. No P&P questions.
 
-**Monday (Dec 21)**
-1. **School — History:** Next chapter + questions.
-2. **CE — Digital Hardware:** Complete Nand2Tetris Project 2 (`Add16`, `Inc16`, `ALU`) passing every test case in `ALU.tst`.
-3. **German:** *Grimm Grammar* modals + Schubert *Modalverben* drill + 6 sentences + *Deutsch im Blick* Ch 3 dialogue shadowing.
-4. **English (Syntax):** *Style* Lesson 3 (Cohesion & Coherence); rewrite 150 words fixing choppy transitions.
-5. **15-min reading:** Finish remaining chapters of *The Vendor of Sweets*.
+**Week 1 completion criteria:**
+- N2T Project 1 gates Not/And/Or/Xor attempted; Mux/DMux started.
+- Beej Ch 2–3 programs compile clean with the §3.2 baseline flags and run under `gdb`.
+- 18.01SC differentiation rules practised on RC-relevant examples.
+- IBM Quantum Course 1 Lesson 1 completed with a local `qiskit-aer` script and 3-sentence interpretation; readiness check attempted.
+- German Stage 1 sitting held every day; 8–10 sentence paragraph by Sunday.
+- French sittings 1–2 completed.
+- English: Style L1 rewrite 150–250 words (Fri); one pronunciation recording (Sat); one 350–500 word Writing Craft piece (Sun); 3 Lexicon entries recorded.
+- Saturday Literature paper sat, self-marked, score + top two error patterns logged.
+- Sunday Mathematics paper sat, self-marked, logged; tracker.csv updated.
 
-**Tuesday (Dec 22)**
-1. **School — Science:** Next chapter + exercises.
-2. **CE — Systems C:** Beej Ch 5 (pointers); implement pointer swap, array-pointer traversal, and `sum_array`; inspect addresses and dereferences in `gdb`.
-3. **German:** *mein-deutschbuch.de* *Satzklammer* word order + 6 sentences + *Café in Berlin* Ch 5 audio shadowing.
-4. **French (Sitting 5):** Language Transfer Tracks 13–15 + *Français interactif* Chapitre 2 regular *-er* verbs + *Tex's French Grammar* drill + 6 written *-er* sentences.
-5. **English (Speaking):** Shadow BBC clip + 2-min unscripted recording walking through how the Hack ALU computes `x+y` vs. `x&y` using control bits.
-6. **15-min reading:** Start *The Prince and the Pauper* Ch 1–2.
+**Mon (Holi Day):**
+1. CE-A — Nand2Tetris Project 1: implement `Not`, `And`, `Or`, `Xor` in the HDL; run supplied `.tst` scripts; explain each gate construction in the notebook.
+2. German — Stage 1 sitting: one grammar unit (stem-changing verbs or nominative/accusative), one Schubert drill, 6 handwritten sentences, dialogue shadowing, 3 spoken Q&A.
+3. 15-min reading — P&P Ch 1–4 (natural stopping point; aim to finish the week's range by Sunday).
 
-**Wednesday (Dec 23)**
-1. **School — BAS:** Syllabus/class study.
-2. **Mathematics (18.06SC):** Watch Lectures 4–5 (*Factorization into A = LU*, *Transposes, Permutations, Spaces $R^n$*); start PS2.
-3. **German:** *Café in Berlin* Ch 6 + audio shadowing + 6 sentences + 3 spoken Q&A.
-4. **English (Lexicon):** 3 contextual entries from reading + 2 original sentences each in Lexicon Notebook.
-5. **15-min reading:** *The Prince and the Pauper* Ch 3.
+**Tue (Holi Day):**
+1. CE-B — Beej Ch 2 (Hello World, compilation, C versions) and Ch 3 (variables, types, operators, boolean ops, control flow): write 2–3 small programs, compile with `-std=c17 -Wall -Wextra -Wpedantic -Werror -g -fsanitize=address,undefined`, step in `gdb`.
+2. German — Stage 1 sitting (as above).
+3. French — sitting 1 (Language Transfer Tracks 1–6; Français interactif Ch 0–1): spoken synthesis, sound/spelling notes, 4 written greeting exchanges.
+4. 15-min reading — P&P.
 
-**Thursday (Dec 24)**
-1. **School — Buddhism:** Syllabus/class study.
-2. **Quantum (Phase 2 — Wavefunctions & Circuits, unlocked by Week 2's 18.01 complex-exponential review + 18.06 matrix multiplication):** Watch MIT 8.04 Lectures 3–4 (wave-particle duality, wavefunctions, Fourier wavepackets) + finish 8.04 PSet 1. Complete IBM Course 1 Lesson 3 (*Quantum Circuits* — X, Y, Z, H, S, T, phase kickback) and verify gate matrix identities in Python/Qiskit.
-3. **German:** Schubert *Modalverben* second exercise set + *Deutsch im Blick* Ch 3 audio shadowing + 6 sentences.
-4. **English (Speaking):** Shadow 90s clip + 2-min unscripted summary of *The Vendor of Sweets* ending.
-5. **15-min reading:** *The Prince and the Pauper* Ch 4.
+**Wed (Holi Day):**
+1. Mathematics — 18.01SC review: differentiation rules, chain rule, implicit differentiation; apply to RC time-constant and divider examples.
+2. German — Stage 1 sitting.
+3. 15-min reading — P&P.
 
-**Friday (Dec 25)**
-1. **School — ICT:** Syllabus/class study.
-2. **Literature re-read:** Society poems + *The Vendor of Sweets* ending refreshed.
-3. **Competitive Programming:** CPH Ch 5 (Complete Search); solve **4** CSES / USACO Bronze complete-search problems.
-4. **German:** Easy German 1 A1 clip (shadowing) + week's modal sentences aloud.
-5. **15-min reading:** *The Prince and the Pauper* Ch 5.
+**Thu (Holi Day):**
+1. Quantum — IBM Quantum Course 1 Lesson 1 (Single Systems): local `qiskit-aer` script mirroring the lesson; 3-sentence interpretation of state, operation, measurement.
+   - Readiness check: manipulate a 2×2 complex matrix (multiply, inverse, eigenvalue) by hand. If this fails, pause Lessons 2+ and spend Weeks 2–4 on the readiness check (complex arithmetic, vectors, 2×2 matrices, inner products) before resuming Core.
+2. German — Stage 1 sitting.
+3. 15-min reading — P&P.
 
-**Saturday (Dec 26)**
-1. **O/L Literature Paper (3 hours, closed book, handwritten):** Full paper (Society poetry & *Vendor of Sweets* Fiction).
-2. **Self-mark & rewrite:** Mark yourself same day; rewrite lowest-scoring Paper II essay.
-3. **German:** Modal verb conjugation spot-check + 6 sentences + *Café in Berlin* Ch 5–6 re-listen.
-4. **French (Sitting 6):** Language Transfer Tracks 16–18 + *Français interactif* Chapitre 2 definite articles (*le/la/l'/les*), gender agreement, and native video comprehension notes.
-5. **15-min reading:** *The Prince and the Pauper* Ch 6.
+**Fri (Holi Day):**
+1. CE-C — Logisim Evolution rebuild of Project 1 components (`Not`, `And`, `Or`, `Xor`, `Mux`, `DMux`) as a second-tool verification layer; save schematic to the portfolio repo.
+2. CP — Friday full sitting: 2 problems from CPH complexity/sorting topics (CSES Introductory Problems), git-tracked `cp/<topic>/<problem>.cpp`, compiled with the §6 flags. (If a workable Codeforces Div. 3/4 round exists, replace with the contest; keep the 2-problem minimum solved/upsolved.)
+3. German — Stage 1 sitting.
+4. English — Syntax: *Style* Lesson 1 (Actions), paired with Purdue OWL mechanics rules matching errors in own drafts; rewrite 150–250 words of prior prose applying the lesson.
+5. 15-min reading — P&P.
 
-**Sunday (Dec 27)**
-1. **School — Sinhala:** Parts I & II syllabus study + Part III 1 chapter.
-2. **Timed School Papers:** **Science** + **Buddhism** → self-mark both same day.
-3. **German weekly paragraph:** Write 10 sentences describing weekend plans and obligations using modals + *Satzklammer*; self-check.
-4. **English (Writing Craft):** Write 400 words comparing generational conflict in *The Vendor of Sweets* with a Society poem; edit pass.
-5. **Tracker:** Fill Week 3 row in `programme/tracker.csv`.
-6. **15-min reading:** Nightly reading.
+**Sat (Saturday):**
+1. O/L Literature paper — 3h, closed book, handwritten: Nature poetry group + previously covered prose/drama + *Wave* if read. After self-marking, rewrite the weakest Paper II essay. No P&P questions.
+2. Quantum — Saturday short block: cumulative review of Lesson 1 + one small notebook exercise (one script + 3-sentence interpretation).
+3. German — review/grammar drill/spoken practice (Week 1 grammar tables + Schubert mixed drill).
+4. French — sitting 2 (Language Transfer Tracks 1–6; Français interactif Ch 0–1): spoken synthesis, sound/spelling notes, 4 written greeting exchanges.
+5. English — Speaking: Tim's Pronunciation Workshop (first feature unit on connected speech); record one unscripted Linux/engineering explanation covering 3 concrete concepts; note 2 phrasing/pronunciation fixes.
+6. 15-min reading — P&P.
 
-**Week 3 done means:** *Vendor of Sweets* finished + *Prince & Pauper* Ch 1–6 read · Hack ALU passing `ALU.tst` · pointer programs verified in `gdb` · 18.06 L4–5 + PS2 started · 8.04 L3–4 + PSet 1 done + IBM Lesson 3 scripted · 4 complete-search CP problems done · Science, Buddhism & Lit papers sat and self-marked · French sittings 5–6 done.
+**Sun (Sunday):**
+1. Timed school paper — Mathematics (Week 1 of the 8-week cycle), official duration, handwritten, closed-book; self-mark same day; log score + top two error patterns. Update `tracker.csv`.
+2. CE integration — Understanding evidence: explain why Project 1's Mux construction works, with a truth table, in the user's own words; file as a portfolio write-up.
+3. Mathematics — short block: 18.01SC problem-set continuation/just-in-time review.
+4. CP — Sunday short sitting: 2 upsolved/review problems from Friday's set.
+5. German — paragraph/grammar consolidation; weekly output: 8–10 sentence paragraph.
+6. English — Writing Craft: one standalone 350–500 word piece, second pass for active verbs, rhythm, transitions.
+7. 15-min reading — P&P.
 
 ---
 
-## Week 4 · Dec 28 – Jan 3 · Memory, Dynamic C, Mock Paper, and French Verdict
+### Week 2
 
-**Literature across the week:** Life & Humour poems (8 poems) · *The Prince and the Pauper* Ch 7–14 in nightly 15-min reading · quick consolidation of *The Bear*, *Nightingale & Rose*, *The Lumber Room*, *The Lahore Attack*.
+**Literature:** P&P Ch 5–8 nightly (disguise, exchange, social position). *Twilight of a Crane* read this week if still unread. Character notebook + 2–3 quotations per chapter. Saturday paper tests Conflict poetry group + prose/drama + *Wave*/*Twilight* (once read). No P&P questions.
 
-**German Early A1 (all week):** Separable-prefix verbs (*aufstehen, anfangen, mitkommen, einkaufen*), imperative, and time prepositions (*am, um, im*) via *Grimm Grammar*, Schubert *Online-Aufgaben A1* (*Trennbare Verben*, *Imperativ*, *Präpositionen*), *Deutsch im Blick* Ch 4, and *Café in Berlin* Ch 7–8.
+**Week 2 completion criteria:**
+- N2T Project 1 complete: all Project 1 `.tst` scripts pass; Mux/DMux verified.
+- Beej Ch 4–6 programs (pointers, arrays) compile clean and run under `gdb`/sanitizers; one leak-free `malloc`/`free` example.
+- 18.01SC integration (by parts, substitution) practised on relevant examples.
+- IBM Quantum Course 1 Lesson 2 completed with script + 3-sentence interpretation (or readiness-check work if Lesson 1 check failed).
+- German Stage 1 daily sittings; 8–10 sentence paragraph.
+- French sittings 3–4 completed.
+- English: Style L2 rewrite; one pronunciation recording; one 350–500 word piece; 3 Lexicon entries.
+- Saturday Literature paper sat, self-marked, logged.
+- Sunday Science paper sat, self-marked, logged; tracker.csv updated.
 
-**Monday (Dec 28)**
-1. **School — History:** Next chapter + questions.
-2. **CE — Digital Hardware:** Nand2Tetris Project 3 (`Bit`, `Register`, `RAM8`, `RAM64`, `RAM512`, `RAM4K`, `RAM16K`, `PC`) passing every `.tst` script.
-3. **German:** *Grimm Grammar* separable verbs + Schubert *Trennbare Verben* drill + 6 sentences + *Deutsch im Blick* Ch 4 dialogue shadowing.
-4. **English (Syntax):** *Style* Lesson 4 (Emphasis); surgically edit a technical explanation paragraph.
-5. **15-min reading:** *The Prince and the Pauper* Ch 7–8.
+**Mon (Holi Day):**
+1. CE-A — Nand2Tetris Project 1 finish: `Mux`, `DMux`, multiway variants; run all supplied Project 1 `.tst` scripts until pass; explain the gate constructions.
+2. German — Stage 1 sitting.
+3. 15-min reading — P&P Ch 5–8.
 
-**Tuesday (Dec 29)**
-1. **School — Science:** Next chapter + exercises.
-2. **CE — Systems C:** Beej Ch 6–12 (structs, dynamic memory, file I/O); build a growable dynamic array (`init`, `push`, `pop`, `free`) + CSV reader checked clean with `-fsanitize=address,undefined` and `valgrind`.
-3. **German:** Separable verbs inside modal *Satzklammer* + 6 sentences + *Café in Berlin* Ch 7 audio shadowing.
-4. **French (Sitting 7):** Language Transfer Tracks 19–21 + *Français interactif* Chapitre 3 adjective placement/agreement, *de* after negation, and 5 written descriptive sentences.
-5. **English (Speaking):** Shadow BBC clip + 2-min unscripted recording explaining stack vs. heap allocation and `free`.
-6. **15-min reading:** *The Prince and the Pauper* Ch 9–10.
+**Tue (Holi Day):**
+1. CE-B — Beej Ch 4 (functions: calls, parameters, prototypes, return values) and Ch 5 (pointers: addresses, dereferencing, `NULL`, pointer parameters): small programs compiled with the baseline flags, inspected in `gdb`.
+2. German — Stage 1 sitting.
+3. French — sitting 3 (Language Transfer Tracks 7–12; Français interactif Ch 1–2): number/date drill, 5 `avoir`/negation sentences.
+4. 15-min reading — P&P.
 
-**Wednesday (Dec 30)**
-1. **School — BAS:** Syllabus/class study.
-2. **Mathematics (18.06SC):** Finish PS2 in full, then watch Lecture 6 (*Column Space and Nullspace*).
-3. **German:** *Grimm Grammar* time prepositions (*am/um/im*) + *Café in Berlin* Ch 8 audio shadowing + 6 sentences.
-4. **English (Lexicon):** 3 contextual entries from reading + 2 original sentences each in Lexicon Notebook.
-5. **15-min reading:** *The Prince and the Pauper* Ch 11–12.
+**Wed (Holi Day):**
+1. Mathematics — 18.01SC: integration by parts and substitution; apply to circuit/energy examples.
+2. German — Stage 1 sitting.
+3. 15-min reading — P&P.
 
-**Thursday (Dec 31)**
-1. **School — Buddhism:** Syllabus/class study.
-2. **Quantum (Phase 2 — Operators & Entanglement):** Watch MIT 8.04 Lectures 5–6 (momentum, operators, expectation values) + write a Python script plotting Gaussian wavepacket dispersion. Complete IBM Course 1 Lesson 4 (*Entanglement in Action* — CHSH game & teleportation in `qiskit-aer`) to finish Course 1.
-3. **German:** *Grimm Grammar* imperative + Schubert *Imperativ* drill + 6 sentences + 3 spoken Q&A.
-4. **English (Speaking):** Shadow 90s clip + 2-min unscripted explanation of the CHSH game without equations.
-5. **15-min reading:** *The Prince and the Pauper* Ch 13.
+**Thu (Holi Day):**
+1. Quantum — IBM Quantum Course 1 Lesson 2 (Multiple Systems): local `qiskit-aer` script + 3-sentence interpretation; or, if the Week 1 readiness check failed, continue readiness-check work (2×2 complex matrices, vectors, inner products) and defer Lesson 2.
+2. German — Stage 1 sitting.
+3. 15-min reading — P&P.
 
-**Friday (Jan 1)**
-1. **School — ICT:** Syllabus/class study.
-2. **Literature re-read:** Life & Humour poems + *Prince and the Pauper* Ch 1–14 key points.
-3. **Competitive Programming:** CPH Ch 6 (Greedy); solve **4** problems targeting greedy + Month 1's weakest topic.
-4. **German:** Easy German 1 A1 clip (shadowing) + week's separable/imperative sentences aloud.
-5. **15-min reading:** *The Prince and the Pauper* Ch 14.
+**Fri (Holi Day):**
+1. CE-C — Logisim Evolution: rebuild Project 1 components (or begin Project 2 component scaffolding) as a second-tool verification layer; save to portfolio repo.
+2. CP — Friday full sitting: 2 problems from CPH sorting/searching topics (CSES Sorting and Searching), git-tracked; or Codeforces Div. 3/4 round if workable.
+3. German — Stage 1 sitting.
+4. English — Syntax: *Style* Lesson 2 (Characters/Actors), Purdue OWL pairing; rewrite 150–250 words.
+5. 15-min reading — P&P.
 
-**Saturday (Jan 2)**
-1. **O/L Literature Paper (3 hours, closed book, handwritten):** Full O/L mock across Poetry, Prose, Drama, and Fiction (*Vendor of Sweets* or *Prince & Pauper* Ch 1–14).
-2. **Self-mark & rewrite:** Mark yourself same day; rewrite lowest-scoring Paper II essay.
-3. **German:** Schubert mixed A1 review (*Präpositionen* + *Trennbare Verben*) + *Café in Berlin* Ch 7–8 re-listen.
-4. **French (Sitting 8):** Language Transfer Tracks 22–24 + *Français interactif* Chapitre 3 synthesis + **6-sentence spoken self-introduction** without notes.
-5. **15-min reading:** Non-school reading.
+**Sat (Saturday):**
+1. O/L Literature paper — 3h, closed book: Conflict poetry group + previously covered prose/drama + *Wave*/*Twilight* if read. Self-mark; rewrite weakest Paper II essay.
+2. Quantum — Saturday short block: cumulative review of Lesson 2 + notebook exercise.
+3. German — review/grammar drill/spoken practice.
+4. French — sitting 4 (Language Transfer Tracks 7–12; Français interactif Ch 1–2): number/date drill, 5 `avoir`/negation sentences.
+5. English — Speaking: Tim's Pronunciation Workshop (next feature unit); one recording; note 2 fixes.
+6. 15-min reading — P&P.
 
-**Sunday (Jan 3) — Month 1 Close & Grade 11 Transition**
-1. **School — Sinhala:** Parts I & II syllabus study + Part III 1 chapter.
-2. **Timed School Papers:** **Business & Accounting Studies** + **Sinhala (Parts I–III)** → self-mark both same day.
-3. **German monthly check:** Write a 12-sentence paragraph covering routines and plans using modals + separable verbs, then speak 3 minutes aloud without notes.
-4. **English (Writing Craft):** Write 450–500 words explaining how Nand2Tetris gates, ALU, and RAM compose into a programmable machine; edit pass.
-5. **French Verdict:** Apply the §6.1 three-point verdict (keep into Term 1 vs. drop and reallocate).
-6. **Month 2 Hardware Unlock:** Since Nand2Tetris Project 2 (ALU) passed, prepare the Month 2 starter electronics list (~Rs. 2,940–3,670 in `00-bible.md` §7.2).
-7. **Transition & Tracker:** Fill Week 4 row in `programme/tracker.csv`. Switch to **School-Term Rhythm** on **Mon 2027-01-04**.
-8. **15-min reading:** Nightly reading.
+**Sun (Sunday):**
+1. Timed school paper — Science, official duration; self-mark; log score + top two error patterns. Update `tracker.csv`.
+2. CE integration — Transfer evidence: write a short C program that mirrors Project 1's Mux using boolean operators; compile clean; explain the connection between the HDL gate and the C expression.
+3. Mathematics — short block: 18.01SC problem-set continuation.
+4. CP — Sunday short sitting: 2 upsolved/review problems from Friday's set.
+5. German — paragraph/grammar consolidation; 8–10 sentence paragraph.
+6. English — Writing Craft: one standalone 350–500 word piece, second pass.
+7. 15-min reading — P&P.
 
-**Week 4 done means:** Project 3 memory chips complete · dynamic array in C verified clean under ASan & `valgrind` · 18.06 L6 + PS2 finished · IBM Course 1 complete + 8.04 L5–6 & wavepacket script working · 16 CP problems across Month 1 · BAS, Sinhala & full Literature mock sat and self-marked · French verdict recorded.
+---
+
+### Week 3
+
+**Literature:** P&P Ch 9–12 nightly (power, vulnerability, justice). Character notebook + 2–3 quotations per chapter. Saturday paper tests Society poetry group + prose/drama + *Wave*/*Twilight*. No P&P questions.
+
+**Week 3 completion criteria:**
+- N2T Project 2 started: HalfAdder and FullAdder implemented and passing `.tst`.
+- Beej Ch 7–8 programs (strings, structs) compile clean; one struct-based mini-program with file read/write prep.
+- 18.01SC Taylor series practised.
+- IBM Quantum Course 1 Lesson 3 completed with script + 3-sentence interpretation (or readiness-check work).
+- German Stage 2 started: modal verbs + Satzklammer, separable prefixes, imperative, time prepositions; 12-sentence paragraph by Sunday.
+- French sittings 5–6 completed.
+- English: Style L3 rewrite; one pronunciation recording; one 350–500 word piece; 3 Lexicon entries.
+- Saturday Literature paper sat, self-marked, logged.
+- Sunday History paper sat, self-marked, logged; tracker.csv updated.
+
+**Mon (Holi Day):**
+1. CE-A — Nand2Tetris Project 2 start: `HalfAdder`, `FullAdder`; run supplied `.tst`; explain carry propagation.
+2. German — Stage 2 sitting: modal verbs + Satzklammer, separable-prefix verbs, imperative, time prepositions; one grammar unit, one Schubert drill, 6 handwritten sentences, shadowing, 3 spoken Q&A.
+3. 15-min reading — P&P Ch 9–12.
+
+**Tue (Holi Day):**
+1. CE-B — Beej Ch 7 (strings: termination, length, copying) and Ch 8 (structs: declaration, initialisation, passing, returning): mini-programs compiled with the baseline flags, inspected in `gdb`.
+2. German — Stage 2 sitting.
+3. French — sitting 5 (Language Transfer Tracks 13–18; Français interactif Ch 2): 6 `-er` sentences, short comprehension notes.
+4. 15-min reading — P&P.
+
+**Wed (Holi Day):**
+1. Mathematics — 18.01SC: Taylor series (expansion, radius, application to small-signal/RC approximations).
+2. German — Stage 2 sitting.
+3. 15-min reading — P&P.
+
+**Thu (Holi Day):**
+1. Quantum — IBM Quantum Course 1 Lesson 3 (Quantum Circuits): local `qiskit-aer` script + 3-sentence interpretation; or readiness-check work if still needed.
+2. German — Stage 2 sitting.
+3. 15-min reading — P&P.
+
+**Fri (Holi Day):**
+1. CE-C — Logisim Evolution: rebuild Project 1/2 components (or `Add16` scaffolding) as second-tool verification; save to portfolio repo.
+2. CP — Friday full sitting: 2 problems (CSES Introductory/Sorting and Searching or CPH Ch 1–2); git-tracked; or Codeforces round if workable.
+3. German — Stage 2 sitting.
+4. English — Syntax: *Style* Lesson 3 (Cohesion/Coherence), Purdue OWL pairing; rewrite 150–250 words.
+5. 15-min reading — P&P.
+
+**Sat (Saturday):**
+1. O/L Literature paper — 3h, closed book: Society poetry group + previously covered prose/drama + *Wave*/*Twilight*. Self-mark; rewrite weakest Paper II essay.
+2. Quantum — Saturday short block: cumulative review of Lesson 3 + notebook exercise.
+3. German — review/grammar drill/spoken practice (Stage 2 grammar tables + Schubert drill).
+4. French — sitting 6 (Language Transfer Tracks 13–18; Français interactif Ch 2): 6 `-er` sentences, comprehension notes.
+5. English — Speaking: Tim's Pronunciation Workshop (next feature unit); one recording; note 2 fixes.
+6. 15-min reading — P&P.
+
+**Sun (Sunday):**
+1. Timed school paper — History, official duration; self-mark; log score + top two error patterns. Update `tracker.csv`.
+2. CE integration — Logisim implementation: `Mux16` built from Project 1 primitives, supplied `.tst` passing; screenshot/capture filed in portfolio.
+3. Mathematics — short block: 18.01SC problem-set continuation.
+4. CP — Sunday short sitting: 2 upsolved/review problems from Friday's set.
+5. German — paragraph/grammar consolidation; 12-sentence paragraph.
+6. English — Writing Craft: one standalone 350–500 word piece, second pass.
+7. 15-min reading — P&P.
+
+---
+
+### Week 4
+
+**Literature:** P&P Ch 13–17 nightly (recognition, identity, midpoint reversal). Midpoint gate reached **Sunday** (after Saturday's paper). Character notebook + 2–3 quotations per chapter. Saturday paper tests Life poetry group + prose/drama + *Wave*/*Twilight*. **No P&P questions** — midpoint gate not yet reached at Saturday.
+
+**Week 4 completion criteria:**
+- N2T Project 2 advanced: `Add16` implemented; ALU may extend into Month 2 (do not force completion).
+- Beej Ch 9–10 programs (file I/O, typedef) compile clean; one multi-file or file-read/write program with `Makefile`.
+- 18.01SC review/consolidation complete; 18.06SC preview only if CE work needs it.
+- IBM Quantum Course 1 Lesson 4 completed with script + 3-sentence interpretation (or readiness-check work).
+- German Stage 2: 12-sentence paragraph + unscripted monologue answering 5 self-written prompts by Sunday.
+- French sittings 7–8 completed; end-of-trial verdict recorded Sunday using the three-criterion rule.
+- English: Style L4 rewrite; one pronunciation recording; one 350–500 word piece; 3 Lexicon entries.
+- Saturday Literature paper sat, self-marked, logged.
+- Sunday BAS paper sat, self-marked, logged; tracker.csv updated with French verdict.
+
+**Mon (Holi Day):**
+1. CE-A — Nand2Tetris Project 2 continues: `Add16`; run supplied `.tst`; explain ALU control bits. ALU may extend into Month 2 — do not force completion.
+2. German — Stage 2 sitting.
+3. 15-min reading — P&P Ch 13–17.
+
+**Tue (Holi Day):**
+1. CE-B — Beej Ch 9 (file I/O: `FILE*`, text/binary read/write, EOF) and Ch 10 (`typedef`): programs compiled with the baseline flags; one `Makefile` project with separate compilation.
+2. German — Stage 2 sitting.
+3. French — sitting 7 (Language Transfer Tracks 19–24; Français interactif Ch 3): 5 descriptive sentences, spoken self-introduction prep.
+4. 15-min reading — P&P.
+
+**Wed (Holi Day):**
+1. Mathematics — 18.01SC review/consolidation (derivatives, integration, Taylor); 18.06SC preview only if CE work needs it (e.g., for the Quantum readiness check). Do not launch 18.02 or 18.03.
+2. German — Stage 2 sitting.
+3. 15-min reading — P&P.
+
+**Thu (Holi Day):**
+1. Quantum — IBM Quantum Course 1 Lesson 4 (Entanglement in Action): local `qiskit-aer` script + 3-sentence interpretation; or readiness-check work if still needed.
+2. German — Stage 2 sitting.
+3. 15-min reading — P&P.
+
+**Fri (Holi Day):**
+1. CE-C — Logisim Evolution: rebuild Project 1/2 components (or `Add16`/ALU scaffolding) as second-tool verification; save to portfolio repo.
+2. CP — Friday full sitting: 2 problems (CSES or CPH); or a workable Codeforces Div. 3/4 round (keep 2-problem minimum solved/upsolved).
+3. German — Stage 2 sitting.
+4. English — Syntax: *Style* Lesson 4 (Emphasis/Concision), Purdue OWL pairing; rewrite 150–250 words.
+5. 15-min reading — P&P.
+
+**Sat (Saturday):**
+1. O/L Literature paper — 3h, closed book: Life poetry group + previously covered prose/drama + *Wave*/*Twilight*. Self-mark; rewrite weakest Paper II essay. **No P&P questions** (midpoint gate reached Sunday).
+2. Quantum — Saturday short block: cumulative review of Lesson 4 + notebook exercise.
+3. German — review/grammar drill/spoken practice (Stage 2).
+4. French — sitting 8 (Language Transfer Tracks 19–24; Français interactif Ch 3): 5 descriptive sentences + 6-sentence spoken self-introduction without notes.
+5. English — Speaking: Tim's Pronunciation Workshop (next feature unit); one recording; note 2 fixes.
+6. 15-min reading — P&P.
+
+**Sun (Sunday):**
+1. Timed school paper — BAS, official duration; self-mark; log score + top two error patterns. Update `tracker.csv`.
+2. CE integration — Connecting A and B: reconcile ALU control-bit semantics between the Nand2Tetris spec and Beej Ch 2–6 bitwise operators; write a short note in the portfolio.
+3. Mathematics — short block: 18.01SC problem-set continuation.
+4. CP — Sunday short sitting: 2 upsolved/review problems from Friday's set.
+5. German — paragraph/grammar consolidation; weekly output: 12-sentence paragraph + unscripted monologue answering 5 self-written prompts.
+6. English — Writing Craft: one standalone 350–500 word piece, second pass.
+7. French end-of-trial verdict: record in `tracker.csv` using the three-criterion rule (German did not slip; sittings started willingly; Tracks 1–24 recallable aloud). Retain only if all three hold; continuation at one sitting/week after Month 1 is the user's choice, not automatic.
+8. 15-min reading — P&P (midpoint gate reached; P&P may now appear in future papers).
+
+---
+
+## Month 1 completion summary
+
+At the end of Month 1 the following should be true:
+
+- **CE-A:** Nand2Tetris Project 1 complete (all `.tst` pass); Project 2 in progress (HalfAdder, FullAdder, Add16 attempted; ALU may extend into Month 2). Logisim rebuild of Project 1/2 components saved to the portfolio repo.
+- **CE-B:** Beej Ch 2–10 attempted with concrete programs; at least one program per chapter compiles clean under the §3.2 baseline flags and runs under `gdb`; one `Makefile` multi-file or file I/O project.
+- **CE-C/integration:** four Sunday integration outputs filed (Understanding, Transfer, Logisim `Mux16`, ALU control-bit reconciliation).
+- **Mathematics:** 18.01SC review (differentiation, integration, Taylor) complete; 18.06SC preview only if CE work required it; 18.02/18.03 not launched.
+- **Quantum:** IBM Quantum Course 1 Lessons 1–4 completed with local `qiskit-aer` scripts and 3-sentence interpretations, OR the readiness check completed and Lessons 1–N completed with the remainder carried forward; no MIT 8.04 physics in Month 1.
+- **CP:** 8 Friday problems + 8 Sunday upsolved/review problems attempted (16 total) from CPH Ch 1–2 topics, git-tracked; optional Codeforces round substituted where workable.
+- **School:** 4 timed papers sat and self-marked (Mathematics, Science, History, BAS) with scores and top two error patterns logged.
+- **Literature:** P&P Ch 1–17 read; character notebook and quotation collection maintained; 4 Saturday Literature papers sat and self-marked; Wave/Twilight read if previously unread; midpoint gate reached.
+- **German:** Stage 1 (Weeks 1–2) and Stage 2 (Weeks 3–4) completed with daily sittings; weekly paragraphs produced; Stage 2 monologue attempted.
+- **French:** 8 trial sittings completed; end-of-trial verdict recorded Sunday Week 4 per the three-criterion rule.
+- **English:** 4 Friday Syntax sessions (Style L1–4), 4 Saturday Speaking sessions, 4 Sunday Writing Craft pieces (350–500 words), 12 Lexicon entries recorded.
+- **Reading:** 15-min nightly reading maintained across all 28 days.
+- **Tracker:** `programme/tracker.csv` updated each Sunday with one row per active stream.
+
+---
+
+## Tracker rows (fill each Sunday)
+
+Streams to be filled in `programme/tracker.csv` each Sunday: `LIT`, `ENG`, `DE`, `FR`, `CE`, `CP`, `Q`, `MATH`, `SCHOOL`.
+
+Schema (§10.4):
+
+```csv
+week,dates,stream,output,status,paper_score,error_pattern_1,error_pattern_2,notes
+```
+
+- `week`: 1–4.
+- `dates`: ISO range `YYYY-MM-DD..YYYY-MM-DD` for that week.
+- `stream`: one of `LIT`, `ENG`, `DE`, `FR`, `CE`, `CP`, `Q`, `MATH`, `SCHOOL`.
+- `output`: concrete units completed (e.g., `N2T P1 .tst pass; Beej Ch 2-3; IBM C1 L1 script`).
+- `status`: `done`, `partial`, `paused`, or `dropped`.
+- `paper_score`: self-marked score/total for that week's paper (Literature on Saturday, school subject on Sunday), or blank if no paper.
+- `error_pattern_1` / `error_pattern_2`: primary/secondary recurring error patterns from papers.
+- `notes`: brief observation, capacity mode, or hardware-fund note (e.g., `Standard mode; French verdict pending`).
+
+One row per active stream per week. Streams paused or dropped that week are still recorded with `status: paused` or `status: dropped` and a brief note.
+
+---
+
+Month 1 ready for approval audit.
