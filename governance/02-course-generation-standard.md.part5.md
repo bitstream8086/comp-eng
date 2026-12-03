@@ -1,6 +1,6 @@
 # Course-generation standard — Part 5: Generator directive
 
-**Status:** Draft — awaiting programme-owner approval.  
+**Status:** Approved 2026-12-03 after programme-owner review and application of the specified cross-reference and operational refinements.  
 **Depends on:** Approved academic framework; approved curriculum architecture; approved Parts 1–4 of the course-generation standard.  
 **Scope:** The reusable instruction block governing AI-assisted course generation. This directive is placed here in the governance standard and is pasted once at the opening of each future course-generation task. It is not copied into individual course specifications or reproduced in the course templates. Only §10.1 is pasted into a course-generation task; §§10.2–10.3 are governance documentation about placement, dependencies and operation, and are not part of the pasted block.
 
@@ -157,4 +157,4 @@ The directive requires the agent to identify its role and authority, follow the 
 
 The five QA audits remain an explicit dependency on their approved definitions. If those definitions are not supplied or locatable for a task, the directive requires **NEEDS REVIEW** rather than an invented audit set or an unsupported claim of compliance. Part 6 must therefore be completed and its approved audit definitions supplied with the governing materials before a course-generation task can produce an **APPROVED** course. Until then, any audit whose definition is unavailable remains **NEEDS REVIEW**, which prevents approval. Other course-specific facts—such as the course's purpose, level, prerequisites, exact scope, available equipment and current external requirements—must come from approved programme records, verified sources or the commissioning brief. The agent must not guess them; unresolved facts must be recorded and referred for a decision before the affected stage is treated as complete. The current curriculum architecture §2.4 lists course metadata; it does not define a seven-state lifecycle taxonomy. Any such taxonomy and its transitions must be supplied by a later approved governance rule rather than inferred here.
 
-**Approval gate:** This part-five document remains a draft until the programme owner explicitly approves it. Do not proceed to Sub-prompt 3.6 before approval.
+**Approval:** This part-five document is approved on 2026-12-03 after programme-owner review and application of the specified refinements. The hard dependency on Part 6's five QA audit definitions remains: no course-generation task may produce an **APPROVED** course until those definitions are approved and supplied with the governing materials.
