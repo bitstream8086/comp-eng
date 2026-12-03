@@ -277,7 +277,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Stream affiliation:** `Q`.
 - **Requirement classification:** Required.
 - **Graduate capabilities served:** GC-01, GC-03, GC-09, GC-12 — Mathematical reasoning; Programming and software construction; Experimentation and measurement; Independent investigation.
-- **Knowledge areas covered:** CSC-03; MTH-05 (MTH-05.7); MTH-07 (MTH-07.1, MTH-07.2, MTH-07.3, MTH-07.4, MTH-07.5, MTH-07.6, MTH-07.7); MTH-10 (MTH-10.5); PHY-05 (PHY-05.4, PHY-05.5).
+- **Knowledge areas covered:** CSC-03 (CSC-03.1, CSC-03.7 applied to quantum algorithms); MTH-05 (MTH-05.7); MTH-07 (MTH-07.1, MTH-07.3, MTH-07.4, MTH-07.7 applied to measurement and sampling); MTH-10 (MTH-10.5); PHY-05 (PHY-05.4, PHY-05.5).
 - **Prerequisites:** `CSC-201`, `MTH-202`, `MTH-203`, `PHY-202`.
 - **Corequisites:** None.
 - **Scope:** Applies quantum-state mathematics to circuits, algorithms, simulator and cloud execution, sampling and noise analysis, and introductory error-correction concepts.
