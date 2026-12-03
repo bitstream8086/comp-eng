@@ -61,7 +61,7 @@ degree.
 | 1b | Curriculum architecture + generation standard | approve |
 | 2 | Five canonical templates: course, unit, laboratory, project and assessment | **approved 2026-12-03 — Prompt 5** |
 | 3 | Knowledge architecture: eight-domain topic dependency graph | **Approved 2026-12-03 — Prompt 6** |
-| 4 | Course catalogue: named and coded courses mapped to the knowledge graph | **Prompt 7 in progress** |
+| 4 | Course catalogue: named and coded courses mapped to the knowledge graph | **Prompt 7 draft — awaiting approval** |
 | 5 | Prerequisite graph: validate course dependencies and external prerequisites | Prompt 8 — not started |
 | 6 | Course specifications and learning materials | not started |
 | 7 | Degree plan and programme audit | later prompts |
@@ -115,7 +115,8 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `templates/laboratory-template.md` | **Approved 2026-12-03 — Prompt 5.** Laboratory/experimental activity, safety, procedure, data, uncertainty and self-check. |
 | `templates/project-template.md` | **Approved 2026-12-03 — Prompt 5.** Requirements-led design/project brief, verification, deliverables and performance-band rubric. |
 | `templates/assessment-template.md` | **Approved 2026-12-03 — Prompt 5.** Outcome-mapped task, marks, answer/self-check, reproducibility and coverage. |
-| `degree/knowledge-architecture.md` | **Approved 2026-12-03 — Prompt 6.** Eight-domain knowledge graph: 52 areas, 277 subtopic nodes and 678 direct dependency edges; includes the recorded starting-level baseline. No courses or semesters assigned. |
+| `degree/knowledge-architecture.md` | **Approved 2026-12-03 — Prompt 6.** Eight-domain knowledge graph: 52 areas, 277 subtopic nodes and 678 direct dependency edges; includes the recorded starting-level baseline. |
+| `degree/course-catalogue.md` | **Draft — Prompt 7**, awaiting approval. 42 uniquely coded courses; all 52 knowledge areas mapped; course prerequisites and stream requirements listed. No semesters, credits or MIT prerequisite checks assigned. |
 | `governance/02-course-generation-standard.md` | **Assembled and approved 2026-12-03.** Complete course-generation standard, §§1–13, concatenating approved Parts 1–6. | 
 | `governance/02-course-generation-standard.md.part1.md` | **Approved 2026-12-03 — Sub-prompt 3.1.** Nine-stage workflow and fourteen-section course specification structure, with Appendix 1A consistency mapping. |
 | `governance/02-course-generation-standard.md.part2.md` | **Approved 2026-12-03 — Sub-prompt 3.2.** §3 Scholar course structure and §4 unit assessment structure. |
@@ -123,9 +124,9 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/02-course-generation-standard.md.part4.md` | **Approved 2026-12-03 — Sub-prompt 3.4.** §7 mathematical standards, §8 programming standards and §9 laboratory/practical-work standards. |
 | `governance/02-course-generation-standard.md.part5.md` | **Approved 2026-12-03 — Sub-prompt 3.5.** §10 Generator Directive, aligned with the approved lifecycle and versioning architecture. |
 | `governance/02-course-generation-standard.md.part6.md` | **Approved 2026-12-03 — Sub-prompt 3.6.** §§11–13 CG rules, five QA audits, course readiness and semantic versioning. |
-| Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
+| Prerequisite graph, degree plan, course specifications | **Do not exist yet.** Prompt 8 is next and is gated on approval of the Prompt 7 catalogue. |
 
-The academic framework, curriculum architecture, four-stream architecture and Prompt 6 knowledge architecture are approved. All six parts of the course-generation standard (§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`. All five canonical Prompt 5 templates were approved by the programme owner on 2026-12-03. Prompt 7's course catalogue is now being produced from the approved knowledge graph. Individual source-part files remain retained as reviewable records.
+The academic framework, curriculum architecture, four-stream architecture and Prompt 6 knowledge architecture are approved. All six parts of the course-generation standard (§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`. All five canonical Prompt 5 templates were approved by the programme owner on 2026-12-03. Prompt 7's 42-course catalogue is drafted and awaiting programme-owner approval. Individual source-part files remain retained as reviewable records.
 
 ---
 
@@ -150,7 +151,8 @@ templates/                         canonical output structures — Prompt 5 appr
   project-template.md              design/project brief and rubric
   assessment-template.md           assessment instrument and self-check record
 degree/                            knowledge architecture and later degree-level planning records
-  knowledge-architecture.md        eight-domain topic dependency graph — Prompt 6 draft
+  knowledge-architecture.md        eight-domain topic dependency graph — Prompt 6 approved
+  course-catalogue.md               42-course catalogue — Prompt 7 draft, approval pending
 programme/                         the operative instructions and current outputs
   prompt-latest.md                 what is being built: degree / Scholar / full
   prompt-recent.md                 quality bar, defect list, approval gate, dates
