@@ -1,6 +1,6 @@
 # Laboratory and experimental-work template
 
-**Template status:** Draft — awaiting programme-owner approval.  
+**Template status:** Approved 2026-12-03 — Prompt 5; programme-owner approval recorded.  
 **Template revision:** 1.0.0  
 **Governing authority:** governance/01-curriculum-architecture.md §8, especially §8.2; governance/02-course-generation-standard.md §§5, 7–9 and 11–13.  
 **Use:** One record per laboratory or experimental activity. Attach it to a course and, where applicable, a learning unit/session and assessment. A simulation is not physical measurement.
