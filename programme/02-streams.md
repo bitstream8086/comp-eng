@@ -1,6 +1,6 @@
 # Four-stream architecture
 
-**Status:** Draft — awaiting programme-owner approval.  
+**Status:** Approved 2026-12-03 by programme-owner review.  
 **Authority:** governance/00-academic-framework.md and the approved governance/02-course-generation-standard.md.  
 **Scope:** Defines the four management streams, their approved capabilities and outcomes, progression logic, evidence of competence and review criteria. It does not establish courses, a timetable, a weekly schedule or a prerequisite graph.
 
