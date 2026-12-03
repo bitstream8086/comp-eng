@@ -10,8 +10,8 @@ Every capability and domain statement below uses measurable verbs: derive, imple
 
 ## 1. Programme identity
 
-- **four stages**, organised as four stages rather than eight fixed semesters.
-- **Degree-level**: the knowledge, depth and assessment standards of a four-year engineering degree, not a topic list or a hobby curriculum.
+- **Four academic stages**, organised by prerequisite progression rather than eight fixed semesters.
+- **Degree-level**: the knowledge, depth and assessment standards expected of a full undergraduate engineering degree, not a topic list or a hobby curriculum.
 - **Self-directed**: the programme is studied independently. There is no lecturer, no cohort and no timetable imposed from outside.
 - **MIT OCW Scholar-inspired presentation**: each subject is a self-contained package — prerequisites stated, outcomes measurable, units sequenced, resources identified, assessment defined — so it can be studied without a lecturer.
 - **Not accredited**: this does not confer a bachelor's degree and makes no claim to one. A formal degree is a later, separate step (`sources/programme-brief.md` A4).
@@ -161,7 +161,7 @@ The programme owner has confirmed the following:
 
 1. **Quantum's standing:** Q remains a supporting specialisation throughout the programme. Its mathematical, computational and physical depth may increase in Stages 3 and 4 as prerequisites permit, but it does not become equal in overall priority or standing to CE. The approximately 60/40 hardware-to-software emphasis remains an internal design target; it does not create a second major or a separate degree.
 2. **NOI objective:** CP should make its first NOI attempt in the first suitable annual cycle for which the learner is eligible and prepared. It should continue attempting in subsequent suitable annual cycles while eligible. This is a recurring aspiration, not a guaranteed qualification or a fixed Stage 2 milestone.
-3. **Eligibility verification:** Current NOI eligibility, age/grade conditions, registration and dates must be verified from the responsible official organiser before each cycle. Do not assume eligibility from the programme's four-year stages.
+3. **Eligibility verification:** Current NOI eligibility, age/grade conditions, registration and dates must be verified from the responsible official organiser before each cycle. Do not assume eligibility from the programme's four academic stages.
 
 ### 8.2 Deferred to later architecture
 
