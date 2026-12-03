@@ -1,6 +1,6 @@
 # Learning unit template
 
-**Template status:** Draft — awaiting programme-owner approval.  
+**Template status:** Approved 2026-12-03 — Prompt 5; programme-owner approval recorded.  
 **Template revision:** 1.0.0  
 **Governing authority:** governance/02-course-generation-standard.md, especially §§3–4; governance/01-curriculum-architecture.md.  
 **Use:** One record per learning unit. The unit is a coherent component of one course, not a calendar week, term, course stage or additional course. Replace every bracketed instruction. Use the exact course identifiers and Version and status value from the parent course.
