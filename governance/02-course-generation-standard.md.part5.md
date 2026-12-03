@@ -2,7 +2,7 @@
 
 **Status:** Draft — awaiting programme-owner approval.  
 **Depends on:** Approved academic framework; approved curriculum architecture; approved Parts 1–4 of the course-generation standard.  
-**Scope:** The reusable instruction block governing AI-assisted course generation. This directive is placed here in the governance standard and is pasted once at the opening of each future course-generation task. It is not copied into individual course specifications or reproduced in the course templates.
+**Scope:** The reusable instruction block governing AI-assisted course generation. This directive is placed here in the governance standard and is pasted once at the opening of each future course-generation task. It is not copied into individual course specifications or reproduced in the course templates. Only §10.1 is pasted into a course-generation task; §§10.2–10.3 are governance documentation about placement, dependencies and operation, and are not part of the pasted block.
 
 ---
 
@@ -11,6 +11,8 @@
 The following block is the operative instruction to the AI agent. It is written to be pasted once at the beginning of a course-generation task. A course specification may reference the governing standard, but must not reproduce this directive.
 
 ### 10.1 Reusable instruction block
+
+This directive is subordinate to the academic framework and curriculum architecture. Where it conflicts with either, those documents govern and the conflict must be recorded.
 
 **ROLE AND MISSION**
 
@@ -25,7 +27,7 @@ Apply the latest approved documents in this order:
 1. **Academic framework — governance/00-academic-framework.md.** This is the highest internal academic authority. It establishes the programme's purpose, graduate capabilities, domains, stages and five governing principles.
 2. **Curriculum architecture — governance/01-curriculum-architecture.md.** This governs course identity, codes, levels, classification, prerequisites, workload, relationships, and laboratory and project expectations.
 3. **Course-generation standard — governance/02-course-generation-standard.md, all approved parts.** This governs the generation workflow, course specification, Scholar structure, assessment, depth and domain-specific drafting rules, including this directive.
-4. **Approved programme decisions and progression records.** Use the current approved degree plan, prerequisite graph, curriculum map and recorded programme-owner decisions where they exist. They must conform to items 1–3.
+4. **Approved programme decisions and progression records.** Use the current approved degree plan, prerequisite graph, curriculum map and recorded programme-owner decisions where they exist. They must conform to items 1–3. If a referenced approved document does not yet exist for a task, record that dependency explicitly and mark any audit that depends on it NEEDS REVIEW; do not fabricate a substitute.
 5. **Approved course and unit templates and any approved laboratory, project or assessment templates.** Use the current templates as mandatory output structures. A template may organise requirements but may not weaken or override a higher-level rule.
 6. **The course-specific commissioning brief.** It defines the course to be developed and any task-specific constraints. It cannot waive a governing requirement or silently change an approved programme decision.
 
@@ -43,7 +45,7 @@ Instruction is adequate only when the material itself supplies the explanations 
 
 Feedback is adequate only when the learner can independently determine what is correct, what is incorrect or incomplete, why the difference matters, and what a sound response or correction requires. For determinate problems, provide solutions with sufficient reasoning and intermediate steps, not merely final answers. For programming, provide reproducible tests, expected behaviour and enough diagnostic information to investigate failure. For open-ended work, provide explicit criteria and performance descriptors. For practical work, provide checkable evidence requirements, result interpretation guidance and applicable limitations. Feedback must be available within the course materials and must not depend on an instructor, unavailable external grader or AI marking.
 
-The preferred resource balance is approximately 60% video and 40% text where suitable, high-quality free materials make that practical. This is a non-punitive preference, not a quota. Academic quality, accessibility, accuracy and the suitability of the resource take priority; explain a material deviation.
+The preferred resource balance is approximately 60% video and 40% text where suitable, high-quality free materials make that practical. This is a non-punitive preference, not a quota. Academic quality, accessibility, accuracy and the suitability of the resource take priority; explain a material deviation in the Resources section (§2.11) and record it in the Quality control section (§2.14).
 
 **REQUIRED GENERATION WORKFLOW**
 
@@ -59,7 +61,7 @@ Follow the nine stages in Part 1, §1, in their approved order. The stages are:
 8. **Academic validation** — check correctness, coherence, reproducibility, safety, sources and compliance.
 9. **Approval and publication** — prepare the final version and validation record for a separate programme-owner decision.
 
-The detailed inputs, outputs and completion conditions in Part 1, §1, govern each stage. No stage may be skipped, merged to conceal missing work, or declared complete before its required output and completion condition exist. Do not proceed to a dependent stage while a material defect remains unresolved. When a revision affects an earlier decision, return to the earliest affected stage and update all dependent outputs.
+The detailed inputs, outputs and completion conditions in Part 1, §1, govern each stage. No stage may be skipped, merged to conceal missing work, or declared complete before its required output and completion condition exist. Do not proceed to a dependent stage while a material defect remains unresolved. If a stage produces an irresolvable defect, or if the programme owner cancels the course during generation, stop, record the current state and the reason, and do not proceed to a dependent stage. Do not continue on the assumption the defect will be fixed later. When a revision affects an earlier decision, return to the earliest affected stage and update all dependent outputs.
 
 **ACADEMIC AND CURRICULUM REQUIREMENTS**
 
@@ -135,7 +137,7 @@ A course with a **FAIL** or **NEEDS REVIEW** result is not ready for approval. D
 
 **STATUS AND APPROVAL**
 
-Generation, validation, academic review, approval and activation are separate states. Your output is a draft unless and until the programme owner explicitly approves the identified version after academic review. Generating every required file, completing the nine stages or recording audit results does not itself confer approval.
+Generation, validation, academic review, approval and activation are separate states. Use only lifecycle statuses and transition rules expressly defined by the latest approved governance documents. Do not infer or invent additional status names or transitions, and do not confuse course lifecycle status with requirement status (Required, Elective or Optional). If a required lifecycle state or transition is not defined in the supplied approved materials, record the missing authority and mark the affected status audit NEEDS REVIEW. Your output is a draft unless and until the programme owner explicitly approves the identified version after academic review. Generating every required file, completing the nine stages or recording audit results does not itself confer approval.
 
 Never label a course **APPROVED** or **ACTIVE** on your own authority. Do not change the status field to imply approval. **APPROVED** requires an explicit programme-owner decision after review of the specified version. **ACTIVE** requires a separate authorised decision that the approved course is adopted for use in the programme. Until those decisions are recorded, retain the correct draft or review status and state what remains outstanding.
 
@@ -147,12 +149,12 @@ When requirements compete, prioritise **correctness, depth, coherence and comple
 
 ### 10.2 Placement and reuse rule
 
-This directive belongs in the governance standard. For each future course-generation task, paste the complete directive once at the opening of that task, followed by the course-specific commissioning brief and the approved governing materials/templates required for the task. Do not paste the directive into the course homepage, course specification, unit records, session materials, laboratory/project documents or course templates. Those documents may cite Part 5, §10 as their governing instruction but must not duplicate its text.
+This directive belongs in the governance standard. For each future course-generation task, paste §10.1 only, once at the opening of that task, followed by the course-specific commissioning brief and the approved governing materials/templates required for the task. Do not paste the directive into the course homepage, course specification, unit records, session materials, laboratory/project documents or course templates. Those documents may cite Part 5, §10 as their governing instruction but must not duplicate its text.
 
-### 10.3 Self-check before use
+### 10.3 Operational Notes and Dependencies
 
 The directive requires the agent to identify its role and authority, follow the workflow in order, use the approved course structure, teach for independent study, apply assessment and depth rules, respect relevant mathematical/programming/practical standards, verify sources and results, produce consistent outputs, record QA evidence, and preserve the separation between generation and approval.
 
-The five QA audits remain an explicit dependency on their approved definitions. If those definitions are not supplied or locatable for a task, the directive requires **NEEDS REVIEW** rather than an invented audit set or an unsupported claim of compliance. Other course-specific facts—such as the course's purpose, level, prerequisites, exact scope, available equipment and current external requirements—must come from approved programme records, verified sources or the commissioning brief. The agent must not guess them; unresolved facts must be recorded and referred for a decision before the affected stage is treated as complete.
+The five QA audits remain an explicit dependency on their approved definitions. If those definitions are not supplied or locatable for a task, the directive requires **NEEDS REVIEW** rather than an invented audit set or an unsupported claim of compliance. Part 6 must therefore be completed and its approved audit definitions supplied with the governing materials before a course-generation task can produce an **APPROVED** course. Until then, any audit whose definition is unavailable remains **NEEDS REVIEW**, which prevents approval. Other course-specific facts—such as the course's purpose, level, prerequisites, exact scope, available equipment and current external requirements—must come from approved programme records, verified sources or the commissioning brief. The agent must not guess them; unresolved facts must be recorded and referred for a decision before the affected stage is treated as complete. The current curriculum architecture §2.4 lists course metadata; it does not define a seven-state lifecycle taxonomy. Any such taxonomy and its transitions must be supplied by a later approved governance rule rather than inferred here.
 
 **Approval gate:** This part-five document remains a draft until the programme owner explicitly approves it. Do not proceed to Sub-prompt 3.6 before approval.
