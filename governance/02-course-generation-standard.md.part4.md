@@ -251,14 +251,5 @@ These rules apply to every course that includes practical work, including physic
 
 ---
 
-## 10. Application and review
-
-1. The standards in §§7–9 apply according to the actual mathematical, programming and practical content of a course; primary domain alone does not determine applicability.
-2. The course specification must make applicable standards visible in the relevant Syllabus (§2.6), Instruction (§2.8), Practice (§2.9), Assessment (§2.10) and Resources (§2.11) sections. Cross-references are permitted, but they must lead to complete, usable instructions and evidence.
-3. A course must not claim compliance merely because a rule is mentioned. The required material, example, procedure, evidence or version record must actually be present.
-4. Reviewers must use the spot-check stated under each rule and record any failure as a validation defect under Quality Control (§2.14).
-5. A defect affecting mathematical correctness, program execution, reproducibility, safety, measurement validity or the interpretation of evidence must be corrected before approval.
-6. When a rule is not applicable, the course must state the specific reason in the relevant section. It must not use a blanket exemption to avoid a requirement that is relevant to one of its units, activities or assessments.
-7. These standards do not override the curriculum architecture, programme safety restrictions, free/FOSS resource constraints, assessment rules or the approved fourteen-section course specification.
 
 **Approval gate:** This part-four document remains a draft until the programme owner explicitly approves it. Stop here; do not proceed to Sub-prompt 3.5 before approval.
