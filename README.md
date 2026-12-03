@@ -114,14 +114,15 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/02-course-generation-standard.md.part2.md` | **Approved 2026-12-03 — Sub-prompt 3.2.** §3 Scholar course structure and §4 unit assessment structure. |
 | `governance/02-course-generation-standard.md.part3.md` | **Approved 2026-12-03 — Sub-prompt 3.3.** §5 course-level assessment rules and §6 academic content-depth requirements. |
 | `governance/02-course-generation-standard.md.part4.md` | **Approved 2026-12-03 — Sub-prompt 3.4.** §7 mathematical standards, §8 programming standards and §9 laboratory/practical-work standards. |
-| `governance/02-course-generation-standard.md.part5.md` | **Approved 2026-12-03 — Sub-prompt 3.5.** §10 Generator Directive. Part 6's QA audit definitions remain a hard dependency before any generated course can be approved. |
+| `governance/02-course-generation-standard.md.part5.md` | **Approved 2026-12-03 — Sub-prompt 3.5.** §10 Generator Directive, aligned with the approved lifecycle and versioning architecture. |
+| `governance/02-course-generation-standard.md.part6.md` | **Draft — Sub-prompt 3.6**, awaiting approval. §§11–13 CG rules, five QA audits, course readiness and semantic versioning. |
 | Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
 The academic framework and the curriculum architecture, including the lifecycle and
 versioning amendment, are approved. Parts 1–5 of the generation standard are approved.
-Part 6 must define the five QA audits before a generated course can pass the complete
-approval gate. The remaining generation-standard parts and templates have not yet
-been completed.
+Part 6 (§§11–13) is drafted but awaits programme-owner approval; the five QA audits do
+not become approved audit definitions until that gate is passed. The remaining
+generation-standard parts and templates have not yet been completed.
 
 ---
 
@@ -137,6 +138,7 @@ governance/                        the academic framework and the rules above co
   02-course-generation-standard.md.part3.md  assessment and content-depth standards — approved
   02-course-generation-standard.md.part4.md  mathematical, programming and laboratory standards — approved
   02-course-generation-standard.md.part5.md  generator directive — approved
+  02-course-generation-standard.md.part6.md  CG rules, QA audits and versioning — draft
 programme/                         the operative instructions and current outputs
   prompt-latest.md                 what is being built: degree / Scholar / full
   prompt-recent.md                 quality bar, defect list, approval gate, dates
