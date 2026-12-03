@@ -317,4 +317,4 @@ The streams operate under the approved programme constraints:
 
 ---
 
-**Approval gate:** This four-stream architecture replaces the previous draft but remains awaiting programme-owner approval. Do not proceed to Prompt 5 or create templates from this document until it is approved.
+**Approval record:** Approved by the programme owner on 2026-12-03. This four-stream architecture is authoritative for course stream affiliation and progression.
