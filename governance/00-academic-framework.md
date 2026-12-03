@@ -1,0 +1,234 @@
+# Academic framework
+
+**Status:** Draft produced by Prompt 1. Awaiting approval. Prompt 2 does not start
+until this is approved.
+
+**Scope of this document.** What the programme is for, what a graduate can do, what
+knowledge domains carry that, how it progresses across four years, and how those
+domains relate to the four management streams. It does not contain courses,
+syllabi, semesters or textbooks — those are generated from this framework under
+`governance/02-course-generation-standard.md` and its templates.
+
+Every capability and domain statement below uses measurable verbs: derive,
+implement, analyse, prove, design, evaluate, compare, measure, explain.
+
+---
+
+## 1. Programme identity
+
+- **Four years**, organised as four stages rather than eight fixed semesters.
+- **Degree-level**: the knowledge, depth and assessment standards of a four-year
+  engineering degree, not a topic list or a hobby curriculum.
+- **Self-directed**: the programme is studied independently. There is no lecturer,
+  no cohort and no timetable imposed from outside.
+- **MIT OCW Scholar-inspired presentation**: each subject is a self-contained
+  package — prerequisites stated, outcomes measurable, units sequenced, resources
+  identified, assessment defined — so it can be studied without a lecturer.
+- **Not accredited**: this does not confer a bachelor's degree and makes no claim to
+  one. A formal degree is a later, separate step (`sources/programme-brief.md` A4).
+- **Project-based and theory-based**: every stage requires both an explanation and
+  an artefact. Neither alone satisfies a capability.
+
+---
+
+## 2. Graduate capabilities
+
+These are the twelve capabilities the programme exists to produce. They are the top
+of the hierarchy: courses, assessments and projects are justified by which of these
+they develop and evidence.
+
+| ID | Graduate capability — the graduate can |
+|---|---|
+| **GC-01** Mathematical reasoning | Formulate a problem in mathematical terms, select the methods it needs, derive the result, and justify why the result follows. |
+| **GC-02** Scientific reasoning | Explain a specified physical behaviour from principles, and predict it quantitatively within stated assumptions. |
+| **GC-03** Programming and software construction | Design, implement, test and debug a program of moderate size from a specification, and account for its correctness and its cost. |
+| **GC-04** Digital systems design | Specify, design, simulate and verify a digital system at gate and register level, and explain why the implementation meets the specification. |
+| **GC-05** Computer architecture | Explain how a processor executes instructions, and evaluate one architectural choice against a stated performance or cost criterion. |
+| **GC-06** Embedded and real-time systems | Build, flash and debug firmware that meets stated timing and resource constraints on real hardware. |
+| **GC-07** Systems software and networks | Explain and use the mechanisms of an operating system and a network stack, and diagnose a fault in either from evidence. |
+| **GC-08** Hardware–software integration | Integrate hardware and software components into one working system, and account for the boundary between them. |
+| **GC-09** Experimentation and measurement | Plan and carry out a measurement, quantify its uncertainty, and compare the result with a prediction. |
+| **GC-10** Engineering design | Turn a need into requirements, a design, a build and an evaluation under stated constraints — including cost and available equipment. |
+| **GC-11** Technical communication | Explain a technical system in writing and in speech to a stated audience, with evidence, precision and correct terminology. |
+| **GC-12** Independent investigation | Define a question, find and evaluate sources, and produce a defensible answer without being given the method. |
+
+**Coverage rule.** Every capability must be developed by at least one domain and
+evidenced somewhere in the programme (see §6, GP-03). A capability that is named
+but never assessed is not part of the programme.
+
+---
+
+## 3. The eight academic domains
+
+A domain is a body of knowledge. It is not a course, and it is not a stream.
+
+| Domain | Principal coverage | Capabilities it underwrites | Depends on |
+|---|---|---|---|
+| **MTH** Mathematics | Algebra and functions; single- and multivariable calculus; sequences and series; linear algebra; complex numbers; discrete mathematics and proof; probability; numerical methods | GC-01, GC-09, and the mathematical part of GC-02, GC-03, GC-05 | — |
+| **PHY** Physics | Mechanics; electricity and magnetism; waves and optics; thermodynamics; modern physics and quantum foundations; semiconductor and device physics | GC-02, GC-09, and the physical part of GC-04, GC-05, GC-06 | MTH |
+| **CSC** Computer science | Programming and program design; data structures; algorithms and complexity; computability and formal languages at introductory depth; software construction and testing | GC-03, GC-07, GC-12, and the software part of GC-08 | MTH |
+| **EEE** Electrical and electronic engineering | Circuit analysis; electronic devices and transistor switching; signals and systems; instrumentation and measurement; control foundations | GC-04, GC-09, and the electronic part of GC-06, GC-08 | MTH, PHY |
+| **CPE** Computer engineering | Digital logic; computer organisation and architecture; embedded systems; hardware description and FPGA implementation; systems integration | GC-04, GC-05, GC-06, GC-08 | MTH, PHY, EEE, CSC |
+| **SYS** Systems | Operating systems; concurrency and systems programming; networks and protocols; performance and resource behaviour; the hardware–software interface | GC-07, GC-08 | CSC, CPE |
+| **DES** Design | Requirements and specification; engineering design method; architecture of artefacts; build, test and verification practice; trade-off analysis; project planning and documentation | GC-10, GC-11, and the design part of GC-12 | MTH, CPE, SYS, HUM |
+| **HUM** Humanities and communication | Technical writing and explanation; argument and evidence; research method and source evaluation; ethics and professional responsibility; language for technical work; sustained reading | GC-11, GC-12, and the written part of GC-10 | — |
+
+**Notes on the domains.**
+
+- **Advanced study is a level, not a domain.** The earlier proposal listed "advanced
+  study" and "engineering practice" as domains. They are not bodies of knowledge:
+  advanced study is what Year 4 does with the eight domains, and engineering
+  practice is how DES and the laboratories are conducted. Making them domains would
+  duplicate the others and create a ninth knowledge area with no distinct content.
+- **Each domain states required knowledge, expected proficiency, its dependencies and
+  its assessment evidence.** The courses that deliver it are generated later; this
+  framework fixes only what the domain must produce.
+- **No domain is optional.** A graduate missing a whole domain is not a Computer
+  Engineering graduate. Individual courses may be elective; domains may not.
+
+---
+
+## 4. Four-year progression
+
+The years are organisational buckets, not timetables. What orders the programme is
+the prerequisite chain (§6, GP-03 and STR-05): a stage starts when its inputs
+exist, not when a calendar says so.
+
+| Stage | Focus | Domains active | Capabilities consolidated |
+|---|---|---|---|
+| **Year 1 — Scientific and mathematical foundations** | Mathematics and physics that everything else rests on; first programming; first technical writing and reading | MTH, PHY, CSC, HUM | GC-01, GC-02, the start of GC-03 and GC-11 |
+| **Year 2 — Engineering foundations** | Circuits and electronics; digital logic and computer organisation; systems programming; design method and documentation | MTH, PHY, EEE, CPE, CSC, SYS, DES, HUM | GC-04, GC-05, GC-07, GC-09, GC-10 |
+| **Year 3 — Computer engineering systems** | Embedded systems; operating systems and networks; hardware description and FPGA; integration of hardware and software; quantum computation and algorithmic problem-solving enter at their full weight | CPE, SYS, EEE, CSC, MTH, PHY | GC-06, GC-08, the start of GC-12 |
+| **Year 4 — Advanced engineering** | Advanced work in the domains; a substantial integrated project; independent investigation; advanced electives inside the domains | All eight | GC-12, with every earlier capability re-evidenced in one artefact |
+
+**Progression rules.**
+
+1. A stage does not begin until its prerequisite capabilities exist. Calendar order
+   follows the prerequisite graph, never the reverse.
+2. Difficulty rises by level, not by volume: 100 introduction, 200 core principles,
+   300 intermediate engineering and analysis, 400 advanced design and integration.
+3. Mathematical and scientific content runs through all four years. It is not a Year 1
+   subject that ends.
+4. Every stage contains at least one integrated artefact that combines a hardware
+   element, a software element and a written account (GP-04, GP-03).
+5. Year 4 cannot be a collection of unrelated electives: it must re-evidence the
+   earlier capabilities in one substantial project plus one independent
+   investigation.
+
+---
+
+## 5. Domains and the four management streams
+
+The eight domains say **what knowledge is about**. The four streams — CE, Q, CP,
+LANG — say **how work is managed, assessed and protected** when capacity is short.
+They cross-cut; there is no one-to-one mapping.
+
+| Stream | Domains it draws on | What it owns |
+|---|---|---|
+| **CE** Computer Engineering | CPE (lead), EEE, SYS, CSC, DES, MTH, PHY | The engineering progression: logic → architecture → systems C → electronics → embedded → HDL/FPGA → integration |
+| **Q** Quantum | PHY (lead), MTH, EEE, CSC | Quantum computation and the physics and engineering of quantum hardware, 60/40 hardware to software |
+| **CP** Competitive Programming | CSC (lead), MTH | Algorithmic reasoning, correctness and contest performance under time |
+| **LANG** Languages | HUM (lead) | Produced language: German at A2, English at a technical register, the conditional French trial, and the daily reading habit |
+
+### 5.1 Why MTH and PHY are not streams
+
+Mathematics and physics are domains without a stream, and this is deliberate.
+
+1. **No independent assessment currency.** Nothing in mathematics or physics is
+   assessed for its own sake here. It is assessed through the CE, Q or CP task that
+   needs it: a circuit analysed, a device predicted, an algorithm's complexity
+   justified. Giving them a stream would manufacture a result that no task requires.
+2. **No independent output.** A stream must produce something. Mathematics and
+   physics produce prerequisites, not artefacts. As streams they would exist to be
+   skipped, which is exactly how a curriculum acquires dead rows.
+3. **They would recreate the concurrency fault.** Two more streams means two more
+   weekly queues competing with CE for the same hours. The current Bible's fault is
+   too many concurrent progressions; adding Mathematics and Physics would make it
+   worse, not better.
+4. **They are delivered just in time.** Mathematics appears when the CE or Q task
+   needs it, and physics when the electronics or device work needs it. That is
+   support, not a parallel track.
+
+So `MTH` and `PHY` are scheduled **inside** the CE, Q or CP task that needs them,
+never as their own weekly row. This is rule STR-06 in `programme/02-streams.md`:
+support, not a scheduled stream.
+
+### 5.2 What the streams are not
+
+- A domain is not a stream (CSC is a domain; CP is a stream).
+- A subject is not a stream (German is a branch of LANG).
+- A textbook, a course or a project is not a stream.
+- School subjects and O/L Literature are outside this system entirely; the owner
+  handles them in the existing simple arrangement.
+
+---
+
+## 6. Five governing principles
+
+These decide arguments the lower documents are not allowed to reopen.
+
+**GP-01 — Mathematical depth.** Every technical capability rests on stated
+mathematics, and that mathematics is applied in the task that needs it. Mathematics
+runs through all four years. A course that claims a technical outcome without
+naming the mathematics beneath it is incomplete.
+
+**GP-02 — Scientific understanding.** A claim about physical behaviour must be
+explained from principles and predicted quantitatively within stated assumptions.
+Measurement checks the model; assertion is not explanation. An unexplained
+observation is not a result.
+
+**GP-03 — Theory and implementation together.** Nothing counts as known until it is
+built or measured, and nothing counts as built until it is explained. Every
+capability is evidenced by an artefact plus an account of it: what was made, why it
+works, what was measured, and where it fails.
+
+**GP-04 — Hardware–software integration.** The boundary between hardware and
+software is the centre of the programme, not its edge. Every stage contains at
+least one artefact that spans it — a device with firmware, a processor with an
+architecture, a system with an interface — and explains the boundary explicitly.
+
+**GP-05 — Intellectual breadth.** Design, communication and independent
+investigation are required parts of the programme, not optional extras. A graduate
+who can build but cannot specify, explain or investigate is not a Computer
+Engineering graduate under this framework.
+
+---
+
+## 7. What this framework does not decide
+
+Left to later documents, by design:
+
+| Not decided here | Decided in |
+|---|---|
+| Courses, course codes and course content | generated under the generation standard |
+| Semester or term structure | not used: progression is by prerequisites and stages |
+| Textbooks and resources | `resources/`, after the course exists |
+| Assessment instruments and grading | `governance/03-assessment-standards.md` |
+| Prerequisite graph | `degree/prerequisite-graph.md` |
+| Credit totals, elective rules, graduation requirements | `degree/` |
+
+The framework assumes the standing constraints in `README.md` and
+`sources/clarification.md`: free and FOSS only; no Windows and no subscriptions;
+no clock targets except the 3-hour O/L Literature paper, timed school papers at
+their official length, and 15 minutes of daily reading; the owner marks their own
+papers; German above French; school obligations protected; one ordered daily queue;
+no printable checklists; no imposed diary format; no before-school or commute
+study; hardware budget `Rs. 2,000–5,000/month` in LKR. The only external horizons
+are age limits on IOI, IMO and IPhO (`sources/programme-brief.md` A5); there is no
+other deadline.
+
+---
+
+## 8. Open items for approval
+
+1. **Quantum's share.** `sources/clarification.md` G3 puts quantum at 30% of total
+   time and asks whether it starts immediately or after a foundation. This framework
+   places it at full weight in Year 3; if the 30% is meant from Year 1, that changes
+   the Year 1–2 domain mix, not the domain set.
+2. **Depth ordering inside CE.** The CE progression above runs logic → architecture
+   → systems C → electronics → embedded → HDL/FPGA → integration. If electronics
+   must precede architecture (for the physics-under-the-circuit work), that reorders
+   Year 2 but changes no capability.
+3. **Double-major framing.** G5 is unanswered ("idk"). This framework treats Quantum
+   as a second specialisation of equal standing from Year 3, not a minor. Confirm or
+   correct.

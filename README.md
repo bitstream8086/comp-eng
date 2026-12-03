@@ -105,6 +105,7 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 |---|---|
 | `programme/00-bible.md` | Draft under audit. Not approved. Must be regenerated against the generation rules. |
 | `programme/01-first-month.md` | Superseded draft. Must be rebuilt for Mon 2026-12-07 after the Bible is approved. |
+| `governance/00-academic-framework.md` | Draft from Prompt 1, awaiting approval. Twelve graduate capabilities, eight domains, four-year progression, five principles. |
 | `programme/02-streams.md` | Draft for approval: four streams, each with a graduate capability and measurable outcomes. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
 | Academic framework | **Does not exist yet.** This is the next artifact. |
@@ -120,6 +121,8 @@ for building it. The system itself is the missing piece.
 
 ```
 README.md                          this index
+governance/                        the academic framework and the rules above courses
+  00-academic-framework.md         identity, capabilities, domains, progression
 programme/                         the operative instructions and current outputs
   prompt-latest.md                 what is being built: degree / Scholar / full
   prompt-recent.md                 quality bar, defect list, approval gate, dates
