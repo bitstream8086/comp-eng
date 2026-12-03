@@ -1,6 +1,6 @@
 # Design and project template
 
-**Template status:** Draft — awaiting programme-owner approval.  
+**Template status:** Approved 2026-12-03 — Prompt 5; programme-owner approval recorded.  
 **Template revision:** 1.0.0  
 **Governing authority:** governance/01-curriculum-architecture.md §8; governance/02-course-generation-standard.md §§3–6 and 11–13.  
 **Use:** One record per design or implementation project. Attach it to the parent course and, where applicable, its unit/session. A major project must use a complete deliverable list and a rubric with performance descriptors for every criterion in every performance band.
