@@ -1,231 +1,275 @@
-# Stream architecture — four streams, draft for approval
+# Stream architecture — four streams (draft for approval)
 
-**Status:** Draft. Not approved. This replaces the nine-row weekly grid with four
-streams and moves school and O/L Literature outside this system, where the owner
-handles them in the existing simple arrangement.
+**Status:** Draft, not approved. Supersedes the nine-row weekly grid. School
+subjects and O/L Literature leave this system and stay with the existing simple
+arrangement.
 
 ---
 
-## 1. The minimum number of streams
+## 1. The minimum is four
 
-A candidate earns stream status only if it passes three tests. If it fails any one,
-it is a section inside another stream, or it is not part of this system at all.
+A candidate gains stream status only if it passes three tests. Fail one and it is a
+branch of another stream, or it is not part of this system.
 
-1. **Its own assessment currency.** A result that cannot be produced by the other
-   streams and cannot be faked by them.
-2. **Its own prerequisite chain.** A sequence that the other streams cannot satisfy
-   for it, and that cannot be interleaved into their schedule without losing it.
-3. **Its own failure mode.** A specific way of going wrong that the other streams'
-   rules do not catch.
+1. **Its own assessment currency** — a result the other streams cannot produce and
+   cannot fake.
+2. **Its own progression** — a sequence the others cannot satisfy for it, and that
+   cannot be interleaved into their schedule without being lost.
+3. **Its own failure mode** — a specific way of going wrong their rules do not catch.
 
-| Candidate | Own currency | Own chain | Failure mode it alone catches | Verdict |
+| Candidate | Currency | Progression | Failure it alone catches | Verdict |
 |---|---|---|---|---|
-| **Computer Engineering** | Passing tests, builds, clean debugger runs | Chips → architecture → C → microcontrollers → RTL/FPGA | "Watched the lectures, never finished the build" | **Stream** |
-| **Quantum** | Executable scripts plus a defensible reading of device data | Mathematical readiness → computation → hardware | "Simulator output mistaken for understanding the device" | **Stream** |
-| **Competitive Programming** | Judge verdicts under contest time | Technique tiers 1 → 4 | "Read the editorial instead of solving it" | **Stream** |
-| **Languages** | Produced text and recorded speech | A1 → A2; Style lessons; four-week trial | "Collected resources, never produced output" | **Stream** |
-| Mathematics | None of its own; its unit is defined by the CE or Quantum task that needs it | Yes, but borrowed | Already covered by CE/Q correctness | Section inside CE and Q |
-| English, German, French separately | One shared currency: produced language | One shared method: input → output | The same failure, three times | Sections inside Languages |
-| School subjects and O/L Literature | Examinations marked by the owner | School syllabus | No technical output at all | **Outside this system** |
+| **CE** | passing tests, builds, clean debugger runs | chips → architecture → C → electronics → MCU → RTL/FPGA | "watched the lectures, never finished the build" | **stream** |
+| **Q** | executable scripts plus a defensible reading of device data | mathematics → computation → hardware | "simulator output mistaken for understanding the device" | **stream** |
+| **CP** | judge verdicts under contest time | technique tiers 1 → 4 | "read the editorial instead of solving it" | **stream** |
+| **LANG** | produced text and recorded speech | A1 → A2; *Style* lessons; four-week French trial | "collected resources, never produced output" | **stream** |
+| Mathematics | none of its own; the CE or Q task defines the unit | borrowed | already covered by CE/Q correctness | branch inside CE and Q |
+| Physics | foundations of the same | borrowed | already covered by CE and Q | branch inside CE and Q |
+| English, German, French as three streams | one shared currency | one shared method, input → output | the same failure three times | branches inside LANG |
+| School subjects, O/L Literature | papers you mark yourself | school syllabus | no technical output at all | **your system, outside this** |
 
-**Minimum: four streams — CE, Q, CP, Languages.**
+So: **four streams — CE, Q, CP, LANG.**
 
-Why not fewer:
+Fewer than four loses a currency. Merge Q into CE and quantum is the first thing
+cut when CE is behind — the "bolted on" problem. Merge CP into CE and the contest
+cadence and judge verdicts disappear. Merge LANG into CE and non-technical work
+sits on the technical clock, where the existing collapse order cuts it first
+anyway. That order is itself evidence LANG is separate.
 
-- Merging Quantum into CE is what produced the earlier "quantum bolted on" problem.
-  Under a CE heading, quantum work is the first thing cut when CE is behind.
-- Merging CP into CE loses the contest cadence and the judge verdicts; CP then
-  becomes "some programming" and stops being assessed.
-- Merging Languages into CE puts non-technical work on the technical clock, where
-  the existing collapse order cuts it first anyway. That order is evidence that it
-  is a separate stream.
+More than four adds rows without adding a currency. Mathematics has no output of its
+own; English, German and French share one; school work is not part of this system.
 
-Why not more:
+### 1.1 A stream is a management unit, not a subject
 
-- Mathematics has no independent output. Its unit is set by the CE or Quantum task
-  that needs it; as a stream it becomes a fifth queue that only exists to be
-  skipped.
-- English, German and French differ in content, not in kind. Three streams would
-  add rows without adding a distinct currency or failure mode.
-- School subjects and O/L Literature are examination obligations the owner
-  handles. They are not part of the generation system.
+Four streams do not mean four subjects. A stream can hold several courses, phases
+and internal branches. What it may not do is create several independently managed
+weekly queues.
 
-### 1.1 Computer Engineering's subtracks are phases, not streams
+**Correction to an earlier draft.** This file previously said every stream has one
+strictly ordered chain. That is too rigid. Languages genuinely has three branches —
+German, English and the French trial — and CE's phases can overlap where the
+prerequisites allow it. The rule is:
 
-The current Bible runs CE Sub-Tracks A, B, C and D plus a Sunday integration block
-at the same time as CP, Quantum, Mathematics, Literature, English, German, French
-and school. That is the concurrency problem: nine or more live rows.
-
-CE-A (digital logic), CE-B (systems C), CE-C (electronics) and CE-D (HDL/FPGA) are
-**one ordered chain**, not four parallel ones:
-
-```
-Nand2Tetris 1–3 → 4–6 → Logisim rebuild → C (Beej 2–19) → electronics bench
-→ microcontroller → RTL/FPGA → integration project
-```
-
-Each phase starts only when the previous one's output exists. A phase that stalls
-holds the chain; it does not free a slot for a different phase to start in
-parallel. The Sunday integration block is where two completed phases meet, not a
-fifth CE stream.
+- a stream has **one defined graduate capability and one assessment system**;
+- internal phases may branch and may overlap where prerequisites permit;
+- a phase that stalls holds its own branch; it must not spawn a new weekly queue.
 
 ---
 
-## 2. Computer Engineering
+## 2. What changes from the current Bible
 
-**Graduate capability.** Given an unfamiliar computing system at the
-hardware/software boundary, analyse how it works, change it to meet a new
-requirement, and build one.
+| Existing arrangement | New arrangement |
+|---|---|
+| CE Sub-Tracks A, B, C, D plus Sunday integration | **phases inside the CE progression** |
+| Quantum | **Q** |
+| Competitive Programming | **CP** |
+| Mathematics as a scheduled stream | **just-in-time support inside CE, Q and CP** |
+| German, French, English proficiency as separate tracking rows | **branches inside LANG** |
+| School subjects | your existing school system, unchanged |
+| O/L Literature | your existing Literature arrangement, unchanged |
 
-**Learning outcomes.** The student can:
-
-1. Design, build and verify combinational and sequential circuits from a written
-   specification, and explain why each implementation satisfies it — Nand2Tetris
-   Projects 1–3 passing their supplied tests, with an independent Logisim rebuild
-   that agrees.
-2. Explain how a processor executes one instruction — fetch, decode, execute,
-   datapath, control, memory — and prove it by implementing a working CPU and
-   assembler (Projects 4–6).
-3. Write systems C — pointers, arrays, structs, manual memory, file I/O and
-   separate compilation — and diagnose failures with `gdb`, sanitizers and
-   `valgrind` instead of guessing.
-4. Write, simulate and synthesise RTL for a non-trivial module, and explain the
-   difference between RTL simulation and physical timing (Verilog ALU and UART,
-   Icarus Verilog, GTKWave, Tang Nano 9K).
-5. Build microcontroller firmware that uses at least three peripherals — GPIO,
-   timers, and UART, ADC, SPI or I²C — with reliable interrupt handling and
-   reproducible builds.
-6. Analyse a documented architecture — a pipeline, a cache hierarchy, an OS
-   subsystem or a network stack — and justify one design trade-off with a
-   measurement or a calculation.
-7. Integrate two CE phases in one project and account for it in writing: objective,
-   architecture, implementation, tests, debugging, trade-offs, and what transferred
-   to a new context.
+The current fault is not the number of subjects. It is that subtracks and
+supporting subjects are being managed as if they were independent streams.
 
 ---
 
-## 3. Quantum
+## 3. Computer Engineering (CE)
 
-**Graduate capability.** Use quantum computation as a tool, and explain how real
-quantum hardware implements, controls and measures qubits — well enough to read a
-device's own data and reason about its limits.
+**Graduate capability.** Understand, analyse, design, implement, debug and
+integrate computing systems across the hardware/software boundary. Given an
+unfamiliar system or a specification, investigate how it works, change it to meet a
+new requirement, build components independently, and justify the engineering
+decisions.
 
-**Learning outcomes.** The student can:
+| Outcome | The student can |
+|---|---|
+| **CE-01** Digital logic | Design and verify combinational and sequential circuits from a written specification, and explain why each implementation satisfies it. |
+| **CE-02** Organisation and architecture | Explain how a processor executes an instruction — datapath, control, registers, ALU, memory, instruction set — and build a working simple processor and assembler. |
+| **CE-03** Systems programming | Write reliable systems C — pointers, arrays, structs, dynamic memory, files, separate compilation — and diagnose faults with debugging and testing tools rather than guesswork. |
+| **CE-04** Electronics | Analyse low-voltage circuits using voltage, current, resistance and capacitance, explain transistor switching and signal behaviour, and measure circuits against the theory's prediction. |
+| **CE-05** Embedded systems | Build firmware using GPIO, timers, interrupts, PWM, ADC and UART/SPI/I²C, and flash, debug and document reproducible builds. |
+| **CE-06** HDL and FPGA | Write synthesizable Verilog, build testbenches, interpret waveforms, synthesise designs, run them on an FPGA, and explain the gap between logical simulation and physical implementation. |
+| **CE-07** Systems integration | Explain how the layers meet — gates, processor, machine code, system software, operating system, application — and integrate several in one project with its architecture, tests, faults, decisions and limits documented. |
 
-1. Represent single- and multi-qubit states, apply gates, and predict measurement
-   statistics by hand and in simulation, distinguishing a statevector result from a
-   finite-shot result.
-2. Build and run circuits that demonstrate superposition, entanglement (Bell and
-   CHSH) and at least two introductory algorithms, and explain what each achieves
-   and where it does not help.
-3. Explain the physical qubit — two-level approximation, control, readout,
-   decoherence, noise — and why error correction is needed, connecting control and
-   readout to the CE electronics and embedded work.
-4. Compare at least two hardware platforms on stated metrics — coherence, gate
-   fidelity, connectivity, readout and operating constraints — using documented
-   device data rather than general claims.
-5. Read a device's calibration or benchmarking data and state what a given metric
-   implies for running a specific circuit.
-6. Explain introductory error correction and the conditions under which its
-   assumptions fail; never present simulator output as evidence of quantum
-   advantage.
+The objective is not finishing Nand2Tetris, learning C or buying a board. Those are
+resources and milestones. The objective is understanding and building
+interconnected systems without help.
 
 ---
 
-## 4. Competitive Programming
+## 4. Quantum (Q)
 
-**Graduate capability.** Take an unfamiliar algorithmic problem under contest time
-pressure, decompose it, choose a technique with justified complexity, implement it
-correctly in C++17, and prove why it is correct.
+**Graduate capability.** Understand quantum computation mathematically and
+computationally while building a substantial understanding of the physical
+engineering behind real quantum computers: construct and analyse circuits, understand
+their limits, investigate real hardware, and evaluate the engineering constraints of
+qubit technologies. Hardware is the emphasis, roughly 60/40 against software work
+(`sources/clarification.md` G1–G2), and that means analysing real technologies,
+not claiming to fabricate a superconducting processor at home.
 
-**Learning outcomes.** The student can:
-
-1. State the time and space complexity of an intended solution before coding, and
-   reject approaches that cannot meet the stated constraints.
-2. Solve introductory-tier problems — complexity, sorting, data structures, complete
-   search, greedy — correctly within contest time.
-3. Solve intermediate-tier problems — prefix sums, two pointers, binary search,
-   introductory DP, graphs and trees — after decomposing them.
-4. Solve advanced-tier problems — shortest paths, disjoint-set union, segment trees,
-   tree DP — at the agreed target level.
-5. Debug a wrong answer by constructing a minimal counterexample or a brute-force
-   stress test without consulting an editorial, and name the failure class
-   (overflow, boundary, invariant break).
-6. Write the correctness argument with the solution — invariants, termination, edge
-   cases — and complete a full contest with at least three problems solved.
-
----
-
-## 5. Languages
-
-**Graduate capability.** Communicate with precision and craft — German at A2 exit,
-English at a technical and analytical register — sustained by a daily reading habit
-that feeds both.
-
-**German**
-
-1. Hold a short unscripted conversation on daily-life topics with correct present,
-   perfect, modal and subordinate-clause structures, recorded and self-reviewed.
-2. Write a coherent 12–15 sentence paragraph with correct case endings and correct
-   V2 and Satzklammer word order.
-3. Understand A2-level audio at natural speed and answer comprehension questions,
-   and read an A2 graded reader and summarise its plot and vocabulary.
-4. Pass a Goethe A1 sample paper, self-marked against the official key, recording
-   the score and two recurring error patterns.
-
-**English proficiency**
-
-5. Rewrite 150–250 words of own prose applying an active *Style* lesson, stating
-   each edit decision and why it was made.
-6. Deliver one unscripted recorded explanation of a technical or literary concept
-   with intelligible pronunciation and natural phrasing, and name two specific fixes
-   after playback.
-7. Maintain three contextual vocabulary entries per week — source, register or
-   nuance, and two original sentences — with no flashcards.
-8. Produce a 350–500 word piece alternating technical exposition and analytical
-   prose, revised in a second pass for active verbs, rhythm and transitions.
-
-**French trial**
-
-9. Reproduce core A1 patterns aloud — greetings, `avoir`/`être`, negation, near
-   future, questions — and give a six-sentence unscripted self-introduction; retain
-   French only if all three trial criteria hold.
-
-**Reading**
-
-10. Sustain 15 minutes of nightly reading and demonstrate comprehension in the
-    Literature and vocabulary work.
+| Outcome | The student can |
+|---|---|
+| **Q-01** Mathematical foundations | Represent states with complex amplitudes and vectors, perform matrix and tensor operations, apply linear operators, and compute measurement probabilities. |
+| **Q-02** Information and circuits | Explain qubits, superposition, entanglement, gates and measurement; construct circuits and predict their behaviour mathematically and by simulation. |
+| **Q-03** Algorithms | Implement and analyse introductory algorithms such as Deutsch–Jozsa and Grover, and explain each one's purpose, assumptions and limits. |
+| **Q-04** Experiment and simulation | Run circuits on a local simulator and an available cloud platform, and analyse how sampling and noise change the observed distribution. |
+| **Q-05** Physical foundations | Explain how a real qubit is implemented, controlled and measured: energy levels, control, readout, decoherence and noise. |
+| **Q-06** Hardware engineering | Compare superconducting, trapped-ion and photonic platforms on documented characteristics — coherence, gate fidelity, readout, connectivity, engineering constraints. |
+| **Q-07** Hardware investigation | Read a real processor's calibration and benchmarking data, and judge how its characteristics affect a specific circuit. |
+| **Q-08** Error correction | Explain why correction is needed, and analyse introductory codes and stabiliser concepts with their assumptions and limits. |
+| **Q-09** Hardware–software connection | Describe the control and measurement chain of at least one platform, connecting its physical implementation to the electronics, embedded and signal-processing work in CE. |
 
 ---
 
-## 6. Consequences
+## 5. Competitive Programming (CP)
 
-**Tracker.** Nine stream rows become four — `CE`, `Q`, `CP`, `LANG` — with German,
-English, French and reading recorded inside `LANG`. School rows are kept by the
-owner outside this system, so they no longer compete for technical capacity in it.
+**Graduate capability.** Solve unfamiliar algorithmic problems under contest
+conditions: identify the structure, choose algorithms and data structures,
+implement efficient and correct C++17, and justify correctness and complexity.
 
-**Weekly grid.** The eight technical blocks do not change in size, but they now
-belong to four streams instead of nine rows. CE keeps its four blocks, Q and CP keep
-1.5 each, and Languages takes the remaining block. The Mathematics block no longer
-has a home of its own: mathematics becomes what a CE or Quantum task needs at the
-moment it is needed, not a row with a fixed weekly slot.
+CP has a stated competition target. `sources/programme-brief.md` says "1 year:
+compete in at least NOI", and the owner's own correction confirms it —
+"Noi/ioi is a real target". It remains subordinate to CE: four problems a week is
+a sustainable baseline, not a ceiling, and CE is not displaced. The earlier claim
+that CP had no competition target was wrong and is withdrawn.
+
+| Outcome | The student can |
+|---|---|
+| **CP-01** Complexity | Determine from the constraints the time and space a viable solution needs before writing it. |
+| **CP-02** Decomposition | Turn an unfamiliar statement into a computational model: invariants, patterns, constraints, subproblems. |
+| **CP-03** Techniques | Apply the right technique across the tiers — complete search, sorting and searching; greedy and prefix sums; two pointers and binary search; recursion, backtracking, DP; graphs, trees, shortest paths; DSU and advanced structures; advanced DP and tree techniques. |
+| **CP-04** Implementation | Choose and implement the data structures in C++17 and the standard library, and explain their behaviour and cost. |
+| **CP-05** Correctness | Construct a correctness argument — invariants, induction, exchange. |
+| **CP-06** Testing | Find faulty assumptions and bugs with edge cases, counterexamples, brute-force comparison and stress testing. |
+| **CP-07** Contest performance | Solve several problems under time pressure, manage time across them, and judge performance against accepted solutions, results and post-contest review. |
+
+CP is algorithmic thinking, not watching explanations and recognising solutions
+without being able to derive them. The competition target scales the load — in
+Extended mode or before a contest season — without taking CE's allocation away.
+
+---
+
+## 6. Languages (LANG)
+
+**Graduate capability.** Communicate precisely in English and reach independent
+everyday German at A2, with English speaking, writing, vocabulary and grammar
+beyond ordinary conversation. French stays a conditional introduction and may not
+displace German or English.
+
+### German — A2 target
+
+| Outcome | The student can |
+|---|---|
+| **LANG-DE-01** Listening | Understand the main points and relevant detail of clear German on familiar everyday topics. |
+| **LANG-DE-02** Speaking | Take part in unscripted everyday conversation: routines, preferences, past events, plans, with correct tense, word order and structures. |
+| **LANG-DE-03** Reading | Read A2 texts and graded readers, extract information, follow the narrative and summarise. |
+| **LANG-DE-04** Writing | Write coherent paragraphs and everyday written messages with correct case endings, conjugations, subordinate clauses and sentence structure. |
+| **LANG-DE-05** Verification | Pass a Goethe A1 sample paper self-marked against the official key, then demonstrate A2 through an A2-level assessment. |
+
+### English — ongoing
+
+| Outcome | The student can |
+|---|---|
+| **LANG-EN-01** Grammar and precision | Use grammar and syntax accurately, identify weaknesses in own writing, and revise for clarity and precision. |
+| **LANG-EN-02** Writing craft | Produce coherent technical, analytical and general prose: organise an argument, choose vocabulary, build sentences, revise for flow and emphasis. |
+| **LANG-EN-03** Speaking | Explain an unfamiliar technical or literary idea aloud without reading a script, with intelligible pronunciation, natural phrasing and a coherent explanation. |
+| **LANG-EN-04** Vocabulary | Develop contextual vocabulary, distinguish meaning, register, connotation and usage, and use new words naturally in original writing and speech. No flashcards. |
+
+### French — conditional trial
+
+| Outcome | The student can |
+|---|---|
+| **LANG-FR-01** Foundations | Recognise and produce basic French structures: greetings, questions, negation, common verbs, elementary expressions. |
+| **LANG-FR-02** Introduction | Give a short introductory conversation and self-introduction without relying on a memorised script. |
+| **LANG-FR-03** Evaluation | Decide whether French continues, on retention, willingness to study, and its effect on the German and English priorities. |
+
+French has no assumed A2 or higher graduation target. Continuation follows the
+existing four-week trial rules.
+
+### What is a branch and what is a routine
+
+- **German** — the main acquisition path: early A1 → complete A1 → A2.
+- **English** — ongoing development: grammar → writing craft → speaking →
+  vocabulary.
+- **French** — the conditional trial: foundations → evaluation → continue or stop.
+
+These are three branches of one stream, not three managed streams.
+
+English proficiency is not O/L English examination preparation. O/L English and
+English Literature stay with your school arrangement. The 15-minute daily reading is a
+standing routine, not a language course and not a stream.
+
+---
+
+## 7. What must not become a stream
+
+This is the safeguard against the old problem returning.
+
+| Subject | Treatment |
+|---|---|
+| Mathematics | just-in-time foundations for the CE, Q or CP task that needs them |
+| Physics | inside the relevant CE and Q work |
+| Discrete mathematics | used by CP and CE as needed |
+| Probability | introduced when Q, CP or another task needs it |
+| Independent mathematical exploration | optional, only when capacity allows |
+| School mathematics and science | your existing school arrangement |
+| O/L Literature | your existing Literature arrangement |
+| Other school subjects | your existing school arrangement |
+
+There is no separate weekly Mathematics queue. When Quantum needs complex
+arithmetic and linear algebra, you study that mathematics. When CE needs circuit
+analysis, you study that. When CP needs combinatorics, you learn it inside the
+algorithmic problems.
+
+That Mathematics is not a stream does not make it unimportant. It supports the
+others instead of competing with them as another mandatory queue. The same holds
+for physics.
+
+---
+
+## 8. Safeguards
+
+Rules for the revised Bible, so the old problem cannot return.
+
+| Rule | Requirement |
+|---|---|
+| STR-01 | Exactly four top-level streams: CE, Q, CP, LANG. |
+| STR-02 | A subtrack, textbook or individual course does not automatically become a stream. |
+| STR-03 | Each stream has one defined graduate capability. |
+| STR-04 | Each stream has its own measurable outcomes. |
+| STR-05 | Prerequisites decide learning order, not a calendar slot. |
+| STR-06 | Mathematics and physics support; they are not scheduled streams. |
+| STR-07 | Internal phases must not create additional weekly queues. |
+| STR-08 | Each stream keeps its own evidence of progress. |
+| STR-09 | School subjects and O/L Literature stay under the existing school arrangement. |
+| STR-10 | The two day types, the ordered daily queue and the no-clock rule stay unchanged. |
+
+---
+
+## 9. Consequences for the tracker and the weekly grid
+
+**Tracker.** Four stream rows — `CE`, `Q`, `CP`, `LANG` — instead of nine. The
+schema keeps its paper columns, because the Goethe A1 sample paper and the *Style*
+lesson edits are self-marked inside LANG. School papers stay in your separate
+arrangement. German, English and French record inside `LANG`.
+
+**Weekly grid.** The eight technical blocks do not change size; they now belong to
+four streams instead of nine rows. Mathematics loses its own weekly block because it
+becomes what the CE or Q task needs at the moment it needs it. Where that freed
+block goes — back into CE, into LANG, or left unallocated — is the owner's call and
+is not decided here.
 
 **Collapse order** keeps its meaning inside four streams: French, then English
-extras, then German, then Quantum, then CP, then CE — with school and O/L Literature
+extras, then German, then Quantum, then CP, then CE. School and O/L Literature are
 outside this system's priority order entirely.
-
-**One chain per stream.** A stream is a single ordered sequence. A stalled phase
-holds its chain rather than freeing a slot for a parallel start.
 
 ---
 
-## 7. Open items
+## 10. Open items
 
-1. **CP horizon.** `sources/programme-brief.md` says "compete in at least NOI" within
-   a year; the current Bible says there is no NOI/IOI target. One of these is the
-   intent; the stream can be specified either way, but the outcomes' target tier
-   depends on the answer.
-2. **Mathematics block.** Removing Mathematics as a stream frees one weekly block. It
-   can stay as CE time, move to Languages, or be left unallocated. Not decided here.
-3. **Novel ambiguity.** Which O/L novel the school is teaching is still unresolved;
-   it stays with the school-side arrangement, not with these streams.
+1. **Mathematics block.** Removing it as a stream frees one weekly block. It can
+   return to CE, move to LANG, or stay unallocated. Not decided here.
+2. **Novel ambiguity.** Which O/L novel the school is teaching is still unresolved,
+   and it stays with the school-side arrangement rather than these streams.
+3. **Tracker schema.** If school papers move fully outside, the paper-score and
+   error-pattern columns may eventually be trimmed. Left as they are until then.
