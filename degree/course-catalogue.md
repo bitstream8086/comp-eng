@@ -610,7 +610,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Knowledge areas covered:** DES-01; DES-02; DES-03; DES-04; DES-05; CPE-05; SYS-05; HUM-01; HUM-03.
 - **Prerequisites:** `CPE-401`, `DES-302`, `HUM-201`, `SYS-401`.
 - **Corequisites:** None.
-- **Scope:** Plans, executes and defends a substantial integrated hardware/software project and an independent investigation, re-evidencing the programme's core technical capabilities in one artefact and one written account.
+- **Scope:** Plans, executes and defends a substantial integrated hardware/software project and a distinct independent investigation, using the project artefact and a separate written research account to re-evidence the programme's core technical capabilities.
 
 
 ### HUM — Humanities and communication
@@ -792,7 +792,7 @@ The catalogue contains **45 courses**: the 42 original entries plus the capstone
 | LANG | 3 |
 | **Total** | **45** |
 
-`DES-401` is the required Stage 4 capstone. Its full specification must require a substantial integrated engineering artefact and a separate independent investigation, with the written account explaining design decisions, evidence, limitations and mapped outcomes. It re-evidences GC-01 through GC-12 in the integrated engineering work; GC-13 remains separately evidenced through LANG and is not replaced by the capstone.
+`DES-401` is the required Stage 4 capstone. Its full specification must make the integrated engineering project and the independent investigation two separately assessable components: the project produces a substantial engineering artefact and technical account; the investigation defines its own question, evaluates sources, uses a justified method, reports findings and limitations, and produces a separate written research account. One component cannot substitute for the other. It re-evidences GC-01 through GC-12 in the integrated engineering work; GC-13 remains separately evidenced through LANG and is not replaced by the capstone.
 
 
 - All course codes follow the approved `DOMAIN-LNN` structure and are unique.
