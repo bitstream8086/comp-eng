@@ -252,8 +252,10 @@ This is an internal workload convention only. The programme is independent and u
 
 Official references:
 
-- [SLQF — Official FAQ, especially questions 1.23–1.27](https://eugc.ugc.ac.lk/qac/slqf-faq.html)
-- [Sri Lanka Qualifications Framework (2016), Volume of Learning](https://www.mohe.gov.lk/images/pdf/SLQF-2016-English_.pdf)
+- [SLQF — UGC official FAQ, especially questions 1.23–1.27](https://eugc.ugc.ac.lk/qac/slqf-faq.html)
+- [Sri Lanka Qualifications Framework (updated version, 2015; UGC-hosted PDF), Volume of Learning](https://www.ugc.ac.lk/downloads/publications/SLQF/SLQF_Book_2016.pdf)
+
+Both references were checked against the official University Grants Commission sources on 2026-12-03.
 
 ### 6.2 What counts as notional workload
 
@@ -310,14 +312,14 @@ This is an illustration, not a mandatory ratio. A theory-heavy course may alloca
 
 Notional hours describe the academic workload of a course. They are not daily time quotas. The programme's standing rule remains that study tasks are scheduled by bounded outputs, not fixed session durations.
 
-### 6.6 Four-year workload caution
+### 6.6 Four-stage workload caution
 
 The SLQF describes a full-time academic study year as approximately 1,500 notional learning hours, or 30 credits at the taught-course rate. The learner's current self-study availability is materially below a conventional full-time workload.
 
 Consequently:
 
-- Do not declare a total degree credit volume or promise completion of a full-time four-year credit load in four calendar years at the current stated study capacity.
-- The four-year structure in the academic framework describes the intended breadth and progression of the education, not a fixed timetable or accreditation claim.
+- Do not declare a total degree credit volume or promise completion of a four-stage programme within four calendar years at the current stated study capacity.
+- The four-stage structure in the academic framework describes the intended breadth and progression of the education, not a fixed timetable or accreditation claim.
 - Determine the total programme workload only after the actual curriculum and course specifications exist.
 - If the resulting workload exceeds realistic capacity, extend the completion horizon rather than reduce academic standards or invent hours.
 
