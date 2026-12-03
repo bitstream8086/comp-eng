@@ -34,7 +34,7 @@ The catalogue itself states that its relationships are programme dependencies, t
 
 An arrow points from the prerequisite to the course that depends on it. Only hard programme prerequisites appear in this DAG. The six corequisites are listed separately in §4; they are not silently converted into directed prerequisite edges.
 
-~~~mermaid
+```mermaid
 flowchart LR
   subgraph MTH[Mathematics]
     MTH101["MTH-101"]
@@ -212,7 +212,7 @@ flowchart LR
   SYS401 --> DES401
 
   HUM101 --> HUM201
-~~~
+```
 
 ### Root courses
 
