@@ -64,9 +64,9 @@ Each area receives exactly one starting-level label:
 The mathematical baseline is taken from `sources/clarification.md` §7.1:
 
 - Strong algebra and trigonometry.
-- Comfortable with single-variable calculus represented by the learner's 18.01 progress.
-- Approximately halfway through multivariable calculus represented by 18.02.
-- Beginning linear algebra, at the first lecture of 18.06.
+- Comfortable with the single-variable calculus material identified in the clarification.
+- Approximately halfway through the multivariable calculus material identified in the clarification.
+- Beginning the introductory linear algebra material identified in the clarification.
 - Basic discrete mathematics.
 - No probability study reported.
 - No differential-equations study reported.
@@ -77,9 +77,9 @@ The resulting MTH labels are:
 |---|---|---|
 | MTH-01 Algebra and trigonometry | **mastered** | Strong algebra/trigonometry reported. This remains self-reported and should be checked when used as a prerequisite. |
 | MTH-02 Functions and mathematical modelling | **familiar** | Basic functional fluency is implicit in the reported calculus background; full coverage is not established. |
-| MTH-03 Single-variable calculus | **familiar** | Learner reports comfort with the 18.01 single-variable calculus material. |
-| MTH-04 Multivariable calculus | **partial** | Learner reports being about halfway through the 18.02 material. |
-| MTH-05 Linear algebra | **partial** | Learner reports beginning 18.06, at its first lecture. |
+| MTH-03 Single-variable calculus | **familiar** | Learner reports comfort with the single-variable calculus material described in the clarification. |
+| MTH-04 Multivariable calculus | **partial** | Learner reports being about halfway through the multivariable calculus material. |
+| MTH-05 Linear algebra | **partial** | Learner reports being at the beginning of introductory linear algebra. |
 | MTH-06 Discrete mathematics and proof | **familiar** | Basic discrete mathematics reported; depth beyond foundations is not established. |
 | MTH-07 Probability and statistics | **not studied** | No probability study reported. |
 | MTH-08 Differential equations | **not studied** | No differential-equations study reported. |
@@ -282,7 +282,7 @@ Physics supplies the causal models used to explain and quantitatively predict ph
 | PHY-02.3 | Current; resistance; simple DC circuits; conservation of charge and energy in circuits | PHY-02.2, MTH-01.1 |
 | PHY-02.4 | Magnetic fields; magnetic force; field sources; motion of charges in magnetic fields | PHY-02.1, PHY-01.2, MTH-01.5 |
 | PHY-02.5 | Electromagnetic induction; Faraday and Lenz laws; inductance; energy storage in fields | PHY-02.2, PHY-02.4, MTH-03.2 |
-| PHY-02.6 | Maxwell-equation concepts; electromagnetic waves; field relationships and boundary ideas at introductory engineering depth | PHY-02.1 through PHY-02.5, MTH-04.5 |
+| PHY-02.6 | Maxwell-equation concepts; electromagnetic waves; field relationships and boundary ideas at introductory engineering depth | PHY-02.1, PHY-02.2, PHY-02.3, PHY-02.4, PHY-02.5, MTH-04.5 |
 
 ### PHY-03 — Waves and optics
 **Current level: not studied**  
@@ -330,7 +330,7 @@ Physics supplies the causal models used to explain and quantitatively predict ph
 | PHY-06.2 | Charge carriers; electrons and holes; doping; carrier concentration and transport | PHY-06.1, PHY-02.1 |
 | PHY-06.3 | PN junctions; depletion regions; diode behaviour; rectification and switching principles | PHY-06.2, PHY-02.2 |
 | PHY-06.4 | BJT and MOSFET operation; field effect; transistor regions; switching and amplification principles | PHY-06.2, PHY-06.3, PHY-02.4 |
-| PHY-06.5 | Semiconductor memory and integrated-device foundations; process and physical limits at conceptual level | PHY-06.1 through PHY-06.4 |
+| PHY-06.5 | Semiconductor memory and integrated-device foundations; process and physical limits at conceptual level | PHY-06.1, PHY-06.2, PHY-06.3, PHY-06.4 |
 
 ---
 
@@ -360,7 +360,7 @@ Computer science supplies computation, programming, data structures, algorithms,
 | CSC-02.2 | Trees; binary search trees; balanced-tree concepts; heaps and priority queues | CSC-02.1, MTH-06.5 |
 | CSC-02.3 | Hash tables; hashing; collision handling; sets and maps | CSC-02.1, MTH-06.4 |
 | CSC-02.4 | Graph representations; graph traversal; directed and weighted graph structures | CSC-02.1, MTH-06.5 |
-| CSC-02.5 | Data representation trade-offs; time and space costs; choosing a structure for a workload | CSC-02.1 through CSC-02.4, CSC-03.1 |
+| CSC-02.5 | Data representation trade-offs; time and space costs; choosing a structure for a workload | CSC-02.1, CSC-02.2, CSC-02.3, CSC-02.4, CSC-03.1 |
 
 ### CSC-03 — Algorithms, correctness and complexity
 **Current level: not studied**  
@@ -386,7 +386,7 @@ Computer science supplies computation, programming, data structures, algorithms,
 | CSC-04.2 | Finite-state machines; deterministic and nondeterministic automata; regular expressions and regular languages | CSC-04.1, MTH-06.3 |
 | CSC-04.3 | Context-free grammars; parse trees; pushdown automata; basic parsing | CSC-04.2, CSC-01.2 |
 | CSC-04.4 | Turing-machine model; decidability; recognisability; computability limits | CSC-04.1, CSC-04.2, MTH-06.3 |
-| CSC-04.5 | Relationship between formal language classes and computational models; introductory complexity consequences | CSC-04.2 through CSC-04.4, CSC-03.7 |
+| CSC-04.5 | Relationship between formal language classes and computational models; introductory complexity consequences | CSC-04.2, CSC-04.3, CSC-04.4, CSC-03.7 |
 
 ### CSC-05 — Software construction, testing and maintenance
 **Current level: not studied**  
@@ -398,7 +398,7 @@ Computer science supplies computation, programming, data structures, algorithms,
 | CSC-05.2 | Version control; build systems; compilation units; linking; dependency management and reproducible builds | CSC-05.1, CSC-01.5 |
 | CSC-05.3 | Test design; unit, integration and system tests; assertions; test data and coverage limitations | CSC-01.4, CSC-05.1 |
 | CSC-05.4 | Debugging; fault isolation; tracing; instrumentation; static and dynamic analysis | CSC-05.2, CSC-05.3 |
-| CSC-05.5 | Software documentation; API contracts; review; maintenance and technical debt | CSC-05.1 through CSC-05.4 |
+| CSC-05.5 | Software documentation; API contracts; review; maintenance and technical debt | CSC-05.1, CSC-05.2, CSC-05.3, CSC-05.4 |
 
 ### CSC-06 — Data representation and translation
 **Current level: not studied**  
@@ -428,7 +428,7 @@ EEE supplies the circuit, device, signal, measurement and control knowledge need
 | EEE-01.3 | Network theorems; source transformations; Thévenin and Norton equivalents; superposition | EEE-01.2 |
 | EEE-01.4 | Capacitor and inductor behaviour; RC, RL and RLC transient response; time constants | EEE-01.1, EEE-01.2, MTH-08.1 |
 | EEE-01.5 | Sinusoidal steady state; impedance; phasors; AC power; frequency response foundations | EEE-01.2, MTH-10.1, MTH-10.2 |
-| EEE-01.6 | Circuit modelling; assumptions; loading; tolerances; interpretation of circuit behaviour | EEE-01.1 through EEE-01.5, MTH-11.1 |
+| EEE-01.6 | Circuit modelling; assumptions; loading; tolerances; interpretation of circuit behaviour | EEE-01.1, EEE-01.2, EEE-01.3, EEE-01.4, EEE-01.5, MTH-11.1 |
 
 ### EEE-02 — Electronic devices and circuits
 **Current level: not studied**  
@@ -467,7 +467,7 @@ EEE supplies the circuit, device, signal, measurement and control knowledge need
 | EEE-04.3 | Sensor principles; transducers; signal conditioning; analogue front ends | EEE-02.4, EEE-03.1 |
 | EEE-04.4 | Data acquisition; sampling; digitisation; logging and measurement records | EEE-03.5, EEE-04.1 |
 | EEE-04.5 | Measurement uncertainty; random and systematic error; significant figures; uncertainty propagation | MTH-07.4, MTH-07.6, EEE-04.1 |
-| EEE-04.6 | Experimental method; repeatability; comparison of measurement with prediction; evidence limits | PHY-01.1, PHY-02.1, EEE-04.1 through EEE-04.5, DES-03.1 |
+| EEE-04.6 | Experimental method; repeatability; comparison of measurement with prediction; evidence limits | PHY-01.1, PHY-02.1, EEE-04.1, EEE-04.2, EEE-04.3, EEE-04.4, EEE-04.5, DES-03.1 |
 
 ### EEE-05 — Control systems foundations
 **Current level: not studied**  
@@ -537,8 +537,8 @@ CPE is the central engineering domain for digital logic, computer organisation, 
 | CPE-04.3 | GPIO; timers; counters; interrupts; polling; latency and timing behaviour | CPE-04.1, CPE-04.2, CPE-01.6 |
 | CPE-04.4 | PWM; ADC and DAC; sensors; actuator interfaces; signal conditioning | CPE-04.3, EEE-02.5, EEE-04.3 |
 | CPE-04.5 | UART, SPI and I²C; serial protocols; bus timing; interface debugging | CPE-02.6, CPE-04.3, EEE-01.2 |
-| CPE-04.6 | Firmware architecture; state machines; resource limits; real-time constraints; watchdogs and fault handling | CPE-04.2 through CPE-04.5, MTH-08.4 |
-| CPE-04.7 | Reproducible firmware build, flashing, debugging and hardware validation | CPE-04.1 through CPE-04.6, EEE-04.2, CSC-05.4 |
+| CPE-04.6 | Firmware architecture; state machines; resource limits; real-time constraints; watchdogs and fault handling | CPE-04.2, CPE-04.3, CPE-04.4, CPE-04.5, MTH-08.4 |
+| CPE-04.7 | Reproducible firmware build, flashing, debugging and hardware validation | CPE-04.1, CPE-04.2, CPE-04.3, CPE-04.4, CPE-04.5, CPE-04.6, EEE-04.2, CSC-05.4 |
 
 ### CPE-05 — Hardware/software integration
 **Current level: not studied**  
@@ -567,7 +567,7 @@ SYS concerns the software and operational systems surrounding processors: low-le
 | SYS-01.2 | Memory layout; stack and heap; address spaces; alignment; representation and undefined behaviour concepts | SYS-01.1, CPE-02.1 |
 | SYS-01.3 | Compilation, assembly, linking and loading; ABI concepts; calling conventions | CSC-06.3, CPE-02.2, SYS-01.2 |
 | SYS-01.4 | Processes; files; file descriptors; system calls; command-line interfaces and process environment | SYS-01.3, CPE-02.6 |
-| SYS-01.5 | Debugging and memory diagnostics; sanitizers; tracing; fault isolation in low-level programs | SYS-01.1 through SYS-01.4, CSC-05.4 |
+| SYS-01.5 | Debugging and memory diagnostics; sanitizers; tracing; fault isolation in low-level programs | SYS-01.1, SYS-01.2, SYS-01.3, SYS-01.4, CSC-05.4 |
 
 ### SYS-02 — Operating systems
 **Current level: not studied**  
@@ -580,7 +580,7 @@ SYS concerns the software and operational systems surrounding processors: low-le
 | SYS-02.3 | Virtual memory; address translation; paging; allocation and memory protection | SYS-02.1, SYS-01.2, CPE-02.5 |
 | SYS-02.4 | File systems; storage abstractions; metadata; permissions and persistence | SYS-02.1, SYS-01.4 |
 | SYS-02.5 | Device drivers; I/O subsystems; buffering; DMA; peripheral abstractions | SYS-02.1, CPE-02.6, CPE-04.5 |
-| SYS-02.6 | OS design trade-offs; isolation; reliability; resource management and system behaviour | SYS-02.2 through SYS-02.5, DES-04.1 |
+| SYS-02.6 | OS design trade-offs; isolation; reliability; resource management and system behaviour | SYS-02.2, SYS-02.3, SYS-02.4, SYS-02.5, DES-04.1 |
 
 ### SYS-03 — Concurrency and parallel systems
 **Current level: not studied**  
@@ -605,7 +605,7 @@ SYS concerns the software and operational systems surrounding processors: low-le
 | SYS-04.3 | Transport protocols; ports; reliability; flow and congestion control; TCP and UDP concepts | SYS-04.2, CSC-03.1 |
 | SYS-04.4 | Application protocols; DNS; HTTP; client/server architecture; protocol semantics | SYS-04.3, SYS-01.4 |
 | SYS-04.5 | Sockets; network programming; debugging and packet-level observation | SYS-04.3, SYS-04.4, SYS-01.1 |
-| SYS-04.6 | Wireless and local networking principles; network performance, loss, latency and reliability | SYS-04.1 through SYS-04.3, MTH-07.4 |
+| SYS-04.6 | Wireless and local networking principles; network performance, loss, latency and reliability | SYS-04.1, SYS-04.2, SYS-04.3, MTH-07.4 |
 
 ### SYS-05 — Performance, reliability and resource behaviour
 **Current level: not studied**  
@@ -670,7 +670,7 @@ DES develops the ability to convert a need into a defensible, testable and evalu
 | DES-03.2 | Unit, integration, system and acceptance testing; hardware/software test strategies | DES-03.1, DES-02.3 |
 | DES-03.3 | Measurement-based validation; experimental comparison; uncertainty and limitations | DES-03.1, EEE-04.5 |
 | DES-03.4 | Fault analysis; root-cause reasoning; test coverage limits; regression testing | DES-03.2, CSC-05.4 |
-| DES-03.5 | Evidence records; reproducibility; technical review and acceptance decision | DES-03.2 through DES-03.4, HUM-01.1 |
+| DES-03.5 | Evidence records; reproducibility; technical review and acceptance decision | DES-03.2, DES-03.3, DES-03.4, HUM-01.1 |
 
 ### DES-04 — Engineering trade-offs, risk and constraints
 **Current level: not studied**  
@@ -682,7 +682,7 @@ DES develops the ability to convert a need into a defensible, testable and evalu
 | DES-04.2 | Risk identification; failure modes; safety and hazard reasoning; risk controls | DES-01.1, HUM-04.1, DES-03.1 |
 | DES-04.3 | Quantitative comparison; sensitivity; uncertainty; evidence-weighted decisions | MTH-07.4, MTH-11.4, DES-04.1 |
 | DES-04.4 | Lifecycle, sustainability, repairability, resource and environmental considerations | DES-04.1, HUM-04.4 |
-| DES-04.5 | Documented engineering judgement; limitations; justified rejection of alternatives | DES-02.2, DES-04.1 through DES-04.4, HUM-02.2 |
+| DES-04.5 | Documented engineering judgement; limitations; justified rejection of alternatives | DES-02.2, DES-04.1, DES-04.2, DES-04.3, DES-04.4, HUM-02.2 |
 
 ### DES-05 — Project execution and engineering documentation
 **Current level: not studied**  
@@ -693,7 +693,7 @@ DES develops the ability to convert a need into a defensible, testable and evalu
 | DES-05.1 | Project scope; deliverables; dependencies; milestones as project structure; resource planning | DES-01.2, DES-02.1 |
 | DES-05.2 | Versioned artefacts; repository organisation; build and test instructions; reproducibility | CSC-05.2, DES-03.5 |
 | DES-05.3 | Technical reports; design documents; diagrams; decision records; limitations and evidence | HUM-01.1, HUM-02.2, DES-03.5 |
-| DES-05.4 | Review, change tracking, handover and maintenance documentation | DES-05.1 through DES-05.3 |
+| DES-05.4 | Review, change tracking, handover and maintenance documentation | DES-05.1, DES-05.2, DES-05.3 |
 
 ---
 
@@ -721,7 +721,7 @@ HUM develops the ability to communicate accurately, reason from evidence, invest
 | HUM-02.1 | Claims, reasons, evidence and conclusions; validity; soundness; logical structure | MTH-06.1 |
 | HUM-02.2 | Evaluating evidence; assumptions; counterexamples; uncertainty; correlation and causation | HUM-02.1, MTH-07.1 |
 | HUM-02.3 | Detecting ambiguity, unsupported claims, misleading comparisons and common reasoning errors | HUM-02.1, HUM-02.2 |
-| HUM-02.4 | Constructing a defensible argument; considering alternatives; responding to objections | HUM-02.1 through HUM-02.3 |
+| HUM-02.4 | Constructing a defensible argument; considering alternatives; responding to objections | HUM-02.1, HUM-02.2, HUM-02.3 |
 
 ### HUM-03 — Research methods and source evaluation
 **Current level: not studied**  
@@ -741,7 +741,7 @@ HUM develops the ability to communicate accurately, reason from evidence, invest
 
 | Subtopic node | Knowledge required | Direct prerequisites |
 |---|---|---|
-| HUM-04.1 | Professional responsibility; duty of care; competence boundaries; safety and risk obligations | HUM-02.2, DES-04.2 |
+| HUM-04.1 | Professional responsibility; duty of care; competence boundaries; safety and risk obligations | HUM-02.2 |
 | HUM-04.2 | Privacy; data protection; consent; responsible handling of user and system data | HUM-04.1, SYS-06.1 |
 | HUM-04.3 | Intellectual property; copyright; open-source licences; attribution and reuse obligations | HUM-03.2, HUM-04.1 |
 | HUM-04.4 | Social and environmental impact; sustainability; accessibility; responsible deployment | HUM-04.1 |
@@ -783,7 +783,7 @@ The approved LANG constraints remain in force: no Nicos Weg and no flashcards. L
 | HUM-07.1 | Introductory sound/spelling correspondences; greetings; introductions; basic classroom and everyday expressions | None within this graph |
 | HUM-07.2 | Foundational A1 patterns; common verbs; articles; questions; negation; simple present-tense statements | HUM-07.1 |
 | HUM-07.3 | Short introductory listening, speaking and writing; simple unscripted exchange | HUM-07.1, HUM-07.2 |
-| HUM-07.4 | Trial evaluation: retention, willingness to continue and effect on German and English priorities | HUM-07.1 through HUM-07.3, LANG priority rules |
+| HUM-07.4 | Trial evaluation: retention, willingness to continue and effect on German and English priorities | HUM-07.1, HUM-07.2, HUM-07.3, LANG priority rules |
 
 ### HUM-08 — Sustained and critical reading
 **Current level: familiar**  
