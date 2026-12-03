@@ -1,7 +1,8 @@
 # Academic framework
 
-**Status:** Draft produced by Prompt 1. Awaiting approval. Prompt 2 does not start
-until this is approved.
+**Status:** **Approved 2026-12-03.** This is the top of the document hierarchy:
+it governs the curriculum architecture, the generation standards, the courses and the
+degree plan. Later documents may add to it but may not contradict it.
 
 **Scope of this document.** What the programme is for, what a graduate can do, what
 knowledge domains carry that, how it progresses across four years, and how those
@@ -229,7 +230,7 @@ other deadline.
 
 ---
 
-## 8. Open items and deferrals
+## 8. Open items and deferrals (not blocking approval)
 
 **Deferred, not decided here.**
 

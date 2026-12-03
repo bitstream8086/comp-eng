@@ -57,7 +57,8 @@ degree.
 
 | Step | Output | Gate |
 |---|---|---|
-| 1 | Academic framework + curriculum architecture + generation standard | approve |
+| 1 | Academic framework | **approved 2026-12-03** |
+| 1b | Curriculum architecture + generation standard | approve |
 | 2 | Course template + unit template | approve |
 | 3 | Prerequisite graph | approve |
 | 4 | Regenerated `00-bible.md` | **stop** |
@@ -105,15 +106,15 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 |---|---|
 | `programme/00-bible.md` | Draft under audit. Not approved. Must be regenerated against the generation rules. |
 | `programme/01-first-month.md` | Superseded draft. Must be rebuilt for Mon 2026-12-07 after the Bible is approved. |
-| `governance/00-academic-framework.md` | Draft from Prompt 1, awaiting approval. Thirteen graduate capabilities, eight domains, four-year progression, five principles. |
+| `governance/00-academic-framework.md` | **Approved 2026-12-03.** Thirteen graduate capabilities, eight domains, four-year progression, five principles. |
 | `programme/02-streams.md` | Draft for approval: four streams, each with a graduate capability and measurable outcomes. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
-| Academic framework | **Does not exist yet.** This is the next artifact. |
-| Curriculum architecture, generation standard, templates | **Do not exist yet.** |
+| Curriculum architecture, generation standard, templates | **Do not exist yet.** The next artifact is the curriculum architecture. |
 | Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
-The repository currently holds the *outputs* of the system and the *instructions*
-for building it. The system itself is the missing piece.
+The framework is approved. The repository still holds the *outputs* of the system
+and the *instructions* for building it; what is missing is the system between
+them — the architecture, generation standard and templates.
 
 ---
 
@@ -122,7 +123,7 @@ for building it. The system itself is the missing piece.
 ```
 README.md                          this index
 governance/                        the academic framework and the rules above courses
-  00-academic-framework.md         identity, capabilities, domains, progression
+  00-academic-framework.md         identity, capabilities, domains, progression — approved
 programme/                         the operative instructions and current outputs
   prompt-latest.md                 what is being built: degree / Scholar / full
   prompt-recent.md                 quality bar, defect list, approval gate, dates
