@@ -111,14 +111,15 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `programme/02-streams.md` | Draft for approval: four streams, each with a graduate capability and measurable outcomes. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
 | `governance/02-course-generation-standard.md.part1.md` | **Approved 2026-12-03 — Sub-prompt 3.1.** Nine-stage workflow and fourteen-section course specification structure, with Appendix 1A consistency mapping. |
-| `governance/02-course-generation-standard.md.part2.md` | **Approved 2026-12-03 — Sub-prompt 3.2.** §3 Scholar course structure, §4 unit assessment structure. Remaining parts and templates are not yet complete. |
+| `governance/02-course-generation-standard.md.part2.md` | **Approved 2026-12-03 — Sub-prompt 3.2.** §3 Scholar course structure and §4 unit assessment structure. |
 | `governance/02-course-generation-standard.md.part3.md` | **Approved 2026-12-03 — Sub-prompt 3.3.** §5 course-level assessment rules and §6 academic content-depth requirements. |
+| `governance/02-course-generation-standard.md.part4.md` | **Approved 2026-12-03 — Sub-prompt 3.4.** §7 mathematical standards, §8 programming standards and §9 laboratory/practical-work standards. |
 | Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
-The framework and the architecture are approved. The generation standard is being
-written in parts: parts 1 and 2 are approved; part 3 exists and awaits approval. The
+The framework and the architecture are approved. Parts 1–4 of the generation standard
+are approved; the remaining parts and templates have not yet been completed. The
 repository still holds the *outputs* of the system and the *instructions* for
-building it; still missing are the other parts of the standard and its templates.
+building it; the remaining generation rules and templates are still to be produced.
 
 ---
 
@@ -128,7 +129,11 @@ building it; still missing are the other parts of the standard and its templates
 README.md                          this index
 governance/                        the academic framework and the rules above courses
   00-academic-framework.md         identity, capabilities, domains, progression — approved
-  01-curriculum-architecture.md    course identity, levels, credits, prerequisites — draft
+  01-curriculum-architecture.md    course identity, levels, credits, prerequisites — approved
+  02-course-generation-standard.md.part1.md  workflow and fourteen-section specification — approved
+  02-course-generation-standard.md.part2.md  course and unit structure — approved
+  02-course-generation-standard.md.part3.md  assessment and content-depth standards — approved
+  02-course-generation-standard.md.part4.md  mathematical, programming and laboratory standards — approved
 programme/                         the operative instructions and current outputs
   prompt-latest.md                 what is being built: degree / Scholar / full
   prompt-recent.md                 quality bar, defect list, approval gate, dates
