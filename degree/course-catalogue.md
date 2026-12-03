@@ -712,7 +712,7 @@ A course listed more than once is one shared course, not duplicate delivery. The
 
 ### 3.4 Competitive Programming (CP)
 
-Required: `MTH-101`, `MTH-102`, `CSC-101`, `CSC-201`, `CSC-301`. `CSC-101` is CE-owned and `CSC-201` is CP-owned; both are shared programme courses. CP has two CP-owned catalogue courses, with its foundations shared across streams. `CSC-301` carries continuing CP development through advanced problem-solving, recurring independent practice, contest simulations, post-contest analysis and readiness review across the later academic stages; these are continuing activities within the CP stream, not an additional course or a fixed daily problem quota. NOI attempts remain subject to current official eligibility and readiness; IOI remains an aspiration, not a guaranteed outcome.
+Required: `MTH-101`, `MTH-102`, `CSC-101`, `CSC-201`, `CSC-301`. `CSC-101` is CE-owned and `CSC-201` is CP-owned; both are shared programme courses. CP has two CP-owned catalogue courses, with its foundations shared across streams. `CSC-301` carries continuing CP development through Stages 2–4: advanced problem-solving, recurring independent practice, contest simulations, post-contest analysis and readiness review; these are continuing activities within the CP stream, not an additional course or a fixed daily problem quota. NOI attempts remain subject to current official eligibility and readiness; IOI remains an aspiration, not a guaranteed outcome.
 
 ### 3.5 Languages (LANG)
 
