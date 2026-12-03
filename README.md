@@ -107,7 +107,7 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `programme/00-bible.md` | Draft under audit. Not approved. Must be regenerated against the generation rules. |
 | `programme/01-first-month.md` | Superseded draft. Must be rebuilt for Mon 2026-12-07 after the Bible is approved. |
 | `governance/00-academic-framework.md` | **Approved 2026-12-03**, with programme-owner corrections of the same date: thirteen graduate capabilities, eight domains, four-year progression, five principles, Q as a supporting specialisation. |
-| `governance/01-curriculum-architecture.md` | **Approved 2026-12-03** by programme-owner commissioning of Sub-prompt 3.1. Course identity, levels, classification, credits, prerequisites, laboratories, relationships. |
+| `governance/01-curriculum-architecture.md` | Original architecture **approved 2026-12-03**. Proposed amendment to §§2.4 and 10 adds the seven lifecycle statuses and semantic versioning; **awaiting programme-owner review**. Existing approved provisions remain authoritative until the amendment is approved. |
 | `programme/02-streams.md` | Draft for approval: four streams, each with a graduate capability and measurable outcomes. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
 | `governance/02-course-generation-standard.md.part1.md` | **Approved 2026-12-03 — Sub-prompt 3.1.** Nine-stage workflow and fourteen-section course specification structure, with Appendix 1A consistency mapping. |
@@ -117,12 +117,12 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/02-course-generation-standard.md.part5.md` | **Approved 2026-12-03 — Sub-prompt 3.5.** §10 Generator Directive. Part 6's QA audit definitions remain a hard dependency before any generated course can be approved. |
 | Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
-The framework and the architecture are approved. Parts 1–5 of the generation standard
-are approved. Part 6 must define the five QA audits before a generated course can pass
-the complete approval gate. The remaining generation-standard parts and templates have
-not yet been completed. The repository still holds the *outputs* of the system and the
-*instructions* for building it; the remaining generation rules and templates are still
-to be produced.
+The academic framework and the original curriculum architecture are approved. The
+architecture amendment to §§2.4 and 10 is a draft awaiting programme-owner review; its
+new lifecycle and versioning rules are not authoritative until approved. Parts 1–5 of
+the generation standard are approved. Part 6 must define the five QA audits before a
+generated course can pass the complete approval gate. The remaining generation-standard
+parts and templates have not yet been completed.
 
 ---
 
@@ -132,7 +132,7 @@ to be produced.
 README.md                          this index
 governance/                        the academic framework and the rules above courses
   00-academic-framework.md         identity, capabilities, domains, progression — approved
-  01-curriculum-architecture.md    course identity, levels, credits, prerequisites — approved
+  01-curriculum-architecture.md    course identity, levels, credits, prerequisites — approved; §§2.4/10 amendment under review
   02-course-generation-standard.md.part1.md  workflow and fourteen-section specification — approved
   02-course-generation-standard.md.part2.md  course and unit structure — approved
   02-course-generation-standard.md.part3.md  assessment and content-depth standards — approved
