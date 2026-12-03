@@ -1,16 +1,101 @@
 # comp-eng
 
-A self-directed Computer Engineering programme: one standing rulebook, one active
-four-week plan, and one progress tracker.
+A Computer Engineering curriculum, written as a **curriculum-generation system**
+rather than as a timetable.
 
-This is a planning repository. It contains no software. It exists so that the
-programme's rules, plan, and evidence live in one readable place instead of being
-spread across chat exports and questionnaires.
+The two files that define the job are `programme/prompt-latest.md` and
+`programme/prompt-recent.md`. They outrank every other file in this repository.
+Everything else either supplies content constraints or is an output that is still
+under audit.
 
-The programme is deliberately lopsided. Computer Engineering is the primary
-progression; Quantum is a supporting specialisation; competitive programming and
-mathematics support both. School obligations, O/L Literature, and eight school
-subjects run alongside and outrank the extracurricular work.
+---
+
+## The task
+
+**Build the generation system first, then generate from it.**
+
+Concretely:
+
+1. **Academic framework** — what a Computer Engineering graduate must be able to do,
+   expressed as knowledge domains with required proficiency, the courses responsible
+   for each, and the assessment that proves it.
+2. **Curriculum architecture** — the standard identity of a course (code, title,
+   domain, level, credits, prerequisites, type, delivery) and the course categories
+   (foundation, core, supporting, laboratory, advanced, elective, capstone).
+3. **Generation rules** — a mandatory rulebook every course must satisfy: design
+   backwards from capability, make every outcome assessable, justify every
+   prerequisite, control scope and exclusions, and increase intellectual difficulty
+   by level. A course may not invent prerequisites or omit outcomes.
+4. **Templates** — one mandatory course template, one learning-unit template, plus
+   laboratory, project and assessment templates.
+5. **Progression graph** — dependencies before semesters. No circular prerequisites.
+6. **Degree plan** — only after the graph: semesters, credits, required versus
+   elective, laboratory minimum, project requirement, graduation rules.
+7. **Audit** — coverage, progression, workload, overlap, and graduate competencies.
+8. **Publish**.
+
+`programme/prompt-latest.md` fixes the three decisions that shape all of this:
+
+- **Programme scope: degree** — a four-year programme, not a loose topic list.
+- **Course presentation: OCW Scholar** — structured for independent study.
+- **Course depth: full** — course specifications, units, resources, assessments.
+
+`programme/prompt-recent.md` fixes the quality bar and the immediate order:
+
+1. Audit the existing plans against the intake answers.
+2. Rebuild `programme/00-bible.md` cleanly against those rules.
+3. **Stop for approval.**
+4. Only then rebuild `programme/01-first-month.md`, starting
+   **Monday 2026-12-07** and running to **Sunday 2027-01-03**.
+
+This is an independent, MIT-inspired curriculum. It does not confer an accredited
+degree.
+
+---
+
+## Order of work
+
+| Step | Output | Gate |
+|---|---|---|
+| 1 | Academic framework + curriculum architecture + generation standard | approve |
+| 2 | Course template + unit template | approve |
+| 3 | Prerequisite graph | approve |
+| 4 | Regenerated `00-bible.md` | **stop** |
+| 5 | Rebuilt `01-first-month.md` (Mon 2026-12-07) | approve, then run |
+| 6 | Course specifications, then materials | audit |
+| 7 | Monthly review against actual output, not intended output | — |
+
+Nothing downstream of a gate is written before that gate is approved. In
+particular, Month 1 is never written before the Bible it derives from.
+
+---
+
+## Precedence
+
+The prompts and the intake answers govern different things, so there are two axes.
+
+**What to build (structure and order):**
+
+1. `programme/prompt-latest.md` — scope, presentation, depth, framework, generation
+   standards, repository layout.
+2. `programme/prompt-recent.md` — quality bar, defect list, approval gate, Month 1
+   start date.
+
+**What the content must satisfy (constraints and facts):**
+
+1. `sources/clarification.md` — latest answers; overrides earlier answers.
+2. `sources/programme-brief.md` — goals, honest starting level, budget, equipment.
+3. `sources/prompts-history.md` — the owner's own corrections.
+4. `sources/originality-rule.md` — do not reuse another AI's first draft.
+5. Verified primary sources — course catalogues, syllabi, current local prices.
+
+**Outputs under audit, never sources:**
+
+- `programme/00-bible.md`
+- `programme/01-first-month.md`
+
+`archive/` has no authority. The exported roadmap in `archive/chat-exports/` is
+excluded as a source by `sources/prompts-history.md`; it is reference reading only.
 
 ---
 
@@ -18,47 +103,15 @@ subjects run alongside and outrank the extracurricular work.
 
 | Document | State |
 |---|---|
-| `programme/00-bible.md` | Draft. Marked "ready for approval audit". **Not approved.** |
-| `programme/01-first-month.md` | Draft. Marked "ready for approval audit". **Not approved, not started.** |
+| `programme/00-bible.md` | Draft under audit. Not approved. Must be regenerated against the generation rules. |
+| `programme/01-first-month.md` | Superseded draft. Must be rebuilt for Mon 2026-12-07 after the Bible is approved. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
+| Academic framework | **Does not exist yet.** This is the next artifact. |
+| Curriculum architecture, generation standard, templates | **Do not exist yet.** |
+| Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
-Nothing in this repository is approved. The Bible is the single authoritative
-programme document and is also a draft: it is the document to audit and approve
-before Month 1 is run. Month 1 is derived from the Bible and must never override
-it — where they disagree, the Bible wins and Month 1 gets corrected.
-
----
-
-## How to read this repository
-
-Read in this order:
-
-1. **`programme/00-bible.md`** — standing rules, stream specifications, resources,
-   prerequisite map, capacity modes, hardware roadmap. Read it whole, top to bottom.
-2. **`programme/01-first-month.md`** — the current four-week ordered plan generated
-   from the Bible.
-3. **`programme/tracker.csv`** — the long-format record filled in each Sunday.
-
-The `sources/` and `archive/` folders are context, not instructions. A reader who
-only wants the programme needs the three files above.
-
----
-
-## Source precedence
-
-The Bible is derived from the intake sources below. When the Bible and a source
-conflict, the source wins and the Bible is corrected — never the reverse.
-
-1. `sources/clarification.md` — the latest answers; overrides everything earlier.
-2. `sources/programme-brief.md`
-3. `sources/prompts-history.md`
-4. `sources/originality-rule.md`
-5. `programme/00-bible.md`
-6. Verified primary sources (course catalogues, syllabi, current local prices)
-
-`archive/` has no authority at all. It is kept only so the programme's own history
-is auditable. The exported ChatGPT roadmap in `archive/chat-exports/` is explicitly
-excluded as a source by `sources/prompts-history.md`; it is reference reading.
+The repository currently holds the *outputs* of the system and the *instructions*
+for building it. The system itself is the missing piece.
 
 ---
 
@@ -66,70 +119,89 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading.
 
 ```
 README.md                          this index
-sources/                           intake answers the programme was built from
-  programme-brief.md               the long intake form (goals, current level, budget)
-  clarification.md                 later answers; highest priority
-  prompts-history.md               the user's own corrections and requirements
-  originality-rule.md              one-line rule: do not reuse another AI's first draft
-programme/                         the programme itself
-  00-bible.md                      standing rules, streams, resources, prerequisites
-  01-first-month.md                current four-week ordered plan
+programme/                         the operative instructions and current outputs
+  prompt-latest.md                 what is being built: degree / Scholar / full
+  prompt-recent.md                 quality bar, defect list, approval gate, dates
+  00-bible.md                      current rulebook output (under audit)
+  01-first-month.md                current four-week plan (superseded)
   tracker.csv                      one row per stream per week
-archive/chat-exports/              exported conversations, kept for history only
+sources/                           intake answers the content must satisfy
+  clarification.md                 latest answers; highest content priority
+  programme-brief.md               goals, starting level, budget, equipment
+  prompts-history.md               the owner's corrections and requirements
+  originality-rule.md              do not reuse another AI's first draft
+archive/chat-exports/              exported conversations, history only
   2026-12-02-computer-engineering-roadmap.md
-  2026-12-02-bible-revision-request.md
-  2026-12-03-mit-course-structure.md
 ```
+
+Intended layout once the system documents exist, following `prompt-latest.md`:
+
+```
+governance/       academic framework, curriculum rules, generation rules,
+                  assessment standards, revision policy
+degree/           overview, graduation requirements, curriculum map,
+                  prerequisite graph, semester plan
+courses/          mathematics, physics, computer science, electrical engineering,
+                  computer engineering
+templates/        course, unit, laboratory, project, assessment
+resources/        textbooks, software, reference courses
+quality-assurance/ curriculum audit, course review
+```
+
+These directories are not created yet, because empty directories are not a
+curriculum. They get created with their documents.
 
 ---
 
-## Standing constraints (summary)
+## Standing constraints
 
-The Bible is authoritative; this is only a reminder of what may not be traded away.
+The intake answers decide the content; these may not be traded away.
 
 - **Free and FOSS only.** No Windows, no subscriptions, no paid courses. Library
   copies count as free. Hardware budget `Rs. 2,000–5,000/month`, costed in LKR.
 - **No clock arithmetic.** Tasks are defined by concrete units and outputs. The only
-  fixed durations are the 3-hour O/L Literature paper, timed school papers sat at
-  their official length, and 15 minutes of daily reading.
-- **The user marks their own papers.** No AI marking, no AI-generated model papers.
-- **German outranks French**, and French is a four-week trial only. No flashcards,
-  no *Nicos Weg*.
-- **School obligations are protected.** They are reduced last when capacity falls,
-  never displaced by technical work.
+  fixed durations are the 3-hour O/L Literature paper, timed school papers at their
+  official length, and 15 minutes of daily reading.
+- **The owner marks their own papers.** No AI marking, no AI model papers.
+- **German outranks French**; French is a four-week trial. No flashcards, no
+  *Nicos Weg*.
+- **School obligations are protected** and are reduced last.
 - **One ordered daily queue.** No two-slot structure, no printable checklists, no
   imposed diary format, no before-school or commute study.
 
 ---
 
-## Known open issues
+## Defects to correct in the regenerated Bible
 
-These are unresolved contradictions inside the current drafts. They are listed here
-rather than silently patched, because each needs a decision from the programme's
-owner.
+These are carried from `prompt-recent.md`, still open, and must not be copied
+forward:
 
 1. **Which O/L novel is being taught.** `sources/clarification.md` ticks both *The
    Vendor of Sweets* and *The Prince and the Pauper* while asking "which ONE", and
-   records five chapters of *Vendor* already read. The Bible and Month 1 both plan
-   *The Prince and the Pauper* first and defer *Vendor* indefinitely. That is a
-   silent resolution of a real ambiguity.
+   records five chapters of *Vendor* already read. The plan silently assumes
+   *Prince and the Pauper* first. The Bible must either state the assumption or make
+   the Literature section conditional.
 2. **Sunday is overloaded.** Month 1 gives Sunday three technical sittings — CE
    integration, a Mathematics short block, and a CP short sitting — against the
-   Bible's two-technical-per-day limit (§2.4) and its Sunday allocation (§11.3). It
-   also makes the week 8.5 blocks instead of the stated 8.
-3. **Month 1 assumes a full school vacation** for all four weeks, while the Bible's
-   default day type for Monday–Thursday is School Day. If school is in session, the
-   attendance-flip rule re-times blocks and the week no longer fits as written.
-4. **Month 1 carries no dates.** It is written as relative weeks and defers ISO
-   dates to the tracker. The superseded dated draft has been removed from the tree;
-   it remains in git history if its calendar is wanted.
+   two-technical-per-day limit (§2.4) and the Sunday allocation (§11.3), making the
+   week 8.5 blocks instead of 8.
+3. **Month 1 assumes a full school vacation** for all four weeks, while the default
+   day type for Monday–Thursday is School Day. If school is in session, the
+   attendance-flip rule re-times blocks.
+4. **Month 1 has no dates.** It must start Mon 2026-12-07 and end Sun 2027-01-03,
+   with the school-paper rotation Mathematics → Science → History → BAS and the
+   *Prince and the Pauper* midpoint gate on Sun 2027-01-03, so no P&P questions
+   appear in any Month 1 paper.
+5. **Tracker schema.** Fixed: `tracker.csv` now uses the long format the Bible
+   specifies (`week,dates,stream,output,status,paper_score,error_pattern_1,
+   error_pattern_2,notes`), one row per stream per week.
 
 ---
 
-## Maintaining the programme
+## Maintaining the repository
 
-- Change the Bible first, then regenerate Month 1. Never patch Month 1 alone.
-- Review monthly against actual output, not intended output, and choose Minimum,
-  Standard, or Extended capacity for the next month (Bible §§12, 15.2).
-- Record one tracker row per active stream per week, including streams that were
-  paused or dropped that week.
+- Change the standards first, then regenerate the Bible, then Month 1.
+- Review monthly against actual output and choose Minimum, Standard or Extended
+  capacity for the next month (Bible §§12, 15.2).
+- Record one tracker row per active stream per week, including streams paused or
+  dropped that week.
