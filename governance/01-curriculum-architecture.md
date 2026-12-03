@@ -4,7 +4,7 @@
 **Depends on:** `governance/00-academic-framework.md` (approved 2026-12-03; corrected by programme-owner decision on 2026-12-03).  
 **Scope:** Course identity, academic levels, classification, credits and workload, prerequisite/corequisite rules, laboratory/project expectations, and course relationships.
 
-This document defines how courses are represented and connected. It does not define an actual course catalogue, list course titles, allocate courses to years or semesters, or determine total programme credits.
+This document defines how courses are represented and connected. It does not define an actual course catalogue, list course titles, allocate courses to academic stages, calendar years or semesters, or determine total programme credits.
 
 ---
 
@@ -111,9 +111,9 @@ The level indicates the intellectual demand, assumed preparation and independenc
 3. A higher-level course may review foundational material, but that review does not lower its overall level.
 4. A course must not rely on knowledge that has not been taught or explicitly established as prerequisite or readiness knowledge.
 5. Level 500 is optional enrichment. It is not required to complete the programme and does not imply admission to, completion of, or accreditation as a postgraduate qualification.
-6. Academic levels are not calendar years. A learner may reach a higher-level course when its prerequisites are met; no course is assigned to a particular year by this document.
+6. Academic levels are not calendar years. A learner may reach a higher-level course when its prerequisites are met; no course is assigned to a particular academic stage or calendar year by this document.
 
-The programme's four-year stages in the academic framework and the five course levels are related but not interchangeable.
+The programme's four academic stages in the academic framework and the five course levels are related but not interchangeable.
 
 ---
 
@@ -484,7 +484,7 @@ This document defines the course-level architecture only.
 It does not:
 
 - List actual courses.
-- Allocate courses to years, terms or semesters.
+- Allocate courses to academic stages, calendar years, terms or semesters.
 - Set total programme credits.
 - Establish elective credit totals.
 - Build the prerequisite graph.
