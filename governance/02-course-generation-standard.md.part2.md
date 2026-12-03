@@ -1,6 +1,6 @@
 # Course generation standard — Part 2: Scholar learning structure and unit assessment
 
-**Status:** Draft — Sub-prompt 3.2; awaiting programme-owner approval.  
+**Status:** Approved 2026-12-03 after programme-owner review and verification.  
 **Depends on:** Approved academic framework; approved curriculum architecture; approved Part 1 of the course generation standard.  
 **Scope:** Course presentation, the course → unit → session learning hierarchy, session components, and the four structural types of unit assessment. This part does not create course content or reusable templates, and does not establish grading rules, assessment weights, pass thresholds or subject-specific assessment standards.
 
@@ -64,7 +64,7 @@ Each unit must explicitly define:
 - Its ordered **Learning sessions**.
 - The required and supplementary **Resources** used in the unit.
 - Its **Entry assessment**, **Formative assessment** and **Unit assessment** structure.
-- The cumulative-assessment checkpoint or checkpoints in which its learning is included.
+- The cumulative-assessment checkpoint or checkpoints in which its learning is included. Where a course has only one learning unit, the unit record must state under Part 1's not-applicable rule why cross-unit cumulative assessment does not apply; §4.4 defines the reason that justification must give.
 - The evidence by which the learner can check progress and demonstrate the unit's outcomes.
 
 A unit may use part, chapter or topic labels to group sessions for navigation. Such labels are not an additional formal level and must not obscure the unit → session relationship.
@@ -154,7 +154,7 @@ Formative assessment may be embedded in instruction and does not require a separ
 
 **What is sufficient:**
 
-- The learner completes and retains or submits the required response or artefact. Its form must fit the unit's **Instructional character** and outcomes; it may be written work, a problem solution, computational output, a design artefact, a laboratory record or another justified form.
+- The learner produces and retains in their own course record the required response or artefact. Its form must fit the unit's **Instructional character** and outcomes; it may be written work, a problem solution, computational output, a design artefact, a laboratory record or another justified form.
 - The assessment identifies which unit outcomes it measures and connects them to the course **Learning outcomes**.
 - The learner is provided with answer material, worked solutions, assessment criteria, test cases or another suitable method for checking the evidence independently.
 - The evidence and checking method make it possible to identify which outcomes have and have not been demonstrated.
@@ -181,6 +181,6 @@ This section does not set numeric grade thresholds, assessment weights, pass rul
 
 ### 4.5 Assessment-structure boundary
 
-This section defines assessment placement, purpose, evidence and the means of independent checking. It does not set grade scales, pass thresholds, assessment weights, examination duration, permitted attempts, resubmission policy or academic-integrity procedures. Those matters are reserved for the later assessment-rules sub-prompt.
+This section defines assessment placement, purpose, evidence and the means of independent checking. It does not set grade scales, pass thresholds, assessment weights, general examination duration, permitted attempts, resubmission policy or academic-integrity procedures. Those matters are reserved for the later assessment-rules sub-prompt. This section does not prohibit a time-bounded performance outcome: where an outcome itself depends on meeting a stated deadline or performance target, such as a real-time system requirement or contest-style algorithmic performance, the timing condition is part of the outcome's evidence condition and must be stated in the unit's assessment criteria. General examination duration and permitted attempts remain governed by the assessment-rules section.
 
 All assessment material must support the programme's self-marking model. The learner checks their own work against supplied solutions, explanations, criteria or reproducible tests. AI must not grade work or assign marks.
