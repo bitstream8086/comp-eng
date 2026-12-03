@@ -59,7 +59,7 @@ degree.
 |---|---|---|
 | 1 | Academic framework | **approved 2026-12-03** |
 | 1b | Curriculum architecture + generation standard | approve |
-| 2 | Five canonical templates: course, unit, laboratory, project and assessment | approve |
+| 2 | Five canonical templates: course, unit, laboratory, project and assessment | **approved 2026-12-03 — Prompt 5** |
 | 3 | Prerequisite graph | approve |
 | 4 | Regenerated `00-bible.md` | **stop** |
 | 5 | Rebuilt `01-first-month.md` (Mon 2026-12-07) | approve, then run |
@@ -110,11 +110,11 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/01-curriculum-architecture.md` | **Approved 2026-12-03**, including the §§2.4 and 10 amendment defining seven course lifecycle statuses, transition rules and semantic versioning. |
 | `programme/02-streams.md` | **Approved 2026-12-03 — Prompt 4.** Four-stream architecture with CE, Q, CP and LANG capabilities/outcomes, progression, evidence, review criteria and eight-domain mapping. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
-| `templates/course-template.md` | **Draft — Prompt 5**, awaiting approval. Fourteen-section course specification and derived homepage view. |
-| `templates/unit-template.md` | **Draft — Prompt 5**, awaiting approval. Nine-section learning-unit record with required ten-function session specification. |
-| `templates/laboratory-template.md` | **Draft — Prompt 5**, awaiting approval. Laboratory/experimental activity, safety, procedure, data, uncertainty and self-check. |
-| `templates/project-template.md` | **Draft — Prompt 5**, awaiting approval. Requirements-led design/project brief, verification, deliverables and performance-band rubric. |
-| `templates/assessment-template.md` | **Draft — Prompt 5**, awaiting approval. Outcome-mapped task, marks, answer/self-check, reproducibility and coverage. |
+| `templates/course-template.md` | **Approved 2026-12-03 — Prompt 5.** Fourteen-section course specification and derived homepage view. |
+| `templates/unit-template.md` | **Approved 2026-12-03 — Prompt 5.** Nine-section learning-unit record with required ten-function session specification. |
+| `templates/laboratory-template.md` | **Approved 2026-12-03 — Prompt 5.** Laboratory/experimental activity, safety, procedure, data, uncertainty and self-check. |
+| `templates/project-template.md` | **Approved 2026-12-03 — Prompt 5.** Requirements-led design/project brief, verification, deliverables and performance-band rubric. |
+| `templates/assessment-template.md` | **Approved 2026-12-03 — Prompt 5.** Outcome-mapped task, marks, answer/self-check, reproducibility and coverage. |
 | `governance/02-course-generation-standard.md` | **Assembled and approved 2026-12-03.** Complete course-generation standard, §§1–13, concatenating approved Parts 1–6. | 
 | `governance/02-course-generation-standard.md.part1.md` | **Approved 2026-12-03 — Sub-prompt 3.1.** Nine-stage workflow and fourteen-section course specification structure, with Appendix 1A consistency mapping. |
 | `governance/02-course-generation-standard.md.part2.md` | **Approved 2026-12-03 — Sub-prompt 3.2.** §3 Scholar course structure and §4 unit assessment structure. |
@@ -126,9 +126,8 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 
 The academic framework, curriculum architecture and four-stream architecture are
 approved. All six parts of the course-generation standard (§§1–13) are approved and
-assembled in `governance/02-course-generation-standard.md`. Prompt 5's five canonical
-templates have been drafted and await programme-owner approval. Individual source-part
-files remain retained as reviewable records.
+assembled in `governance/02-course-generation-standard.md`. Prompt 5's five canonical templates were approved by the programme owner on 2026-12-03.
+Individual source-part files remain retained as reviewable records.
 
 ---
 
