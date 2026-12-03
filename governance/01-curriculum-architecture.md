@@ -1,6 +1,6 @@
 # Curriculum architecture
 
-**Status:** Draft produced under Prompt 2; awaiting programme-owner approval.  
+**Status:** Approved 2026-12-03 by programme-owner commissioning of Sub-prompt 3.1.  
 **Depends on:** `governance/00-academic-framework.md` (approved 2026-12-03; corrected by programme-owner decision on 2026-12-03).  
 **Scope:** Course identity, academic levels, classification, credits and workload, prerequisite/corequisite rules, laboratory/project expectations, and course relationships.
 
