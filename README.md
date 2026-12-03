@@ -106,15 +106,16 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 |---|---|
 | `programme/00-bible.md` | Draft under audit. Not approved. Must be regenerated against the generation rules. |
 | `programme/01-first-month.md` | Superseded draft. Must be rebuilt for Mon 2026-12-07 after the Bible is approved. |
-| `governance/00-academic-framework.md` | **Approved 2026-12-03.** Thirteen graduate capabilities, eight domains, four-year progression, five principles. |
+| `governance/00-academic-framework.md` | **Approved 2026-12-03**, with programme-owner corrections of the same date: thirteen graduate capabilities, eight domains, four-year progression, five principles, Q as a supporting specialisation. |
+| `governance/01-curriculum-architecture.md` | Draft from Prompt 2, awaiting approval. Course identity, levels, classification, credits, prerequisites, laboratories, relationships. |
 | `programme/02-streams.md` | Draft for approval: four streams, each with a graduate capability and measurable outcomes. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
-| Curriculum architecture, generation standard, templates | **Do not exist yet.** The next artifact is the curriculum architecture. |
+| Generation standard, course/unit/laboratory/project templates | **Do not exist yet.** The next artifact is the generation standard. |
 | Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
-The framework is approved. The repository still holds the *outputs* of the system
-and the *instructions* for building it; what is missing is the system between
-them — the architecture, generation standard and templates.
+The framework is approved and the architecture is drafted and awaiting approval.
+The repository still holds the *outputs* of the system and the *instructions* for
+building it; still missing is the generation standard and its templates.
 
 ---
 
@@ -124,6 +125,7 @@ them — the architecture, generation standard and templates.
 README.md                          this index
 governance/                        the academic framework and the rules above courses
   00-academic-framework.md         identity, capabilities, domains, progression — approved
+  01-curriculum-architecture.md    course identity, levels, credits, prerequisites — draft
 programme/                         the operative instructions and current outputs
   prompt-latest.md                 what is being built: degree / Scholar / full
   prompt-recent.md                 quality bar, defect list, approval gate, dates
