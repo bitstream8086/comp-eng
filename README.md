@@ -59,7 +59,7 @@ degree.
 |---|---|---|
 | 1 | Academic framework | **approved 2026-12-03** |
 | 1b | Curriculum architecture + generation standard | approve |
-| 2 | Course template + unit template | approve |
+| 2 | Five canonical templates: course, unit, laboratory, project and assessment | approve |
 | 3 | Prerequisite graph | approve |
 | 4 | Regenerated `00-bible.md` | **stop** |
 | 5 | Rebuilt `01-first-month.md` (Mon 2026-12-07) | approve, then run |
@@ -110,6 +110,11 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/01-curriculum-architecture.md` | **Approved 2026-12-03**, including the §§2.4 and 10 amendment defining seven course lifecycle statuses, transition rules and semantic versioning. |
 | `programme/02-streams.md` | **Approved 2026-12-03 — Prompt 4.** Four-stream architecture with CE, Q, CP and LANG capabilities/outcomes, progression, evidence, review criteria and eight-domain mapping. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
+| `templates/course-template.md` | **Draft — Prompt 5**, awaiting approval. Fourteen-section course specification and derived homepage view. |
+| `templates/unit-template.md` | **Draft — Prompt 5**, awaiting approval. Nine-section learning-unit record with required ten-function session specification. |
+| `templates/laboratory-template.md` | **Draft — Prompt 5**, awaiting approval. Laboratory/experimental activity, safety, procedure, data, uncertainty and self-check. |
+| `templates/project-template.md` | **Draft — Prompt 5**, awaiting approval. Requirements-led design/project brief, verification, deliverables and performance-band rubric. |
+| `templates/assessment-template.md` | **Draft — Prompt 5**, awaiting approval. Outcome-mapped task, marks, answer/self-check, reproducibility and coverage. |
 | `governance/02-course-generation-standard.md` | **Assembled and approved 2026-12-03.** Complete course-generation standard, §§1–13, concatenating approved Parts 1–6. | 
 | `governance/02-course-generation-standard.md.part1.md` | **Approved 2026-12-03 — Sub-prompt 3.1.** Nine-stage workflow and fourteen-section course specification structure, with Appendix 1A consistency mapping. |
 | `governance/02-course-generation-standard.md.part2.md` | **Approved 2026-12-03 — Sub-prompt 3.2.** §3 Scholar course structure and §4 unit assessment structure. |
@@ -119,11 +124,11 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/02-course-generation-standard.md.part6.md` | **Approved 2026-12-03 — Sub-prompt 3.6.** §§11–13 CG rules, five QA audits, course readiness and semantic versioning. |
 | Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
-The academic framework and the curriculum architecture, including the lifecycle and
-versioning amendment, are approved. All six parts of the course-generation standard
-(§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`.
-The individual part files are retained as reviewable source records. The course-generation
-standard is complete; the approved course and unit templates remain to be produced.
+The academic framework, curriculum architecture and four-stream architecture are
+approved. All six parts of the course-generation standard (§§1–13) are approved and
+assembled in `governance/02-course-generation-standard.md`. Prompt 5's five canonical
+templates have been drafted and await programme-owner approval. Individual source-part
+files remain retained as reviewable records.
 
 ---
 
@@ -141,12 +146,18 @@ governance/                        the academic framework and the rules above co
   02-course-generation-standard.md.part4.md  mathematical, programming and laboratory standards — approved
   02-course-generation-standard.md.part5.md  generator directive — approved
   02-course-generation-standard.md.part6.md  CG rules, QA audits and versioning — approved
+templates/                         canonical output structures — Prompt 5 drafts awaiting approval
+  course-template.md               fourteen-section course specification
+  unit-template.md                 nine-section learning-unit record
+  laboratory-template.md           laboratory/experimental activity record
+  project-template.md              design/project brief and rubric
+  assessment-template.md           assessment instrument and self-check record
 programme/                         the operative instructions and current outputs
   prompt-latest.md                 what is being built: degree / Scholar / full
   prompt-recent.md                 quality bar, defect list, approval gate, dates
   00-bible.md                      current rulebook output (under audit)
   01-first-month.md                current four-week plan (superseded)
-  02-streams.md                    four-stream architecture, draft awaiting approval
+  02-streams.md                    four-stream architecture — approved
   tracker.csv                      one row per stream per week
 sources/                           intake answers the content must satisfy
   clarification.md                 latest answers; highest content priority
@@ -166,7 +177,7 @@ degree/           overview, graduation requirements, curriculum map,
                   prerequisite graph, semester plan
 courses/          mathematics, physics, computer science, electrical engineering,
                   computer engineering
-templates/        course, unit, laboratory, project, assessment
+templates/        course, unit, laboratory, project, assessment — canonical templates
 resources/        textbooks, software, reference courses
 quality-assurance/ curriculum audit, course review
 ```
