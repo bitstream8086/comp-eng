@@ -107,10 +107,10 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `programme/00-bible.md` | Draft under audit. Not approved. Must be regenerated against the generation rules. |
 | `programme/01-first-month.md` | Superseded draft. Must be rebuilt for Mon 2026-12-07 after the Bible is approved. |
 | `governance/00-academic-framework.md` | **Approved 2026-12-03**, with programme-owner corrections of the same date: thirteen graduate capabilities, eight domains, four-year progression, five principles, Q as a supporting specialisation. |
-| `governance/01-curriculum-architecture.md` | Draft from Prompt 2, awaiting approval. Course identity, levels, classification, credits, prerequisites, laboratories, relationships. |
+| `governance/01-curriculum-architecture.md` | **Approved 2026-12-03** by programme-owner commissioning of Sub-prompt 3.1. Course identity, levels, classification, credits, prerequisites, laboratories, relationships. |
 | `programme/02-streams.md` | Draft for approval: four streams, each with a graduate capability and measurable outcomes. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
-| Generation standard, course/unit/laboratory/project templates | **Do not exist yet.** The next artifact is the generation standard. |
+| `governance/02-course-generation-standard.md.part1.md` | **Draft — Sub-prompt 3.1**, awaiting approval. Nine-stage workflow and fourteen-section course specification structure. Remaining generation-standard parts and templates are not yet complete. |
 | Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
 The framework is approved and the architecture is drafted and awaiting approval.
