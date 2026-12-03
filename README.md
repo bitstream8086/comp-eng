@@ -112,10 +112,11 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
 | `governance/02-course-generation-standard.md.part1.md` | **Approved 2026-12-03 — Sub-prompt 3.1.** Nine-stage workflow and fourteen-section course specification structure, with Appendix 1A consistency mapping. |
 | `governance/02-course-generation-standard.md.part2.md` | **Approved 2026-12-03 — Sub-prompt 3.2.** §3 Scholar course structure, §4 unit assessment structure. Remaining parts and templates are not yet complete. |
+| `governance/02-course-generation-standard.md.part3.md` | **Draft — Sub-prompt 3.3**, awaiting approval. §5 course-level assessment rules and §6 academic content-depth requirements. |
 | Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
 The framework and the architecture are approved. The generation standard is being
-written in parts: part 1 is approved, part 2 exists and awaits approval. The
+written in parts: parts 1 and 2 are approved; part 3 exists and awaits approval. The
 repository still holds the *outputs* of the system and the *instructions* for
 building it; still missing are the other parts of the standard and its templates.
 
