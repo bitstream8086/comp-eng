@@ -169,11 +169,13 @@ Typical deliverable categories, where relevant: source files; executable/build a
 
 For every major project, provide a published rubric. Each criterion must have a performance descriptor for every band. A band label without a criterion-specific description is not sufficient.
 
-| Criterion ID | Criterion and outcome mapping | Performance band 1: [label] | Performance band 2: [label] | Performance band 3: [label] | Performance band 4: [label] | Maximum marks |
-|---|---|---|---|---|---|---:|
-| RUB-01 | [Criterion and LO-IDs] | [Observable descriptor] | [Observable descriptor] | [Observable descriptor] | [Observable descriptor] | [Marks] |
+| Criterion ID | Criterion and outcome mapping | Performance band ID | Band label | Observable descriptor for this criterion and band | Marks or range |
+|---|---|---|---|---|---|
+| RUB-01 | [Criterion and LO-IDs] | BAND-01 | [Band label] | [Observable performance descriptor] | [Marks/range] |
+| RUB-01 | [Same criterion and LO-IDs] | BAND-02 | [Band label] | [Observable performance descriptor] | [Marks/range] |
+| [Next criterion ID] | [Criterion and LO-IDs] | BAND-01 | [Band label] | [Observable performance descriptor] | [Marks/range] |
 
-Add or remove bands only through an explicit project rubric definition. Each descriptor must describe observable quality for that criterion. Publish mark allocation before the attempt.
+Add one row for every criterion/performance-band combination. Every criterion must have a descriptor in every band defined for this project; no fixed number of bands is imposed. Each descriptor must describe observable quality for that criterion. Publish mark allocation before the attempt. A traceability illustration is REQ-01 → TEST-01 → EVID-01 → LO-01: requirement, verification test, retained evidence and outcome must refer to the same claimed performance.
 
 ### 11.3 Self-check and feedback
 [REQUIRED: explain how the learner compares the deliverables and evidence against requirements and rubric descriptors. AI must not assign marks or grade the project.]
