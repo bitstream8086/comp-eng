@@ -1,6 +1,6 @@
 # Curriculum architecture
 
-**Status:** Original architecture approved 2026-12-03 by programme-owner commissioning of Sub-prompt 3.1. Proposed amendment to §§2.4 and 10 prepared 2026-12-03; amendment awaits programme-owner review. Until approval, the previously approved text remains authoritative.  
+**Status:** Original architecture approved 2026-12-03 by programme-owner commissioning of Sub-prompt 3.1. Amendments to §§2.4 and 10, adding course lifecycle statuses and semantic versioning, approved by the programme owner on 2026-12-03.  
 **Depends on:** `governance/00-academic-framework.md` (approved 2026-12-03; corrected by programme-owner decision on 2026-12-03).  
 **Scope:** Course identity, academic levels, classification, credits and workload, prerequisite/corequisite rules, laboratory/project expectations, and course relationships.
 
