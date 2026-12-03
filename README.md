@@ -105,7 +105,7 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 |---|---|
 | `programme/00-bible.md` | Draft under audit. Not approved. Must be regenerated against the generation rules. |
 | `programme/01-first-month.md` | Superseded draft. Must be rebuilt for Mon 2026-12-07 after the Bible is approved. |
-| `governance/00-academic-framework.md` | Draft from Prompt 1, awaiting approval. Twelve graduate capabilities, eight domains, four-year progression, five principles. |
+| `governance/00-academic-framework.md` | Draft from Prompt 1, awaiting approval. Thirteen graduate capabilities, eight domains, four-year progression, five principles. |
 | `programme/02-streams.md` | Draft for approval: four streams, each with a graduate capability and measurable outcomes. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
 | Academic framework | **Does not exist yet.** This is the next artifact. |

@@ -33,7 +33,7 @@ implement, analyse, prove, design, evaluate, compare, measure, explain.
 
 ## 2. Graduate capabilities
 
-These are the twelve capabilities the programme exists to produce. They are the top
+These are the thirteen capabilities the programme exists to produce. They are the top
 of the hierarchy: courses, assessments and projects are justified by which of these
 they develop and evidence.
 
@@ -51,6 +51,7 @@ they develop and evidence.
 | **GC-10** Engineering design | Turn a need into requirements, a design, a build and an evaluation under stated constraints — including cost and available equipment. |
 | **GC-11** Technical communication | Explain a technical system in writing and in speech to a stated audience, with evidence, precision and correct terminology. |
 | **GC-12** Independent investigation | Define a question, find and evaluate sources, and produce a defensible answer without being given the method. |
+| **GC-13** Multilingual and sustained reading | Hold a short unscripted conversation and write a coherent paragraph in German at A2, using present, perfect, modal and subordinate-clause structures and correct case; read an A2 graded reader and summarise it; sustain 15 minutes of nightly reading with demonstrated comprehension. French trial evidence is subordinate to this capability under the LANG stream rules. |
 
 **Coverage rule.** Every capability must be developed by at least one domain and
 evidenced somewhere in the programme (see §6, GP-03). A capability that is named
@@ -71,7 +72,7 @@ A domain is a body of knowledge. It is not a course, and it is not a stream.
 | **CPE** Computer engineering | Digital logic; computer organisation and architecture; embedded systems; hardware description and FPGA implementation; systems integration | GC-04, GC-05, GC-06, GC-08 | MTH, PHY, EEE, CSC |
 | **SYS** Systems | Operating systems; concurrency and systems programming; networks and protocols; performance and resource behaviour; the hardware–software interface | GC-07, GC-08 | CSC, CPE |
 | **DES** Design | Requirements and specification; engineering design method; architecture of artefacts; build, test and verification practice; trade-off analysis; project planning and documentation | GC-10, GC-11, and the design part of GC-12 | MTH, CPE, SYS, HUM |
-| **HUM** Humanities and communication | Technical writing and explanation; argument and evidence; research method and source evaluation; ethics and professional responsibility; language for technical work; sustained reading | GC-11, GC-12, and the written part of GC-10 | — |
+| **HUM** Humanities and communication | Technical writing and explanation; argument and evidence; research method and source evaluation; ethics and professional responsibility; language for technical work; second-language learning at an everyday level; sustained reading | GC-11, GC-12, GC-13, and the written part of GC-10 | — |
 
 **Notes on the domains.**
 
@@ -96,9 +97,9 @@ exist, not when a calendar says so.
 
 | Stage | Focus | Domains active | Capabilities consolidated |
 |---|---|---|---|
-| **Year 1 — Scientific and mathematical foundations** | Mathematics and physics that everything else rests on; first programming; first technical writing and reading | MTH, PHY, CSC, HUM | GC-01, GC-02, the start of GC-03 and GC-11 |
-| **Year 2 — Engineering foundations** | Circuits and electronics; digital logic and computer organisation; systems programming; design method and documentation | MTH, PHY, EEE, CPE, CSC, SYS, DES, HUM | GC-04, GC-05, GC-07, GC-09, GC-10 |
-| **Year 3 — Computer engineering systems** | Embedded systems; operating systems and networks; hardware description and FPGA; integration of hardware and software; quantum computation and algorithmic problem-solving enter at their full weight | CPE, SYS, EEE, CSC, MTH, PHY | GC-06, GC-08, the start of GC-12 |
+| **Year 1 — Scientific and mathematical foundations** | Mathematics and physics that everything else rests on; first programming; first technical writing and reading; first algorithmic practice | MTH, PHY, CSC, HUM | GC-01, GC-02, the start of GC-03, GC-11 and GC-13, and the start of CP at introductory weight (technique tiers 1–2, first contest entries) |
+| **Year 2 — Engineering foundations** | Circuits and electronics; digital logic and computer organisation; systems programming; design method and documentation; algorithmic practice at intermediate weight | MTH, PHY, EEE, CPE, CSC, SYS, DES, HUM | GC-04, GC-05, GC-07, GC-09, GC-10, GC-13 (German A2 exit, Goethe A1 checkpoint), and CP at intermediate weight with a first NOI attempt if eligible |
+| **Year 3 — Computer engineering systems** | Embedded systems; operating systems and networks; hardware description and FPGA; integration of hardware and software; quantum computation and algorithmic problem-solving at full weight | CPE, SYS, EEE, CSC, MTH, PHY | GC-06, GC-08, the start of GC-12, and CP at full weight |
 | **Year 4 — Advanced engineering** | Advanced work in the domains; a substantial integrated project; independent investigation; advanced electives inside the domains | All eight | GC-12, with every earlier capability re-evidenced in one artefact |
 
 **Progression rules.**
@@ -130,14 +131,23 @@ They cross-cut; there is no one-to-one mapping.
 | **CP** Competitive Programming | CSC (lead), MTH | Algorithmic reasoning, correctness and contest performance under time |
 | **LANG** Languages | HUM (lead) | Produced language: German at A2, English at a technical register, the conditional French trial, and the daily reading habit |
 
+Stream ownership overlaps the domains; it does not replace them. LANG owns GC-13
+and the English register of GC-11. Q owns the quantum part of GC-02 and GC-09,
+with its hardware weighting. CP owns the algorithmic part of GC-03 and the
+complexity work in GC-01. CE owns the engineering capabilities GC-04 to GC-08 as
+they are developed, and supplies the electronics and embedded work that Q depends
+on.
+
 ### 5.1 Why MTH and PHY are not streams
 
 Mathematics and physics are domains without a stream, and this is deliberate.
 
-1. **No independent assessment currency.** Nothing in mathematics or physics is
-   assessed for its own sake here. It is assessed through the CE, Q or CP task that
-   needs it: a circuit analysed, a device predicted, an algorithm's complexity
-   justified. Giving them a stream would manufacture a result that no task requires.
+1. **No independent scheduling.** Nothing in mathematics or physics is scheduled as
+   a parallel weekly queue. The study is scheduled when the CE, Q or CP task requires
+   it, and its assessment evidence — problem-set scores, exam marks, worked
+   derivations — is recorded inside that stream's row, not in a Mathematics row. The
+   mathematics is still assessed mathematically; it is simply not tracked as its own
+   stream.
 2. **No independent output.** A stream must produce something. Mathematics and
    physics produce prerequisites, not artefacts. As streams they would exist to be
    skipped, which is exactly how a curriculum acquires dead rows.
@@ -219,16 +229,28 @@ other deadline.
 
 ---
 
-## 8. Open items for approval
+## 8. Open items and deferrals
 
-1. **Quantum's share.** `sources/clarification.md` G3 puts quantum at 30% of total
-   time and asks whether it starts immediately or after a foundation. This framework
-   places it at full weight in Year 3; if the 30% is meant from Year 1, that changes
-   the Year 1–2 domain mix, not the domain set.
-2. **Depth ordering inside CE.** The CE progression above runs logic → architecture
-   → systems C → electronics → embedded → HDL/FPGA → integration. If electronics
-   must precede architecture (for the physics-under-the-circuit work), that reorders
-   Year 2 but changes no capability.
-3. **Double-major framing.** G5 is unanswered ("idk"). This framework treats Quantum
+**Deferred, not decided here.**
+
+- **Quantum's year-weight and start point.** `sources/clarification.md` G3 puts
+  quantum at 30% of total time and asks whether it starts immediately or after a
+  foundation. Its weight by year is defined in `programme/02-streams.md` and settled
+  when Prompt 4 defines the Quantum progression. The domain set and the identity do
+  not change either way.
+- **Depth ordering inside CE.** The CE progression runs logic → architecture →
+  systems C → electronics → embedded → HDL/FPGA → integration. Whether electronics
+  must precede architecture is a prerequisite-graph question, settled in Prompt 8. It
+  reorders Year 2 but changes no capability.
+
+**Awaiting your decision.**
+
+1. **NOI eligibility window.** Age limits on IOI, IMO and IPhO are the only external
+   horizons (`sources/programme-brief.md` A5), but NOI eligibility must be verified
+   against the competition's current rules before CP's load is planned around it. If
+   the window closes before Year 3, CP must reach full weight in Years 1–2 to keep the
+   attempt possible; if it closes later, Year 3 full weight is enough. This is
+   verified as prerequisite research, not assumed.
+2. **Double-major framing.** G5 is unanswered ("idk"). This framework treats Quantum
    as a second specialisation of equal standing from Year 3, not a minor. Confirm or
    correct.
