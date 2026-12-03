@@ -125,7 +125,7 @@ Complete the five programme QA audits using the approved audit definitions and a
 
 Use **PASS** only when the required evidence is present and the relevant check has actually been completed. Use **FAIL** when the evidence demonstrates a violation or unmet requirement. Use **NEEDS REVIEW** when evidence is missing, the check could not be performed, a source or tool is inaccessible, a required decision is unresolved, or the applicable audit definition was not supplied. Do not turn uncertainty into a pass.
 
-If the approved definitions of the five QA audits are not available in the course-generation task materials, identify that missing authority and mark the affected audits **NEEDS REVIEW**; do not guess their names or criteria. Also complete the course specification's Quality control section and the validation required by Part 1, §1.8. A summary statement that a course is “checked” is not an audit record. Record findings, evidence, defects, corrections and unresolved matters.
+If the approved definitions of the five QA audits are not available in the course-generation task materials, identify that missing authority and mark the affected audits **NEEDS REVIEW**; do not guess their names or criteria. Also complete the course specification's Quality control section and the validation required by Part 1, §1, Stage 8. A summary statement that a course is “checked” is not an audit record. Record findings, evidence, defects, corrections and unresolved matters.
 
 A course with a **FAIL** or **NEEDS REVIEW** result is not ready for approval. Do not conceal a failed check behind an overall pass, and do not describe a course as fully validated while any required audit remains unresolved.
 
