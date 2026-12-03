@@ -1,0 +1,17 @@
+[project]
+site_name = "Computer Engineering"
+site_url = "https://bitstream8086.github.io/comp-eng/"
+site_description = "A curated overview of an independent Computer Engineering curriculum project."
+docs_dir = "website/site-docs"
+site_dir = "site"
+use_directory_urls = true
+nav = [
+  { "Overview" = "index.md" },
+  { "About" = "about.md" },
+]
+
+[project.theme]
+language = "en"
+features = [
+  "navigation.path",
+]
