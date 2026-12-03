@@ -114,10 +114,10 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/02-course-generation-standard.md.part2.md` | Draft from Sub-prompt 3.2, awaiting approval. §3 Scholar course structure, §4 unit assessment structure. Remaining parts and templates are not yet complete. |
 | Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
-The framework is approved and the architecture is drafted. The generation standard
-is being written in parts: part 2 exists and awaits approval. The repository still
-holds the *outputs* of the system and the *instructions* for building it; still
-missing are the other parts of the standard and its templates.
+The framework and the architecture are approved. The generation standard is being
+written in parts: part 1 is approved, part 2 exists and awaits approval. The
+repository still holds the *outputs* of the system and the *instructions* for
+building it; still missing are the other parts of the standard and its templates.
 
 ---
 
