@@ -1,6 +1,6 @@
 # Knowledge architecture
 
-**Status:** Draft — Prompt 6; awaiting programme-owner approval.  
+**Status:** Approved 2026-12-03 by explicit programme-owner approval.  
 **Authority:** `governance/00-academic-framework.md` (approved); `governance/01-curriculum-architecture.md` (approved); `programme/02-streams.md` (approved).  
 **Starting-level source:** `sources/clarification.md` (SHA checked 2026-12-03).  
 **Scope:** The dependency-aware knowledge architecture for the Computer Engineering programme. It identifies the bodies of knowledge and their prerequisite relationships. It does not name courses, assign course codes, set semesters, allocate weeks or establish a timetable.
@@ -849,4 +849,4 @@ These decisions must use this knowledge architecture without treating its area i
 
 ---
 
-**Approval gate:** This knowledge architecture is a Prompt 6 draft. It is awaiting programme-owner review. Do not proceed to Prompt 7, name courses, allocate semesters or generate a degree plan until this document is approved.
+**Approval record:** Prompt 6 was approved by the programme owner on 2026-12-03. This approved knowledge architecture is the authoritative coverage basis for Prompt 7's course catalogue. Its approval does not assign courses, semesters or a degree plan.
