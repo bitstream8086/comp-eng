@@ -240,3 +240,18 @@ forward:
   capacity for the next month (Bible §§12, 15.2).
 - Record one tracker row per active stream per week, including streams paused or
   dropped that week.
+
+---
+
+## Website prototype
+
+A Zensical-based website prototype is being developed separately from the canonical curriculum records.
+
+- `website/publication-policy.md` defines the default-deny publication rules and the two separate academic/publication approvals.
+- `website/publication-manifest.yml` is the explicit page allowlist. It currently contains only two newly authored preview pages; production release is disabled.
+- `website/pages/` contains the prototype overview and about pages.
+- `scripts/prepare_site.py` stages only allowlisted Markdown pages into the generated documentation directory.
+- `zensical.toml` and `requirements-site.txt` configure the pinned Zensical build.
+- `.github/workflows/website-build.yml` validates preview builds only. It has no GitHub Pages deployment permissions and does not publish a live site.
+
+The website is not live. Publication of canonical curriculum documents and production deployment require separate review and approval.
