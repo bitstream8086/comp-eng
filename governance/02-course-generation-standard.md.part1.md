@@ -102,4 +102,4 @@ The remaining metadata fields are assigned to Learning outcomes and Assessment, 
 
 This part defines only the generation workflow and the fourteen-section structure. It does not create course templates, name courses, allocate courses to academic stages, specify subject content or establish later assessment, content-depth, mathematics/programming/laboratory, generator-directive or governance rules. Those belong to their designated later sub-prompts.
 
-**Approval gate:** This part-one document remains a draft until the programme owner approves it. Do not proceed to Sub-prompt 3.2 before explicit approval.
+**Approval:** This part-one document was approved on 2026-12-03 after programme-owner review and structural corrections.
