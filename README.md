@@ -110,7 +110,7 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/01-curriculum-architecture.md` | **Approved 2026-12-03** by programme-owner commissioning of Sub-prompt 3.1. Course identity, levels, classification, credits, prerequisites, laboratories, relationships. |
 | `programme/02-streams.md` | Draft for approval: four streams, each with a graduate capability and measurable outcomes. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
-| `governance/02-course-generation-standard.md.part1.md` | **Draft — Sub-prompt 3.1**, awaiting approval. Nine-stage workflow and fourteen-section course specification structure. Remaining generation-standard parts and templates are not yet complete. |
+| `governance/02-course-generation-standard.md.part1.md` | **Approved 2026-12-03 — Sub-prompt 3.1.** Nine-stage workflow and fourteen-section course specification structure, with Appendix 1A consistency mapping. Remaining generation-standard parts and templates are not yet complete. |
 | Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
 The framework is approved and the architecture is drafted and awaiting approval.
