@@ -87,11 +87,13 @@ Publish scoring values before the learner attempts a scored assessment.
 ### 5.2 Rubric or evaluation criteria
 [REQUIRED for open-ended work: define each criterion, its outcome mapping and the evidence that satisfies it. For every performance band, provide an observable descriptor for every criterion.]
 
-| Criterion ID | Criterion | Outcome ID(s) | Band 1: [label] | Band 2: [label] | Band 3: [label] | Band 4: [label] | Maximum marks |
-|---|---|---|---|---|---|---|---:|
-| CRIT-01 | [Criterion] | [LO-IDs] | [Descriptor] | [Descriptor] | [Descriptor] | [Descriptor] | [Marks] |
+| Criterion ID | Criterion | Outcome ID(s) | Performance band ID | Band label | Observable descriptor for this criterion and band | Marks or range |
+|---|---|---|---|---|---|---|
+| CRIT-01 | [Criterion] | [LO-IDs] | BAND-01 | [Band label] | [Observable descriptor] | [Marks/range] |
+| CRIT-01 | [Same criterion] | [LO-IDs] | BAND-02 | [Band label] | [Observable descriptor] | [Marks/range] |
+| [Next criterion] | [Criterion] | [LO-IDs] | BAND-01 | [Band label] | [Observable descriptor] | [Marks/range] |
 
-A rubric is required for every major project. Use the Project template for the full project specification and keep the same Assessment ID and scoring definitions here.
+Add one row for every criterion/performance-band combination. Every criterion must have a descriptor in every band defined for the assessment; no fixed number of bands is imposed. A rubric is required for every major project. Use the Project template for the full project specification and keep the same Assessment ID and scoring definitions here.
 
 ### 5.3 Evaluation decision
 [REQUIRED: explain how the published marks/criteria determine the evidence record. Do not invent a universal grade scale, pass threshold or resubmission rule.]
