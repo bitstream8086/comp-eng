@@ -1,6 +1,6 @@
 # Course-generation standard — Part 6: Governance rules, quality assurance and versioning
 
-**Status:** Draft — awaiting programme-owner approval.  
+**Status:** Approved 2026-12-03 after programme-owner review and audit-coverage verification.  
 **Depends on:** Approved academic framework; approved curriculum architecture, including §§2.4 and 10; approved Parts 1–5 of the course-generation standard.  
 **Scope:** The mandatory course-generation rules, the five programme quality-assurance audits, and the course lifecycle and version-control requirements. This part makes the earlier standards auditable; it does not replace or restate their detailed requirements.
 
@@ -317,4 +317,4 @@ Use semantic versioning in the numeric form **MAJOR.MINOR.PATCH**. Each componen
 
 A major increment resets both lower components; a minor increment resets PATCH; a patch increment changes PATCH only. Every version change must be recorded using the revision-history fields in §13.1. Do not overwrite an earlier version's approval or audit record. Keep the approved or active version identifiable while a revised version is in development or review.
 
-**Approval gate:** This part-six document remains a draft until the programme owner explicitly approves it. Do not assemble the complete course-generation standard or proceed to Prompt 4 before approval of this part and confirmation that its audit definitions are included in the assembled standard.
+**Approval:** This part-six document was approved by the programme owner on 2026-12-03. Its five QA audit definitions are included in the assembled course-generation standard.
