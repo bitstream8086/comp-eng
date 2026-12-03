@@ -179,7 +179,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
 - **Graduate capabilities served:** GC-02, GC-09, GC-12 — Scientific reasoning; Experimentation and measurement; Independent investigation.
-- **Knowledge areas covered:** PHY-05.
+- **Knowledge areas covered:** PHY-05 (PHY-05.1 through PHY-05.5; PHY-05.6 is covered in the Q hardware-platform course).
 - **Prerequisites:** `PHY-201`, `MTH-202`, `MTH-203`.
 - **Corequisites:** None.
 - **Scope:** Develops modern physical models from quantisation and atomic structure to wave-particle duality, qubits, measurement, decoherence and noise.
@@ -203,7 +203,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Stream affiliation:** `Q`.
 - **Requirement classification:** Required.
 - **Graduate capabilities served:** GC-02, GC-08, GC-09, GC-12 — Scientific reasoning; Hardware–software integration; Experimentation and measurement; Independent investigation.
-- **Knowledge areas covered:** PHY-05 (PHY-05.6); PHY-06; EEE-02 (EEE-02.4); EEE-03 (EEE-03.4, EEE-03.5, EEE-03.6); EEE-04 (EEE-04.3, EEE-04.4, EEE-04.5, EEE-04.6); EEE-05 (EEE-05.5).
+- **Knowledge areas covered:** PHY-05 (PHY-05.6); EEE-02 (EEE-02.4); EEE-03 (EEE-03.4, EEE-03.5, EEE-03.6); EEE-04 (EEE-04.3, EEE-04.4, EEE-04.5, EEE-04.6); EEE-05 (EEE-05.5).
 - **Prerequisites:** `PHY-202`, `PHY-301`, `EEE-202`, `EEE-301`, `EEE-302`, `EEE-401`, `CPE-302`.
 - **Corequisites:** None.
 - **Scope:** Compares real quantum-device platforms and analyses their control, readout, calibration, benchmarking and hardware/software constraints from documented evidence.
@@ -490,7 +490,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Requirement classification:** Required.
 - **Graduate capabilities served:** GC-10, GC-11, GC-12 — Engineering design; Technical communication; Independent investigation.
 - **Knowledge areas covered:** DES-04; DES-05.
-- **Prerequisites:** `DES-101`, `DES-301`, `MTH-303`.
+- **Prerequisites:** `DES-101`, `DES-301`.
 - **Corequisites:** None.
 - **Scope:** Evaluates design trade-offs, risk and constraints while planning project execution and producing complete engineering documentation.
 
