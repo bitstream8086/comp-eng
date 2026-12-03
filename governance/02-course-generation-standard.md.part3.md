@@ -1,6 +1,6 @@
 # Course generation standard — Part 3: Academic quality requirements
 
-**Status:** Draft — Sub-prompt 3.3; awaiting programme-owner approval.  
+**Status:** Approved 2026-12-03 after programme-owner review and single-unit consistency correction.  
 **Depends on:** Approved academic framework; approved curriculum architecture; approved Parts 1 and 2 of the course generation standard.  
 **Scope:** Course-level assessment forms and rules, and the academic depth required in course instruction. This part does not create assessment tasks, subject content, course templates, generator directives or governance rules.
 
