@@ -105,6 +105,7 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 |---|---|
 | `programme/00-bible.md` | Draft under audit. Not approved. Must be regenerated against the generation rules. |
 | `programme/01-first-month.md` | Superseded draft. Must be rebuilt for Mon 2026-12-07 after the Bible is approved. |
+| `programme/02-streams.md` | Draft for approval: four streams, each with a graduate capability and measurable outcomes. |
 | `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
 | Academic framework | **Does not exist yet.** This is the next artifact. |
 | Curriculum architecture, generation standard, templates | **Do not exist yet.** |
@@ -124,6 +125,7 @@ programme/                         the operative instructions and current output
   prompt-recent.md                 quality bar, defect list, approval gate, dates
   00-bible.md                      current rulebook output (under audit)
   01-first-month.md                current four-week plan (superseded)
+  02-streams.md                    four-stream architecture, draft for approval
   tracker.csv                      one row per stream per week
 sources/                           intake answers the content must satisfy
   clarification.md                 latest answers; highest content priority
