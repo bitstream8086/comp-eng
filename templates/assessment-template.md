@@ -1,6 +1,6 @@
 # Assessment specification template
 
-**Template status:** Draft — awaiting programme-owner approval.  
+**Template status:** Approved 2026-12-03 — Prompt 5; programme-owner approval recorded.  
 **Template revision:** 1.0.0  
 **Governing authority:** governance/02-course-generation-standard.md §§4–5 and 11–13; governance/01-curriculum-architecture.md.  
 **Use:** One record per assessment instrument or clearly separable assessment component. Use the same Assessment ID in the course, unit, laboratory and project records. The learner self-marks using supplied solutions, explanations, criteria or reproducible tests. AI must not grade or assign marks.
