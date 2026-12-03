@@ -466,7 +466,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Corequisites:** None.
 - **Scope:** Integrates hardware and software into an evaluated system with documented interfaces, verification evidence, design trade-offs, faults and limitations.
 
-#### CPE-402 — Advanced Computer Architecture and Parallel Processors
+#### CPE-402 — Advanced Computer Architecture
 - **Primary domain:** CPE — Computer engineering.
 - **Secondary domains:** SYS — Systems; EEE — Electrical and electronic engineering; MTH — Mathematics.
 - **Level:** 400.
@@ -476,7 +476,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-04, GC-05, GC-08, GC-09, GC-10 — Digital systems design; Computer architecture; Hardware–software integration; Experimentation and measurement; Engineering design.
 - **Knowledge areas covered:** CPE-02 (CPE-02.3 through CPE-02.7); CPE-05 (CPE-05.2); SYS-03 (SYS-03.4, SYS-03.5); SYS-05 (SYS-05.1, SYS-05.2, SYS-05.3).
-- **Prerequisites:** `CPE-201`, `SYS-401`.
+- **Prerequisites:** `CPE-201`, `CPE-401`.
 - **Corequisites:** None.
 - **Scope:** Analyses advanced processor microarchitecture, memory hierarchy, parallel execution and architecture-level performance trade-offs using quantitative models and reproducible evaluation.
 
@@ -539,7 +539,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Corequisites:** None.
 - **Scope:** Analyses system performance, resource behaviour, reliability, security and dependability through profiling, measurement, threat and failure analysis.
 
-#### SYS-402 — Distributed Systems and Service Architecture
+#### SYS-402 — Distributed Systems and Cloud Architecture
 - **Primary domain:** SYS — Systems.
 - **Secondary domains:** CSC — Computer science; CPE — Computer engineering; DES — Engineering design.
 - **Level:** 400.
