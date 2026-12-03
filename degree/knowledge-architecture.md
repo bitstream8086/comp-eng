@@ -227,7 +227,7 @@ Mathematics is a mandatory academic domain, not a separate management stream. It
 | MTH-09.3 | Numerical linear algebra; direct and iterative solution of linear systems; conditioning and residuals | MTH-05.1, MTH-05.4, MTH-09.1 |
 | MTH-09.4 | Interpolation; approximation; numerical differentiation and integration; error estimation | MTH-03.2, MTH-03.4, MTH-09.1 |
 | MTH-09.5 | Numerical methods for differential equations; stability, convergence and error control | MTH-08.1, MTH-09.1 |
-| MTH-09.6 | Scientific computation; algorithm selection; verification of numerical results; reproducible computational experiments | MTH-09.1 through MTH-09.5, CSC-01.2 |
+| MTH-09.6 | Scientific computation; algorithm selection; verification of numerical results; reproducible computational experiments | MTH-09.1, MTH-09.2, MTH-09.3, MTH-09.4, MTH-09.5, CSC-01.2 |
 
 ### MTH-10 — Complex numbers and transform methods
 **Current level: not studied**  
@@ -657,7 +657,7 @@ DES develops the ability to convert a need into a defensible, testable and evalu
 |---|---|---|
 | DES-02.1 | Functional decomposition; interfaces; abstraction; system boundaries and architecture views | DES-01.2, MTH-02.4 |
 | DES-02.2 | Alternative generation; concept selection; design rationale and constraints | DES-02.1, MTH-11.1 |
-| DES-02.3 | Component selection; interface compatibility; integration architecture | DES-02.1, DES-02.2, domain-specific technical knowledge |
+| DES-02.3 | Component selection; interface compatibility; integration architecture | DES-02.1, DES-02.2; add the applicable technical knowledge node IDs for the design's subject matter when this area is instantiated |
 | DES-02.4 | Design iteration; prototype strategy; design review and revision based on evidence | DES-02.2, DES-03.1 |
 
 ### DES-03 — Build, test, verification and validation
@@ -744,7 +744,7 @@ HUM develops the ability to communicate accurately, reason from evidence, invest
 | HUM-04.1 | Professional responsibility; duty of care; competence boundaries; safety and risk obligations | HUM-02.2, DES-04.2 |
 | HUM-04.2 | Privacy; data protection; consent; responsible handling of user and system data | HUM-04.1, SYS-06.1 |
 | HUM-04.3 | Intellectual property; copyright; open-source licences; attribution and reuse obligations | HUM-03.2, HUM-04.1 |
-| HUM-04.4 | Social and environmental impact; sustainability; accessibility; responsible deployment | HUM-04.1, DES-04.4 |
+| HUM-04.4 | Social and environmental impact; sustainability; accessibility; responsible deployment | HUM-04.1 |
 | HUM-04.5 | Security, reliability and misuse implications; responsible disclosure and limitation statements | SYS-06.1, HUM-04.1, HUM-04.2 |
 
 ### HUM-05 — English proficiency and technical register
@@ -753,7 +753,7 @@ HUM develops the ability to communicate accurately, reason from evidence, invest
 
 | Subtopic node | Knowledge required | Direct prerequisites |
 |---|---|---|
-| HUM-05.1 | Grammar and syntax; sentence structure; tense, agreement, clauses and punctuation; precision of expression | Foundational English literacy |
+| HUM-05.1 | Grammar and syntax; sentence structure; tense, agreement, clauses and punctuation; precision of expression | None within this graph; foundational English literacy is assumed at entry |
 | HUM-05.2 | Vocabulary depth; register; connotation; contextual and technical terminology; precise word choice | HUM-05.1, HUM-08.1 |
 | HUM-05.3 | Speaking fluency; pronunciation; natural phrasing; listening and unscripted explanation | HUM-05.1, HUM-05.2 |
 | HUM-05.4 | Writing craft; paragraph and argument structure; cohesion; emphasis; concision; revision and style | HUM-05.1, HUM-05.2, HUM-02.4 |
