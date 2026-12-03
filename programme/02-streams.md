@@ -221,7 +221,7 @@ LANG has three language branches and one standing routine:
 - **French:** a four-week beginner trial, followed by an explicit decision to continue or stop. Continuation depends on retention, willingness to study and its effect on German and English. It has no assumed A2 or higher completion target.
 - **Reading:** a daily 15-minute routine with periodic evidence of comprehension. It continues alongside the language branches without becoming a separate queue.
 
-Progression is based on demonstrated ability and the prerequisites of the activity. German remains above French in the priority order. French is reduced or stopped before German or English is displaced.
+Progression is based on demonstrated ability and the prerequisites of the activity. German remains above French in the priority order. French is reduced or stopped before German or English is displaced. German instruction must not use Nicos Weg or flashcards; vocabulary is developed contextually through reading, listening, writing and use.
 
 ### Evidence of competence
 
