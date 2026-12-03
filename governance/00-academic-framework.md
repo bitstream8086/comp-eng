@@ -2,7 +2,7 @@
 
 **Status:** Approved 2026-12-03; corrected by programme-owner decision on 2026-12-03. This is the top of the document hierarchy: it governs the curriculum architecture, the generation standards, the courses and the degree plan. Later documents may add to it but may not contradict it.
 
-**Scope of this document.** What the programme is for, what a graduate can do, what knowledge domains carry that, how it progresses across four years, and how those domains relate to the four management streams. It does not contain courses, syllabi, semesters or textbooks — those are generated from this framework under `governance/02-course-generation-standard.md` and its templates.
+**Scope of this document.** What the programme is for, what a graduate can do, what knowledge domains carry that, how it progresses across four academic stages, and how those domains relate to the four management streams. It does not contain courses, syllabi, semesters or textbooks — those are generated from this framework under `governance/02-course-generation-standard.md` and its templates.
 
 Every capability and domain statement below uses measurable verbs: derive, implement, analyse, prove, design, evaluate, compare, measure, explain.
 
@@ -10,7 +10,7 @@ Every capability and domain statement below uses measurable verbs: derive, imple
 
 ## 1. Programme identity
 
-- **Four years**, organised as four stages rather than eight fixed semesters.
+- **four stages**, organised as four stages rather than eight fixed semesters.
 - **Degree-level**: the knowledge, depth and assessment standards of a four-year engineering degree, not a topic list or a hobby curriculum.
 - **Self-directed**: the programme is studied independently. There is no lecturer, no cohort and no timetable imposed from outside.
 - **MIT OCW Scholar-inspired presentation**: each subject is a self-contained package — prerequisites stated, outcomes measurable, units sequenced, resources identified, assessment defined — so it can be studied without a lecturer.
@@ -60,30 +60,30 @@ A domain is a body of knowledge. It is not a course, and it is not a stream.
 
 **Notes on the domains.**
 
-- **Advanced study is a level, not a domain.** The earlier proposal listed "advanced study" and "engineering practice" as domains. They are not bodies of knowledge: advanced study is what Year 4 does with the eight domains, and engineering practice is how DES and the laboratories are conducted. Making them domains would duplicate the others and create a ninth knowledge area with no distinct content.
+- **Advanced study is a level, not a domain.** The earlier proposal listed "advanced study" and "engineering practice" as domains. They are not bodies of knowledge: advanced study is what Stage 4 does with the eight domains, and engineering practice is how DES and the laboratories are conducted. Making them domains would duplicate the others and create a ninth knowledge area with no distinct content.
 - **Each domain states required knowledge, expected proficiency, its dependencies and its assessment evidence.** The courses that deliver it are generated later; this framework fixes only what the domain must produce.
 - **No domain is optional.** A graduate missing a whole domain is not a Computer Engineering graduate. Individual courses may be elective; domains may not.
 
 ---
 
-## 4. Four-year progression
+## 4. Four-stage progression
 
-The years are organisational buckets, not timetables. What orders the programme is the prerequisite chain (§6, GP-03 and STR-05): a stage starts when its inputs exist, not when a calendar says so.
+The stages are organisational buckets, not timetables. What orders the programme is the prerequisite chain (§6, GP-03 and STR-05): a stage starts when its inputs exist, not when a calendar says so.
 
 | Stage | Focus | Domains active | Capabilities consolidated |
 |---|---|---|---|
-| **Year 1 — Scientific and mathematical foundations** | Mathematics and physics that everything else rests on; first programming; first technical writing and reading; first algorithmic practice | MTH, PHY, CSC, HUM | GC-01, GC-02, the start of GC-03, GC-11 and GC-13, and the start of CP at introductory weight (technique tiers 1–2, first contest entries) |
-| **Year 2 — Engineering foundations** | Circuits and electronics; digital logic and computer organisation; systems programming; design method and documentation; algorithmic practice at intermediate weight | MTH, PHY, EEE, CPE, CSC, SYS, DES, HUM | GC-04, GC-05, GC-07, GC-09, GC-10, GC-13 (German A2 exit, Goethe A1 checkpoint), and CP at intermediate weight |
-| **Year 3 — Computer engineering systems** | Embedded systems; operating systems and networks; hardware description and FPGA; integration of hardware and software; deeper quantum computation and hardware study within Q's continuing supporting-specialisation role | CPE, SYS, EEE, CSC, MTH, PHY | GC-06, GC-08, the start of GC-12, and CP at full weight |
-| **Year 4 — Advanced engineering** | Advanced work in the domains; a substantial integrated project; independent investigation; advanced electives inside the domains | All eight | GC-12, with every earlier capability re-evidenced in one artefact |
+| **Stage 1 — Scientific and mathematical foundations** | Mathematics and physics that everything else rests on; first programming; first technical writing and reading; first algorithmic practice | MTH, PHY, CSC, HUM | GC-01, GC-02, the start of GC-03, GC-11 and GC-13, and the start of CP at introductory weight (technique tiers 1–2, first contest entries) |
+| **Stage 2 — Engineering foundations** | Circuits and electronics; digital logic and computer organisation; systems programming; design method and documentation; algorithmic practice at intermediate weight | MTH, PHY, EEE, CPE, CSC, SYS, DES, HUM | GC-04, GC-05, GC-07, GC-09, GC-10, GC-13 (German A2 exit, Goethe A1 checkpoint), and CP at intermediate weight |
+| **Stage 3 — Computer engineering systems** | Embedded systems; operating systems and networks; hardware description and FPGA; integration of hardware and software; deeper quantum computation and hardware study within Q's continuing supporting-specialisation role | CPE, SYS, EEE, CSC, MTH, PHY | GC-06, GC-08, the start of GC-12, and CP at full weight |
+| **Stage 4 — Advanced engineering** | Advanced work in the domains; a substantial integrated project; independent investigation; advanced electives inside the domains | All eight | GC-12, with every earlier capability re-evidenced in one artefact |
 
 **Progression rules.**
 
 1. A stage does not begin until its prerequisite capabilities exist. Calendar order follows the prerequisite graph, never the reverse.
 2. Difficulty rises by level, not by volume: 100 introduction, 200 core principles, 300 intermediate engineering and analysis, 400 advanced design and integration.
-3. Mathematical and scientific content runs through all four years. It is not a Year 1 subject that ends.
+3. Mathematical and scientific content runs through all four stages. It is not a Stage 1 subject that ends.
 4. Every stage contains at least one integrated artefact that combines a hardware element, a software element and a written account (GP-04, GP-03).
-5. Year 4 cannot be a collection of unrelated electives: it must re-evidence the earlier capabilities in one substantial project plus one independent investigation.
+5. Stage 4 cannot be a collection of unrelated electives: it must re-evidence the earlier capabilities in one substantial project plus one independent investigation.
 
 ---
 
@@ -124,7 +124,7 @@ So `MTH` and `PHY` are scheduled **inside** the CE, Q or CP task that needs them
 
 These decide arguments the lower documents are not allowed to reopen.
 
-**GP-01 — Mathematical depth.** Every technical capability rests on stated mathematics, and that mathematics is applied in the task that needs it. Mathematics runs through all four years. A course that claims a technical outcome without naming the mathematics beneath it is incomplete.
+**GP-01 — Mathematical depth.** Every technical capability rests on stated mathematics, and that mathematics is applied in the task that needs it. Mathematics runs through all four stages. A course that claims a technical outcome without naming the mathematics beneath it is incomplete.
 
 **GP-02 — Scientific understanding.** A claim about physical behaviour must be explained from principles and predicted quantitatively within stated assumptions. Measurement checks the model; assertion is not explanation. An unexplained observation is not a result.
 
@@ -159,8 +159,8 @@ The framework assumes the standing constraints in `README.md` and `sources/clari
 
 The programme owner has confirmed the following:
 
-1. **Quantum's standing:** Q remains a supporting specialisation throughout the programme. Its mathematical, computational and physical depth may increase in Years 3 and 4 as prerequisites permit, but it does not become equal in overall priority or standing to CE. The approximately 60/40 hardware-to-software emphasis remains an internal design target; it does not create a second major or a separate degree.
-2. **NOI objective:** CP should make its first NOI attempt in the first suitable annual cycle for which the learner is eligible and prepared. It should continue attempting in subsequent suitable annual cycles while eligible. This is a recurring aspiration, not a guaranteed qualification or a fixed Year 2 milestone.
+1. **Quantum's standing:** Q remains a supporting specialisation throughout the programme. Its mathematical, computational and physical depth may increase in Stages 3 and 4 as prerequisites permit, but it does not become equal in overall priority or standing to CE. The approximately 60/40 hardware-to-software emphasis remains an internal design target; it does not create a second major or a separate degree.
+2. **NOI objective:** CP should make its first NOI attempt in the first suitable annual cycle for which the learner is eligible and prepared. It should continue attempting in subsequent suitable annual cycles while eligible. This is a recurring aspiration, not a guaranteed qualification or a fixed Stage 2 milestone.
 3. **Eligibility verification:** Current NOI eligibility, age/grade conditions, registration and dates must be verified from the responsible official organiser before each cycle. Do not assume eligibility from the programme's four-year stages.
 
 ### 8.2 Deferred to later architecture
