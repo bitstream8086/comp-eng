@@ -1,6 +1,6 @@
 # Course-generation standard — Part 4: Domain-specific drafting standards
 
-**Status:** Draft — awaiting programme-owner approval.  
+**Status:** Approved 2026-12-03 by programme-owner review after application of two minor refinements.  
 **Depends on:**  
 - `governance/01-curriculum-architecture.md`, especially §8 (Laboratory and project requirements) and §8.2 (Physical and virtual laboratory alternatives).
 - `governance/02-course-generation-standard.md.part1.md`, especially §2 (Fourteen mandatory course specification sections).
@@ -95,7 +95,7 @@ These rules apply to every course that requires learners to read, write, modify,
 
 ### 8.1 Use one consistent language and toolchain per course
 
-**Requirement:** Each course must declare one required programming language and one consistent standard toolchain for its required learning path. The toolchain must identify the relevant compiler, interpreter or runtime and the build, execution and testing tools needed to reproduce the work. Required activities and examples must use that declared language and toolchain consistently. A course must not make learners switch between competing required toolchains without an approved academic reason and a revised standard.
+**Requirement:** Each course must declare one required programming language and one consistent standard toolchain for its required learning path. The toolchain must identify the relevant compiler, interpreter or runtime and the build, execution and testing tools needed to reproduce the work. Required activities and examples must use that declared language and toolchain consistently. A course must not make learners switch between competing required toolchains without an approved academic reason and a documented exception in the course specification approved during quality control (§2.14).
 
 **Compliant example:** The course identifies one language and one standard toolchain at the start; its required examples, exercises, instructions and assessment tasks all use that same environment.
 
@@ -211,7 +211,7 @@ These rules apply to every course that includes practical work, including physic
 
 ### 9.5 Provide appropriate data-collection methods
 
-**Requirement:** Where an activity collects data, the material must state what is recorded, how it is obtained, the relevant units, sampling or observation method, instrument or software source, and any required recording format. Raw observations must be distinguishable from calculated, transformed, filtered or simulated data. The method must preserve enough information for the stated analysis to be checked.
+**Requirement:** Where an activity collects data, the material must state what is recorded, how it is obtained, the relevant units, sampling or observation method, instrument or software source, and any required recording format. Raw observations must be distinguishable from calculated, transformed, filtered or simulated data. The method must preserve enough information for the stated analysis to be checked. For computational work, 'data' includes test cases, expected-versus-observed results, benchmark timings, profiling traces, and log outputs; the relevant recording format and precision requirements apply to these forms.
 
 **Compliant example:** The activity identifies each required variable and unit, specifies how and when it is recorded, and provides a record structure that separates raw readings from later calculations or transformations.
 
@@ -252,4 +252,4 @@ These rules apply to every course that includes practical work, including physic
 ---
 
 
-**Approval gate:** This part-four document remains a draft until the programme owner explicitly approves it. Stop here; do not proceed to Sub-prompt 3.5 before approval.
+**Approval:** Approved 2026-12-03. The two post-review refinements are incorporated: computational data/evidence is explicitly covered by §9.5, and toolchain exceptions in §8.1 require documented approval during quality control (§2.14).
