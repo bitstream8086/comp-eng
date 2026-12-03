@@ -28,6 +28,10 @@ Prerequisites and corequisites below are intended programme course-code dependen
 
 No calendar, semester, week, credit or workload allocation is made here.
 
+### 1.5 Standing constraints
+
+Later course specifications and practical activities must preserve the programme's standing constraints: free resources and FOSS tools only; no paid subscriptions or Windows-only dependencies; hardware spending within the LKR 2,000–5,000 monthly budget; safe low-voltage practical work only, with no mains-voltage activities or unsafe home experiments; self-marking by the learner, with no AI grading; and protection of school obligations. Quantum hardware study is based on documented platforms, safe electronics, simulation and available free access—not claims or requirements to fabricate advanced quantum processors at home.
+
 ## 2. Course catalogue
 
 Courses are grouped by their **primary domain**. Each entry uses the same field names and order. Knowledge-area subtopic identifiers are shown where an area is deliberately split across courses or where a specialisation applies selected parts of an area.
@@ -573,7 +577,7 @@ A course listed more than once is one shared course, not duplicate delivery. The
 
 **Shared mathematics and physics foundation:** `MTH-101`, `MTH-102`, `MTH-103`, `MTH-201`, `MTH-202`, `MTH-203`, `MTH-301`, `MTH-302`, `PHY-101`, `PHY-201`, `PHY-202`, `PHY-301`.
 
-**Shared engineering/computing preparation:** `CSC-101`, `CSC-201`; `EEE-201`, `EEE-202`, `EEE-301`, `EEE-302`, `EEE-401`; `CPE-101`, `CPE-201`, `CPE-302`, `CPE-401`; `SYS-201`, `SYS-301`; `DES-101`, `DES-301`.
+**Shared engineering/computing preparation:** `CSC-101`, `CSC-201`, `CSC-202`; `EEE-201`, `EEE-202`, `EEE-301`, `EEE-302`, `EEE-401`; `CPE-101`, `CPE-201`, `CPE-301`, `CPE-302`, `CPE-401`; `SYS-201`, `SYS-301`; `DES-101`, `DES-301`, `DES-302`.
 
 **Q-owned specialisation courses:** `CSC-303` — quantum information, algorithms and simulation; `PHY-401` — quantum device platforms and hardware engineering. The Q course set must preserve the approved supporting status and approximate hardware/software emphasis; it must not displace CE's priority.
 
