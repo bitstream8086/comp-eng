@@ -179,7 +179,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
 - **Graduate capabilities served:** GC-02, GC-09, GC-12 — Scientific reasoning; Experimentation and measurement; Independent investigation.
-- **Knowledge areas covered:** PHY-05 (PHY-05.1 through PHY-05.5; PHY-05.6 is covered in the Q hardware-platform course).
+- **Knowledge areas covered:** PHY-05 (PHY-05.1, PHY-05.2, PHY-05.3, PHY-05.4, PHY-05.5).
 - **Prerequisites:** `PHY-201`, `MTH-202`, `MTH-203`.
 - **Corequisites:** None.
 - **Scope:** Develops modern physical models from quantisation and atomic structure to wave-particle duality, qubits, measurement, decoherence and noise.
