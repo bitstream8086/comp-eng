@@ -1,6 +1,6 @@
 # Course specification template
 
-**Template status:** Draft — awaiting programme-owner approval.  
+**Template status:** Approved 2026-12-03 — Prompt 5; programme-owner approval recorded.  
 **Template revision:** 1.0.0  
 **Governing authority:** governance/00-academic-framework.md; governance/01-curriculum-architecture.md; governance/02-course-generation-standard.md.  
 **Use:** One file per course. Replace every bracketed instruction with course-specific information. Do not leave an unexplained blank, guessed value or generic “to be completed” note. If a field is genuinely inapplicable, use the standard’s explicit Not applicable rule and give the reason and consequence.
