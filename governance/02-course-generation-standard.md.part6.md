@@ -228,7 +228,7 @@ Each audit record must include the audit name, result, reviewer or responsible r
 
 ### 12.5 Assessment audit
 
-**Scope.** Examines whether assessment evidence validly demonstrates the intended learning outcomes, whether the course's assessment plan is complete and coherent, and whether the supplied solutions and criteria support learner self-checking. It verifies CG-004, CG-010, CG-011 and CG-016.
+**Scope.** Examines whether assessment evidence validly demonstrates the intended learning outcomes, whether the course's assessment plan is complete and coherent, and whether the supplied solutions and criteria support learner self-checking. It verifies CG-004, CG-010 and CG-011.
 
 **PASS criteria.** Every outcome has suitable assessment evidence; every task measures the outcome(s) to which it is mapped; the evidence demanded is appropriate to the performance claimed; the course satisfies Part 3, §5; answers, worked solutions, code outputs and evaluation criteria have a recorded verification basis; and the learner can self-check without AI grading. Any applicable cumulative or single-unit exception is used only under the conditions defined in Part 2, §4.
 
@@ -271,7 +271,7 @@ Every CG rule must be verified by at least one audit. The following coverage is 
 | CG-013 Course differentiation | Curriculum |
 | CG-014 Documentation consistency | Technical |
 | CG-015 Version control | Curriculum; Technical |
-| CG-016 Quality approval | Curriculum; Assessment |
+| CG-016 Quality approval | Curriculum |
 
 ---
 
