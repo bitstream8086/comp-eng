@@ -1,6 +1,6 @@
 # Curriculum architecture
 
-**Status:** Approved 2026-12-03 by programme-owner commissioning of Sub-prompt 3.1.  
+**Status:** Original architecture approved 2026-12-03 by programme-owner commissioning of Sub-prompt 3.1. Proposed amendment to §§2.4 and 10 prepared 2026-12-03; amendment awaits programme-owner review. Until approval, the previously approved text remains authoritative.  
 **Depends on:** `governance/00-academic-framework.md` (approved 2026-12-03; corrected by programme-owner decision on 2026-12-03).  
 **Scope:** Course identity, academic levels, classification, credits and workload, prerequisite/corequisite rules, laboratory/project expectations, and course relationships.
 
@@ -87,6 +87,35 @@ Every course record must identify, at minimum:
 - Recommended preparation.
 - Learning outcomes and assessment references.
 - Version and status.
+
+The **Requirement status** above is the classification defined in §4.1 (Required, Elective or Optional). It is not a lifecycle status. The combined **Version and status** record contains two separately identifiable values: a semantic course version and exactly one course lifecycle status. The lifecycle status records the course's position in planning, specification, development, review, approval, use or retirement; it does not replace or alter the Requirement status.
+
+#### Course lifecycle statuses
+
+Use only the following seven lifecycle statuses, in this order:
+
+| Status | Meaning | Entry requirements | What unlocks the next status | Demotion or return to an earlier status |
+|---|---|---|---|---|
+| `planned` | A course candidate has been accepted for planning, but its specification is not yet complete. | The programme owner records the proposed course, its rationale and the graduate capability or curriculum gap it is intended to address. | The course reaches `specified` when the required outputs of workflow Stages 1–5 are complete: justification, prerequisite validation, outcomes, scope and syllabus. | There is no earlier lifecycle status. If the proposal is abandoned or retired, the programme owner moves it to `deprecated`; it must not be represented as a completed or approved course. |
+| `specified` | The course's academic definition is established; complete instructional materials and assessments are not yet ready for formal review. | Workflow Stages 1–5 are complete and the course identity, entry dependencies, outcomes, scope and syllabus are recorded consistently. | The course reaches `developing` when the programme owner or authorised commissioning decision permits development of the full learning and assessment package. | Return to `planned` if the course rationale or intended programme role must be reconsidered. Move to `deprecated` if the proposal is formally abandoned. |
+| `developing` | The course specification, instruction, practice, assessments, resources and supporting evidence are being produced or revised. | The course is `specified`, and development has been authorised against the recorded specification. | The course reaches `review` when workflow Stages 1–7 have produced a complete course package, including all required learner materials, assessments, verified resources and available validation evidence, and it is submitted for Stage 8. | Return to `specified` when the purpose, prerequisites, outcomes, level, scope or syllabus requires redefinition. Move to `planned` only when the underlying course rationale or programme role must be reconsidered. A formally abandoned course moves to `deprecated`. |
+| `review` | The complete course package is undergoing academic validation and the five required quality-assurance audits. | Workflow Stages 1–7 are complete and the package is submitted for Stage 8 validation. | The course reaches `approved` only when all five audits are `PASS`, all material defects are resolved, and the programme owner explicitly approves the exact reviewed version. | Any audit result of `FAIL` returns the course to `developing`; it must not be treated as approval pending. `NEEDS REVIEW` leaves the course in `review` without approval until missing evidence or decisions are resolved; work requiring substantive correction returns it to `developing`. Redefinition of the course's purpose or academic role may return it to `planned` or `specified`, as applicable. |
+| `approved` | The exact identified version has passed the required audits and received explicit programme-owner approval; it has not necessarily been adopted for current use. | All five audits are `PASS`, the academic review is complete, and the programme owner records approval of the exact version. | The course reaches `active` only through a separate, recorded programme-owner decision adopting that approved version for use. | A newly discovered issue requiring revalidation returns it to `review`; a defect requiring changes to the course package creates a new version in `developing`. A course that will not be adopted and is formally retired moves to `deprecated`. |
+| `active` | The exact approved version has been formally adopted for use in the programme. | The course is `approved`, and a separate programme-owner activation/adoption decision is recorded for that version. | The course remains `active` while that version is authorised for programme use. It moves to `deprecated` when formally retired or superseded. | If adoption is withdrawn but approval remains valid, return it to `approved`. A concern requiring revalidation returns it to `review`; a confirmed defect requiring revision moves the revised version to `developing`. |
+| `deprecated` | The course has been formally retired or superseded and is no longer used for new programme progression. Its records are retained for traceability. | The programme owner records retirement or supersession and, where applicable, identifies the successor course. | `deprecated` is terminal. A retired course is not reactivated under this status; a materially different replacement must receive a new course identity and code under §2.3. | No demotion or reactivation is permitted. The retired record and code remain preserved and must not be reassigned to an unrelated course. |
+
+The permitted forward progression is `planned` → `specified` → `developing` → `review` → `approved` → `active` → `deprecated`. The return paths in the table are controlled demotions, not additional statuses. No other lifecycle status or transition may be invented. The programme owner records each status transition and its date. A status change alone does not change the course version.
+
+#### Course versioning
+
+Use semantic versioning in the numeric form **`MAJOR.MINOR.PATCH`**, for example `1.2.3`. Each component is a non-negative integer without leading zeroes. The version identifies the complete course package under one course code; the course specification, syllabus, units, sessions, practice, assessments and validation record must refer to the same course version. The lifecycle status is recorded separately in the same **Version and status** metadata field.
+
+- **Initial development:** assign `0.1.0` when a course first receives a tracked draft record. While the major component is `0`, the course is pre-approval and must not be represented as approved or active. The first approved version is `1.0.0`.
+- **Major revision:** increment MAJOR and reset MINOR and PATCH to zero when a change makes the previous version academically non-equivalent for progression or completion. This includes a material change to the course purpose, level, learning outcomes, prerequisite set, required scope, required assessment/completion requirements, or credit/workload basis. Example: `1.2.3` → `2.0.0` after changing required outcomes and prerequisites. Before the revised version can proceed to approval, complete and record a curriculum-dependency review under the progression principles in academic framework §4, including affected prerequisite and downstream-course dependencies. If the change creates a substantially different course, assign a new course code under §2.3 instead of treating it as a version change.
+- **Minor revision:** increment MINOR and reset PATCH to zero for backward-compatible additions or refinements that preserve the course identity, level, outcomes, prerequisites, required assessment/completion expectations and credit/workload basis. Example: `1.2.3` → `1.3.0` after adding optional explanatory material, supplementary examples or non-required practice without changing what the learner must achieve.
+- **Patch revision:** increment PATCH for corrections that do not change academic meaning or required learning, such as correcting a typographical error, fixing formatting, repairing a broken reference or correcting a non-substantive documentation defect. Example: `1.2.3` → `1.2.4`.
+
+Increment only the component appropriate to the change: a major increment resets both lower components; a minor increment resets PATCH; a patch increment changes PATCH only. Every version change must have a revision-history entry recording the prior and new version, date, change class, summary, rationale and affected course dependencies. Do not overwrite an earlier version's approval or audit record. Keep the approved or active version identifiable while a revised version is in development or review.
 
 A course's code identifies its academic home; its metadata describes its full role.
 
@@ -454,7 +483,7 @@ Before a course can enter the approved catalogue, it must have the following met
 | Recommended preparation | Where useful | Clearly non-mandatory |
 | Learning outcomes | Yes | Measurable and assessable |
 | Assessment references | Yes | Identify how outcomes are demonstrated |
-| Version and status | Yes | Record current approved state |
+| Version and status | Yes | Record the semantic version and exactly one course lifecycle status defined in §2.4; keep this separate from Requirement status |
 
 ---
 
