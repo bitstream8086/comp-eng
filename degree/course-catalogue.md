@@ -16,7 +16,7 @@ The level digit follows the approved intellectual-demand definitions: **100 foun
 
 Each course has exactly one management-stream affiliation: `CE`, `Q`, `CP`, `LANG`, or `foundation`. The affiliation identifies the stream that owns the course's progression and evidence; it does not make the course exclusive to that stream. A shared course may be required by more than one stream. `foundation` is used only for mathematics or physics courses required by both CE and Q. Mathematics and Physics remain academic domains, not additional streams.
 
-CE remains the primary stream. Q remains a supporting specialisation, with its approximate 60/40 hardware/software emphasis maintained as a design target across Q work rather than inferred from course count. CP's C++17 work and competition pathway remain separate from the CE engineering progression. LANG remains one stream; its language components do not become separate queues.
+CE remains the primary stream. Q remains a supporting specialisation, with its approximate 60/40 hardware/software emphasis maintained as a design target across Q work rather than inferred from course count. CP's C++17 work and competition pathway remain separate from the CE engineering progression. LANG remains one stream; its language components do not become separate queues. Every course entry also records its **Instructional character** and **Delivery format**, using the classifications permitted by curriculum architecture §§4.2–4.3; full course specifications will detail the particular instructional balance.
 
 ### 1.3 Requirement classification
 
@@ -44,6 +44,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 100.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving.
+- **Delivery format:** Scholar self-study; Text-led.
 - **Graduate capabilities served:** GC-01 — Mathematical reasoning.
 - **Knowledge areas covered:** MTH-01; MTH-02.
 - **Prerequisites:** None.
@@ -56,6 +58,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 100.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving.
+- **Delivery format:** Scholar self-study; Text-led.
 - **Graduate capabilities served:** GC-01, GC-03, GC-04 — Mathematical reasoning; Programming and software construction; Digital systems design.
 - **Knowledge areas covered:** MTH-06.
 - **Prerequisites:** `MTH-101`.
@@ -68,6 +72,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 100.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving.
+- **Delivery format:** Scholar self-study; Text-led.
 - **Graduate capabilities served:** GC-01, GC-02 — Mathematical reasoning; Scientific reasoning.
 - **Knowledge areas covered:** MTH-03.
 - **Prerequisites:** `MTH-101`.
@@ -80,6 +86,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving.
+- **Delivery format:** Scholar self-study; Text-led.
 - **Graduate capabilities served:** GC-01, GC-02, GC-09 — Mathematical reasoning; Scientific reasoning; Experimentation and measurement.
 - **Knowledge areas covered:** MTH-04.
 - **Prerequisites:** `MTH-103`.
@@ -92,6 +100,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving.
+- **Delivery format:** Scholar self-study; Text-led.
 - **Graduate capabilities served:** GC-01, GC-05, GC-08 — Mathematical reasoning; Computer architecture; Hardware–software integration.
 - **Knowledge areas covered:** MTH-05; MTH-10 (MTH-10.1, MTH-10.5).
 - **Prerequisites:** `MTH-101`, `MTH-103`.
@@ -104,6 +114,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving.
+- **Delivery format:** Scholar self-study; Text-led.
 - **Graduate capabilities served:** GC-01, GC-09, GC-12 — Mathematical reasoning; Experimentation and measurement; Independent investigation.
 - **Knowledge areas covered:** MTH-07.
 - **Prerequisites:** `MTH-102`, `MTH-103`.
@@ -116,6 +128,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-01, GC-02, GC-08 — Mathematical reasoning; Scientific reasoning; Hardware–software integration.
 - **Knowledge areas covered:** MTH-08; MTH-10 (MTH-10.4).
 - **Prerequisites:** `MTH-103`, `MTH-202`.
@@ -128,6 +142,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-01, GC-03, GC-09 — Mathematical reasoning; Programming and software construction; Experimentation and measurement.
 - **Knowledge areas covered:** MTH-09.
 - **Prerequisites:** `MTH-103`, `MTH-202`, `CSC-101`.
@@ -140,6 +156,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Analytical/problem-solving; Computational; Design/project.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Project-based.
 - **Graduate capabilities served:** GC-01, GC-10, GC-12 — Mathematical reasoning; Engineering design; Independent investigation.
 - **Knowledge areas covered:** MTH-11.
 - **Prerequisites:** `MTH-201`, `MTH-203`, `MTH-302`.
@@ -154,6 +172,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 100.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Laboratory/experimental.
+- **Delivery format:** Scholar self-study; Text-led; Physical laboratory.
 - **Graduate capabilities served:** GC-02, GC-09 — Scientific reasoning; Experimentation and measurement.
 - **Knowledge areas covered:** PHY-01; PHY-04.
 - **Prerequisites:** `MTH-101`.
@@ -166,6 +186,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Laboratory/experimental.
+- **Delivery format:** Scholar self-study; Text-led; Physical laboratory.
 - **Graduate capabilities served:** GC-02, GC-09 — Scientific reasoning; Experimentation and measurement.
 - **Knowledge areas covered:** PHY-02; PHY-03.
 - **Prerequisites:** `PHY-101`, `MTH-201`.
@@ -178,6 +200,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational; Research/seminar.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Research/investigation.
 - **Graduate capabilities served:** GC-02, GC-09, GC-12 — Scientific reasoning; Experimentation and measurement; Independent investigation.
 - **Knowledge areas covered:** PHY-05 (PHY-05.1, PHY-05.2, PHY-05.3, PHY-05.4, PHY-05.5).
 - **Prerequisites:** `PHY-201`, `MTH-202`, `MTH-203`.
@@ -190,6 +214,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `foundation`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Laboratory/experimental.
+- **Delivery format:** Scholar self-study; Text-led; Physical laboratory.
 - **Graduate capabilities served:** GC-02, GC-04, GC-06 — Scientific reasoning; Digital systems design; Embedded and real-time systems.
 - **Knowledge areas covered:** PHY-06.
 - **Prerequisites:** `PHY-101`, `PHY-202`, `MTH-203`.
@@ -202,6 +228,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 400.
 - **Stream affiliation:** `Q`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational; Research/seminar.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Research/investigation.
 - **Graduate capabilities served:** GC-02, GC-08, GC-09, GC-12 — Scientific reasoning; Hardware–software integration; Experimentation and measurement; Independent investigation.
 - **Knowledge areas covered:** PHY-05 (PHY-05.6); EEE-02 (EEE-02.4); EEE-03 (EEE-03.4, EEE-03.5, EEE-03.6); EEE-04 (EEE-04.3, EEE-04.4, EEE-04.5, EEE-04.6); EEE-05 (EEE-05.5).
 - **Prerequisites:** `PHY-202`, `PHY-301`, `EEE-202`, `EEE-301`, `EEE-302`, `EEE-401`, `CPE-302`.
@@ -216,6 +244,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 100.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-03 — Programming and software construction.
 - **Knowledge areas covered:** CSC-01; CSC-06 (CSC-06.1, CSC-06.2).
 - **Prerequisites:** `MTH-101`.
@@ -228,6 +258,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `CP`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-01, GC-03 — Mathematical reasoning; Programming and software construction.
 - **Knowledge areas covered:** CSC-02; CSC-03 (CSC-03.1, CSC-03.2, CSC-03.3, CSC-03.4, CSC-03.5).
 - **Prerequisites:** `CSC-101`, `MTH-102`.
@@ -240,6 +272,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Computational; Design/project.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Project-based.
 - **Graduate capabilities served:** GC-03, GC-07, GC-08 — Programming and software construction; Systems software and networks; Hardware–software integration.
 - **Knowledge areas covered:** CSC-05.
 - **Prerequisites:** `CSC-101`.
@@ -252,6 +286,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `CP`.
 - **Requirement classification:** Required.
+- **Instructional character:** Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-01, GC-03 — Mathematical reasoning; Programming and software construction.
 - **Knowledge areas covered:** CSC-03 (CSC-03.3, CSC-03.4, CSC-03.5, CSC-03.6, CSC-03.7).
 - **Prerequisites:** `CSC-201`, `MTH-102`.
@@ -264,6 +300,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-03, GC-12 — Programming and software construction; Independent investigation.
 - **Knowledge areas covered:** CSC-04; CSC-06 (CSC-06.3, CSC-06.4).
 - **Prerequisites:** `CSC-101`, `MTH-102`, `CPE-201`.
@@ -276,6 +314,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `Q`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational; Research/seminar.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Research/investigation.
 - **Graduate capabilities served:** GC-01, GC-03, GC-09, GC-12 — Mathematical reasoning; Programming and software construction; Experimentation and measurement; Independent investigation.
 - **Knowledge areas covered:** CSC-03 (CSC-03.1, CSC-03.7 applied to quantum algorithms); MTH-05 (MTH-05.7); MTH-07 (MTH-07.1, MTH-07.3, MTH-07.4, MTH-07.7 applied to measurement and sampling); MTH-10 (MTH-10.5); PHY-05 (PHY-05.4, PHY-05.5).
 - **Prerequisites:** `CSC-201`, `MTH-202`, `MTH-203`, `PHY-202`.
@@ -290,6 +330,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-02, GC-04, GC-09 — Scientific reasoning; Digital systems design; Experimentation and measurement.
 - **Knowledge areas covered:** EEE-01; MTH-10 (MTH-10.2).
 - **Prerequisites:** `PHY-201`, `MTH-103`, `MTH-202`.
@@ -302,6 +344,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Laboratory/experimental.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-04, GC-06, GC-08 — Digital systems design; Embedded and real-time systems; Hardware–software integration.
 - **Knowledge areas covered:** EEE-02.
 - **Prerequisites:** `EEE-201`, `PHY-301`, `CPE-101`.
@@ -314,6 +358,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-02, GC-07, GC-09 — Scientific reasoning; Systems software and networks; Experimentation and measurement.
 - **Knowledge areas covered:** EEE-03; MTH-10 (MTH-10.3).
 - **Prerequisites:** `EEE-201`, `MTH-202`, `MTH-203`, `MTH-301`.
@@ -326,6 +372,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Analytical/problem-solving; Laboratory/experimental.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-09, GC-10 — Experimentation and measurement; Engineering design.
 - **Knowledge areas covered:** EEE-04.
 - **Prerequisites:** `EEE-201`, `EEE-301`, `MTH-203`.
@@ -338,6 +386,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 400.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-06, GC-08, GC-10 — Embedded and real-time systems; Hardware–software integration; Engineering design.
 - **Knowledge areas covered:** EEE-05.
 - **Prerequisites:** `EEE-301`, `MTH-301`, `MTH-202`.
@@ -352,6 +402,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 100.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-04 — Digital systems design.
 - **Knowledge areas covered:** CPE-01.
 - **Prerequisites:** `CSC-101`, `MTH-102`.
@@ -364,6 +416,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-05, GC-08 — Computer architecture; Hardware–software integration.
 - **Knowledge areas covered:** CPE-02.
 - **Prerequisites:** `CPE-101`.
@@ -376,6 +430,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Computational; Laboratory/experimental; Design/project.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-04, GC-08 — Digital systems design; Hardware–software integration.
 - **Knowledge areas covered:** CPE-03.
 - **Prerequisites:** `CPE-101`, `CPE-201`, `CSC-202`.
@@ -388,6 +444,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Computational; Laboratory/experimental; Design/project.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-06, GC-08 — Embedded and real-time systems; Hardware–software integration.
 - **Knowledge areas covered:** CPE-04.
 - **Prerequisites:** `CPE-201`, `SYS-201`, `EEE-202`.
@@ -400,11 +458,28 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 400.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Computational; Laboratory/experimental; Design/project.
+- **Delivery format:** Scholar self-study; Project-based; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-04, GC-05, GC-06, GC-08, GC-10, GC-11, GC-12 — Digital systems design; Computer architecture; Embedded and real-time systems; Hardware–software integration; Engineering design; Technical communication; Independent investigation.
 - **Knowledge areas covered:** CPE-05.
 - **Prerequisites:** `CPE-301`, `CPE-302`, `SYS-301`, `DES-301`, `DES-302`, `EEE-302`.
 - **Corequisites:** None.
 - **Scope:** Integrates hardware and software into an evaluated system with documented interfaces, verification evidence, design trade-offs, faults and limitations.
+
+#### CPE-402 — Advanced Computer Architecture and Parallel Processors
+- **Primary domain:** CPE — Computer engineering.
+- **Secondary domains:** SYS — Systems; EEE — Electrical and electronic engineering; MTH — Mathematics.
+- **Level:** 400.
+- **Stream affiliation:** `CE`.
+- **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational; Design/project.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
+- **Graduate capabilities served:** GC-04, GC-05, GC-08, GC-09, GC-10 — Digital systems design; Computer architecture; Hardware–software integration; Experimentation and measurement; Engineering design.
+- **Knowledge areas covered:** CPE-02 (CPE-02.3 through CPE-02.7); CPE-05 (CPE-05.2); SYS-03 (SYS-03.4, SYS-03.5); SYS-05 (SYS-05.1, SYS-05.2, SYS-05.3).
+- **Prerequisites:** `CPE-201`, `SYS-401`.
+- **Corequisites:** None.
+- **Scope:** Analyses advanced processor microarchitecture, memory hierarchy, parallel execution and architecture-level performance trade-offs using quantitative models and reproducible evaluation.
+
 
 ### SYS — Systems
 
@@ -414,6 +489,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-03, GC-05, GC-07, GC-08 — Programming and software construction; Computer architecture; Systems software and networks; Hardware–software integration.
 - **Knowledge areas covered:** SYS-01.
 - **Prerequisites:** `CSC-101`, `CPE-201`.
@@ -426,6 +503,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-07, GC-08 — Systems software and networks; Hardware–software integration.
 - **Knowledge areas covered:** SYS-02; SYS-03.
 - **Prerequisites:** `SYS-201`, `CSC-202`, `MTH-102`.
@@ -438,6 +517,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-07, GC-08 — Systems software and networks; Hardware–software integration.
 - **Knowledge areas covered:** SYS-04.
 - **Prerequisites:** `SYS-201`, `MTH-102`.
@@ -450,11 +531,28 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 400.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational; Research/seminar.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Research/investigation.
 - **Graduate capabilities served:** GC-07, GC-08, GC-09, GC-12 — Systems software and networks; Hardware–software integration; Experimentation and measurement; Independent investigation.
 - **Knowledge areas covered:** SYS-05; SYS-06.
 - **Prerequisites:** `SYS-301`, `SYS-302`, `EEE-302`, `MTH-203`, `CSC-202`.
 - **Corequisites:** None.
 - **Scope:** Analyses system performance, resource behaviour, reliability, security and dependability through profiling, measurement, threat and failure analysis.
+
+#### SYS-402 — Distributed Systems and Service Architecture
+- **Primary domain:** SYS — Systems.
+- **Secondary domains:** CSC — Computer science; CPE — Computer engineering; DES — Engineering design.
+- **Level:** 400.
+- **Stream affiliation:** `CE`.
+- **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Computational; Design/project.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Project-based.
+- **Graduate capabilities served:** GC-03, GC-07, GC-08, GC-09, GC-10, GC-12 — Programming and software construction; Systems software and networks; Hardware–software integration; Experimentation and measurement; Engineering design; Independent investigation.
+- **Knowledge areas covered:** SYS-02 (SYS-02.6); SYS-03 (SYS-03.1 through SYS-03.5); SYS-04 (SYS-04.2 through SYS-04.6); SYS-05 (SYS-05.1, SYS-05.3, SYS-05.4); SYS-06 (SYS-06.1, SYS-06.2, SYS-06.6).
+- **Prerequisites:** `SYS-401`.
+- **Corequisites:** None.
+- **Scope:** Designs and evaluates distributed services using concurrency, network protocols, coordination, consistency, fault tolerance, security and measurable performance, with reproducible local or free-software environments.
+
 
 ### DES — Engineering design
 
@@ -464,6 +562,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 100.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Analytical/problem-solving; Design/project.
+- **Delivery format:** Scholar self-study; Text-led; Project-based.
 - **Graduate capabilities served:** GC-10, GC-11 — Engineering design; Technical communication.
 - **Knowledge areas covered:** DES-01; DES-02.
 - **Prerequisites:** None.
@@ -476,6 +576,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Analytical/problem-solving; Laboratory/experimental; Computational; Design/project.
+- **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Physical laboratory; Project-based.
 - **Graduate capabilities served:** GC-09, GC-10, GC-12 — Experimentation and measurement; Engineering design; Independent investigation.
 - **Knowledge areas covered:** DES-03.
 - **Prerequisites:** `DES-101`, `CSC-202`, `EEE-302`.
@@ -488,11 +590,28 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 300.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Analytical/problem-solving; Design/project; Research/seminar.
+- **Delivery format:** Scholar self-study; Text-led; Project-based; Research/investigation.
 - **Graduate capabilities served:** GC-10, GC-11, GC-12 — Engineering design; Technical communication; Independent investigation.
 - **Knowledge areas covered:** DES-04; DES-05.
 - **Prerequisites:** `DES-101`, `DES-301`.
 - **Corequisites:** None.
 - **Scope:** Evaluates design trade-offs, risk and constraints while planning project execution and producing complete engineering documentation.
+
+#### DES-401 — Engineering Capstone: Integrated Design and Investigation
+- **Primary domain:** DES — Engineering design.
+- **Secondary domains:** CPE — Computer engineering; SYS — Systems; EEE — Electrical and electronic engineering; CSC — Computer science; MTH — Mathematics; PHY — Physics; HUM — Humanities and communication.
+- **Level:** 400.
+- **Stream affiliation:** `CE`.
+- **Requirement classification:** Required.
+- **Instructional character:** Analytical/problem-solving; Computational; Laboratory/experimental; Design/project; Research/seminar.
+- **Delivery format:** Scholar self-study; Project-based; Research/investigation; Computational/virtual laboratory; Physical laboratory.
+- **Graduate capabilities served:** GC-01, GC-02, GC-03, GC-04, GC-05, GC-06, GC-07, GC-08, GC-09, GC-10, GC-11, GC-12 — all technical, scientific, computing, integration, design, communication and investigation capabilities.
+- **Knowledge areas covered:** DES-01; DES-02; DES-03; DES-04; DES-05; CPE-05; SYS-05; HUM-01; HUM-03.
+- **Prerequisites:** `CPE-401`, `DES-302`, `HUM-201`, `SYS-401`.
+- **Corequisites:** None.
+- **Scope:** Plans, executes and defends a substantial integrated hardware/software project and an independent investigation, re-evidencing the programme's core technical capabilities in one artefact and one written account.
+
 
 ### HUM — Humanities and communication
 
@@ -502,6 +621,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 100.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Research/seminar.
+- **Delivery format:** Scholar self-study; Text-led; Research/investigation.
 - **Graduate capabilities served:** GC-11, GC-12 — Technical communication; Independent investigation.
 - **Knowledge areas covered:** HUM-01; HUM-02; HUM-03.
 - **Prerequisites:** None.
@@ -514,6 +635,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 100.
 - **Stream affiliation:** `LANG`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving.
+- **Delivery format:** Scholar self-study; Text-led; Video-led.
 - **Graduate capabilities served:** GC-11, GC-13 — Technical communication; Multilingual and sustained reading.
 - **Knowledge areas covered:** HUM-05; HUM-08.
 - **Prerequisites:** None.
@@ -526,6 +649,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 100.
 - **Stream affiliation:** `LANG`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving.
+- **Delivery format:** Scholar self-study; Text-led; Video-led.
 - **Graduate capabilities served:** GC-13 — Multilingual and sustained reading.
 - **Knowledge areas covered:** HUM-06.
 - **Prerequisites:** None.
@@ -538,6 +663,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 100.
 - **Stream affiliation:** `LANG`.
 - **Requirement classification:** Optional.
+- **Instructional character:** Theory; Analytical/problem-solving.
+- **Delivery format:** Scholar self-study; Text-led; Video-led.
 - **Graduate capabilities served:** GC-13 — Multilingual and sustained reading.
 - **Knowledge areas covered:** HUM-07.
 - **Prerequisites:** None.
@@ -550,6 +677,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Level:** 200.
 - **Stream affiliation:** `CE`.
 - **Requirement classification:** Required.
+- **Instructional character:** Theory; Analytical/problem-solving; Research/seminar.
+- **Delivery format:** Scholar self-study; Text-led; Research/investigation.
 - **Graduate capabilities served:** GC-11, GC-12 — Technical communication; Independent investigation.
 - **Knowledge areas covered:** HUM-04.
 - **Prerequisites:** `HUM-101`.
@@ -569,7 +698,7 @@ A course listed more than once is one shared course, not duplicate delivery. The
 
 **Shared foundation:** `MTH-101`, `MTH-102`, `MTH-103`, `MTH-201`, `MTH-202`, `MTH-203`, `MTH-301`, `MTH-302`, `PHY-101`, `PHY-201`, `PHY-202`, `PHY-301`.
 
-**CE-owned or shared engineering progression:** `MTH-303`; `CSC-101`, `CSC-201`, `CSC-202`, `CSC-302`; `EEE-201`, `EEE-202`, `EEE-301`, `EEE-302`, `EEE-401`; `CPE-101`, `CPE-201`, `CPE-301`, `CPE-302`, `CPE-401`; `SYS-201`, `SYS-301`, `SYS-302`, `SYS-401`; `DES-101`, `DES-301`, `DES-302`.
+**CE-owned or shared engineering progression:** `MTH-303`; `CSC-101`, `CSC-201`, `CSC-202`, `CSC-302`; `EEE-201`, `EEE-202`, `EEE-301`, `EEE-302`, `EEE-401`; `CPE-101`, `CPE-201`, `CPE-301`, `CPE-302`, `CPE-401`, `CPE-402`; `SYS-201`, `SYS-301`, `SYS-302`, `SYS-401`, `SYS-402`; `DES-101`, `DES-301`, `DES-302`, `DES-401`.
 
 `CSC-201` is owned by CP but is a shared required foundation for CE. The common programme core in §3.1 also applies.
 
@@ -583,7 +712,7 @@ A course listed more than once is one shared course, not duplicate delivery. The
 
 ### 3.4 Competitive Programming (CP)
 
-Required: `MTH-101`, `MTH-102`, `CSC-101`, `CSC-201`, `CSC-301`. `CSC-101` is CE-owned and `CSC-201` is CP-owned; both are shared programme courses. The course sequence supports independent problem solving, correctness, complexity, C++17 implementation and contest review. NOI attempts remain subject to current official eligibility and readiness; IOI remains an aspiration, not a guaranteed outcome.
+Required: `MTH-101`, `MTH-102`, `CSC-101`, `CSC-201`, `CSC-301`. `CSC-101` is CE-owned and `CSC-201` is CP-owned; both are shared programme courses. CP has two CP-owned catalogue courses, with its foundations shared across streams. `CSC-301` carries continuing CP development through advanced problem-solving, recurring independent practice, contest simulations, post-contest analysis and readiness review across the later academic stages; these are continuing activities within the CP stream, not an additional course or a fixed daily problem quota. NOI attempts remain subject to current official eligibility and readiness; IOI remains an aspiration, not a guaranteed outcome.
 
 ### 3.5 Languages (LANG)
 
@@ -640,9 +769,31 @@ Every knowledge area in the approved Prompt 6 graph appears in at least one cata
 | HUM | 8 | HUM-01 → `HUM-101`; HUM-02 → `HUM-101`; HUM-03 → `HUM-101`; HUM-04 → `HUM-201`; HUM-05 → `HUM-102`; HUM-06 → `HUM-103`; HUM-07 → `HUM-104`; HUM-08 → `HUM-102` |
 
 
-**Coverage result:** 52/52 knowledge areas assigned; no unmapped area. Every course serves at least one of the thirteen approved graduate capabilities.
+**Coverage result:** 52/52 knowledge areas assigned; no unmapped area. All 277 Prompt 6 subtopic nodes are either assigned explicitly or included in a course's full-area coverage. Every course serves at least one of the thirteen approved graduate capabilities.
 
 ### 6.2 Course-code and dependency checks
+
+The catalogue contains **45 courses**: the 42 original entries plus the capstone and two advanced Level 400 courses added in this review. Seven courses are Level 400 (15.6% of the catalogue), establishing a more substantial advanced core without relying on later electives to supply required advanced work.
+
+| Classification | Count |
+|---|---:|
+| Level 100 | 11 |
+| Level 200 | 12 |
+| Level 300 | 15 |
+| Level 400 | 7 |
+| **Total** | **45** |
+
+| Stream affiliation | Courses |
+|---|---:|
+| CE | 26 |
+| foundation | 12 |
+| Q | 2 |
+| CP | 2 |
+| LANG | 3 |
+| **Total** | **45** |
+
+`DES-401` is the required Stage 4 capstone. Its full specification must require a substantial integrated engineering artefact and a separate independent investigation, with the written account explaining design decisions, evidence, limitations and mapped outcomes. It re-evidences GC-01 through GC-12 in the integrated engineering work; GC-13 remains separately evidenced through LANG and is not replaced by the capstone.
+
 
 - All course codes follow the approved `DOMAIN-LNN` structure and are unique.
 - Every listed prerequisite and corequisite refers to a course in this catalogue.
