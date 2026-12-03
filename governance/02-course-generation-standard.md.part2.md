@@ -2,7 +2,7 @@
 
 **Status:** Draft — Sub-prompt 3.2; awaiting programme-owner approval.  
 **Depends on:** Approved academic framework; approved curriculum architecture; approved Part 1 of the course generation standard.  
-**Scope:** Course presentation, the course → unit → session learning hierarchy, session components, and the four structural types of unit assessment. This part does not establish grading rules, assessment weights, pass thresholds or subject-specific assessment standards.
+**Scope:** Course presentation, the course → unit → session learning hierarchy, session components, and the four structural types of unit assessment. This part does not create course content or reusable templates, and does not establish grading rules, assessment weights, pass thresholds or subject-specific assessment standards.
 
 ---
 
@@ -26,8 +26,8 @@ Every course must have one identifiable homepage that serves as its learner-faci
 4. **Learning objectives:** the approved **Learning outcomes**. The homepage must use the same outcomes as the course specification; it must not create a separate or conflicting set.
 5. **Structure overview:** the ordered **Learning units** and the **Learning sessions** within each unit, with a clear route into the syllabus and course materials.
 6. **Expected workload:** **Credits**, where applicable, and **Notional workload**, including the contact/structured learning, independent learning and assessment breakdown.
-7. **Resources:** a visible route to the authoritative **Resources** section and the materials required to study the course.
-8. **Assessment overview:** the assessment structure and a direct route to the **Assessment** section and its **Assessment references**.
+7. **Resources:** a visible route to the authoritative **Resources** section and the materials required to study the course. Required resources must be free to access; required software must be free and open-source. The course must not require a paid subscription, a purchase or a Windows-only dependency.
+8. **Assessment overview:** a concise summary of **Entry assessment**, **Formative assessment**, **Unit assessment** and **Cumulative assessment**, with a direct route to the **Assessment** section and its **Assessment references**.
 9. **Study instructions:** how to progress through units and sessions, use practice and feedback, and check work independently.
 10. **Completion requirements:** a concise statement of the course's **Completion** conditions and a direct link to the full requirements.
 
