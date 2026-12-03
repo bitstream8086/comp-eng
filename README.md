@@ -114,16 +114,15 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/02-course-generation-standard.md.part2.md` | **Approved 2026-12-03 — Sub-prompt 3.2.** §3 Scholar course structure and §4 unit assessment structure. |
 | `governance/02-course-generation-standard.md.part3.md` | **Approved 2026-12-03 — Sub-prompt 3.3.** §5 course-level assessment rules and §6 academic content-depth requirements. |
 | `governance/02-course-generation-standard.md.part4.md` | **Approved 2026-12-03 — Sub-prompt 3.4.** §7 mathematical standards, §8 programming standards and §9 laboratory/practical-work standards. |
-| `governance/02-course-generation-standard.md.part5.md` | **Draft — Sub-prompt 3.5**, review refinements applied; awaiting approval. §10 Generator Directive. Part 6's QA audit definitions are a hard dependency before any generated course can be approved. |
+| `governance/02-course-generation-standard.md.part5.md` | **Approved 2026-12-03 — Sub-prompt 3.5.** §10 Generator Directive. Part 6's QA audit definitions remain a hard dependency before any generated course can be approved. |
 | Degree plan, prerequisite graph, course specifications | **Do not exist yet.** |
 
-The framework and the architecture are approved. Parts 1–4 of the generation standard
-are approved; Part 5 (§10 Generator Directive) has been revised after review and remains
-a draft awaiting approval. Part 6 must define the five QA audits before a generated
-course can pass the complete approval gate. The remaining generation-standard parts
-and templates have not yet been completed. The repository still holds the *outputs* of
-the system and the *instructions* for building it; the remaining generation rules and
-templates are still to be produced.
+The framework and the architecture are approved. Parts 1–5 of the generation standard
+are approved. Part 6 must define the five QA audits before a generated course can pass
+the complete approval gate. The remaining generation-standard parts and templates have
+not yet been completed. The repository still holds the *outputs* of the system and the
+*instructions* for building it; the remaining generation rules and templates are still
+to be produced.
 
 ---
 
@@ -138,7 +137,7 @@ governance/                        the academic framework and the rules above co
   02-course-generation-standard.md.part2.md  course and unit structure — approved
   02-course-generation-standard.md.part3.md  assessment and content-depth standards — approved
   02-course-generation-standard.md.part4.md  mathematical, programming and laboratory standards — approved
-  02-course-generation-standard.md.part5.md  generator directive — draft
+  02-course-generation-standard.md.part5.md  generator directive — approved
 programme/                         the operative instructions and current outputs
   prompt-latest.md                 what is being built: degree / Scholar / full
   prompt-recent.md                 quality bar, defect list, approval gate, dates
