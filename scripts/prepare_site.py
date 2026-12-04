@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import shutil
 import sys
+import tomllib
 from pathlib import Path, PurePosixPath
 from typing import Any
 
@@ -15,6 +16,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "website" / "publication-manifest.yml"
+ZENSICAL_CONFIG = ROOT / "zensical.toml"
 OUTPUT = ROOT / "website" / "site-docs"
 ALLOWED_SOURCE_ROOTS = {
     ("website", "pages"),
@@ -78,6 +80,85 @@ def destination_path(destination: Any) -> PurePosixPath:
     return path
 
 
+def withheld_prefixes(manifest: dict[str, Any]) -> list[tuple[str, ...]]:
+    """Return the withheld path prefixes declared by the manifest."""
+    withheld = manifest.get("withheld", [])
+    if not isinstance(withheld, list):
+        raise PublicationError("The withheld field must be a list.")
+    prefixes: list[tuple[str, ...]] = []
+    for index, item in enumerate(withheld):
+        if not isinstance(item, dict):
+            raise PublicationError(f"Withheld entry {index} must be a mapping.")
+        prefixes.append(relative_parts(item.get("path"), "withheld.path"))
+    return prefixes
+
+
+def reject_withheld(
+    source_parts: tuple[str, ...],
+    prefixes: list[tuple[str, ...]],
+    source: str,
+) -> None:
+    """Fail when a source path falls under a withheld prefix."""
+    for prefix in prefixes:
+        if source_parts[: len(prefix)] == prefix:
+            raise PublicationError(
+                f"Publication source is under a withheld path: {source!r}."
+            )
+
+
+def flatten_navigation(nav: Any) -> list[str]:
+    """Collect page paths from Zensical's nested navigation structure."""
+    if isinstance(nav, str):
+        return [nav]
+    if isinstance(nav, list):
+        paths: list[str] = []
+        for item in nav:
+            paths.extend(flatten_navigation(item))
+        return paths
+    if isinstance(nav, dict):
+        paths = []
+        for value in nav.values():
+            paths.extend(flatten_navigation(value))
+        return paths
+    return []
+
+
+def navigation_paths(config_path: Path | None = None) -> set[str]:
+    """Read the site navigation from the Zensical configuration."""
+    path = config_path or ZENSICAL_CONFIG
+    try:
+        with path.open("rb") as handle:
+            config = tomllib.load(handle)
+    except (OSError, tomllib.TOMLDecodeError) as exc:
+        raise PublicationError(f"Could not read site navigation: {exc}") from exc
+    project = config.get("project")
+    if not isinstance(project, dict):
+        raise PublicationError("zensical.toml must contain a [project] table.")
+    nav = project.get("nav")
+    if not isinstance(nav, list) or not nav:
+        raise PublicationError("zensical.toml must define a non-empty project.nav.")
+    return {
+        item
+        for item in flatten_navigation(nav)
+        if not item.startswith(("http://", "https://"))
+    }
+
+
+def check_navigation(destinations: set[str], config_path: Path | None = None) -> None:
+    """Require navigation and the manifest destinations to agree exactly."""
+    nav = navigation_paths(config_path)
+    missing_pages = sorted(nav - destinations)
+    missing_nav = sorted(destinations - nav)
+    if missing_pages:
+        raise PublicationError(
+            "Navigation entries have no staged page: " + ", ".join(missing_pages)
+        )
+    if missing_nav:
+        raise PublicationError(
+            "Staged pages are absent from navigation: " + ", ".join(missing_nav)
+        )
+
+
 def load_manifest() -> dict[str, Any]:
     try:
         data = yaml.safe_load(MANIFEST.read_text(encoding="utf-8"))
@@ -122,6 +203,7 @@ def prepare(mode: str) -> int:
     if not entries:
         raise PublicationError("The publication manifest has no allowlisted entries.")
 
+    prefixes = withheld_prefixes(manifest)
     staged: list[tuple[Path, PurePosixPath, str]] = []
     seen_destinations: set[str] = set()
 
@@ -142,6 +224,7 @@ def prepare(mode: str) -> int:
             raise PublicationError(f"Duplicate destination path: {destination.as_posix()}.")
         seen_destinations.add(destination_key)
 
+        reject_withheld(relative_parts(source, "source"), prefixes, str(source))
         source_path, content = source_file(source)
 
         if mode == "release":
@@ -156,6 +239,8 @@ def prepare(mode: str) -> int:
 
     if not staged:
         raise PublicationError(f"No pages were eligible for the {mode} build.")
+
+    check_navigation({destination.as_posix() for _, destination, _ in staged})
 
     if OUTPUT.is_symlink():
         raise PublicationError(f"Generated documentation directory may not be a symlink: {OUTPUT}.")

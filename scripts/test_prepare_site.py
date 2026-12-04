@@ -1,0 +1,170 @@
+#!/usr/bin/env python3
+"""Negative and positive tests for the website publication layer."""
+
+from __future__ import annotations
+
+import hashlib
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+import yaml
+
+import prepare_site as ps
+
+
+NAV = """\
+[project]
+site_name = "Test"
+nav = [
+  { "Home" = "index.md" },
+  { "Edition" = "edition.md" },
+]
+"""
+
+
+class PublicationLayerTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.temp = tempfile.TemporaryDirectory()
+        self.root = Path(self.temp.name)
+        (self.root / "website" / "pages").mkdir(parents=True)
+        (self.root / "website" / "editions").mkdir(parents=True)
+        (self.root / "website" / "pages" / "index.md").write_text("# Home\n")
+        (self.root / "website" / "editions" / "edition.md").write_text("# Edition\n")
+        (self.root / "zensical.toml").write_text(NAV)
+        self.manifest_path = self.root / "website" / "publication-manifest.yml"
+        self.output = self.root / "website" / "site-docs"
+        self.patches = [
+            mock.patch.object(ps, "ROOT", self.root),
+            mock.patch.object(ps, "MANIFEST", self.manifest_path),
+            mock.patch.object(ps, "ZENSICAL_CONFIG", self.root / "zensical.toml"),
+            mock.patch.object(ps, "OUTPUT", self.output),
+        ]
+        for patch in self.patches:
+            patch.start()
+
+    def tearDown(self) -> None:
+        for patch in reversed(self.patches):
+            patch.stop()
+        self.temp.cleanup()
+
+    def write_manifest(self, data: dict) -> None:
+        self.manifest_path.write_text(yaml.safe_dump(data, sort_keys=False))
+
+    def base_manifest(self, **overrides) -> dict:
+        manifest = {
+            "schema_version": 1,
+            "default_decision": "deny",
+            "release_enabled": False,
+            "entries": [
+                {"source": "website/pages/index.md", "destination": "index.md", "decision": "preview"},
+                {
+                    "source": "website/editions/edition.md",
+                    "destination": "edition.md",
+                    "decision": "preview",
+                },
+            ],
+            "withheld": [],
+        }
+        manifest.update(overrides)
+        return manifest
+
+    def test_preview_stages_every_allowlisted_page(self) -> None:
+        self.write_manifest(self.base_manifest())
+        ps.prepare("preview")
+        self.assertTrue((self.output / "index.md").is_file())
+        self.assertTrue((self.output / "edition.md").is_file())
+
+    def test_duplicate_destination_is_rejected(self) -> None:
+        manifest = self.base_manifest()
+        manifest["entries"].append(
+            {"source": "website/pages/index.md", "destination": "index.md", "decision": "preview"}
+        )
+        self.write_manifest(manifest)
+        with self.assertRaises(ps.PublicationError):
+            ps.prepare("preview")
+
+    def test_withheld_prefix_is_rejected(self) -> None:
+        manifest = self.base_manifest(withheld=[{"path": "website/pages"}])
+        self.write_manifest(manifest)
+        with self.assertRaises(ps.PublicationError):
+            ps.prepare("preview")
+
+    def test_path_traversal_is_rejected(self) -> None:
+        manifest = self.base_manifest()
+        manifest["entries"][0]["source"] = "website/pages/../editions/edition.md"
+        self.write_manifest(manifest)
+        with self.assertRaises(ps.PublicationError):
+            ps.prepare("preview")
+
+    def test_symlinked_source_is_rejected(self) -> None:
+        link = self.root / "website" / "pages" / "linked.md"
+        link.symlink_to(self.root / "website" / "editions" / "edition.md")
+        manifest = self.base_manifest()
+        manifest["entries"][0] = {
+            "source": "website/pages/linked.md",
+            "destination": "index.md",
+            "decision": "preview",
+        }
+        self.write_manifest(manifest)
+        with self.assertRaises(ps.PublicationError):
+            ps.prepare("preview")
+
+    def test_navigation_mismatch_is_rejected(self) -> None:
+        manifest = self.base_manifest()
+        manifest["entries"].append(
+            {"source": "website/pages/index.md", "destination": "extra.md", "decision": "preview"}
+        )
+        self.write_manifest(manifest)
+        with self.assertRaises(ps.PublicationError):
+            ps.prepare("preview")
+
+    def test_release_is_disabled_by_default(self) -> None:
+        self.write_manifest(self.base_manifest())
+        with self.assertRaises(ps.PublicationError):
+            ps.prepare("release")
+
+    def test_release_rejects_wrong_hash(self) -> None:
+        content = (self.root / "website" / "editions" / "edition.md").read_text()
+        manifest = self.base_manifest(release_enabled=True)
+        manifest["entries"][1] = {
+            "source": "website/editions/edition.md",
+            "destination": "edition.md",
+            "decision": "publish",
+            "publication_review": {
+                "status": "approved",
+                "approved_on": "2026-12-04",
+                "sha256": "0" * 64,
+            },
+        }
+        self.write_manifest(manifest)
+        with self.assertRaises(ps.PublicationError):
+            ps.prepare("release")
+
+    def test_release_accepts_matching_hash(self) -> None:
+        content = (self.root / "website" / "editions" / "edition.md").read_text()
+        manifest = self.base_manifest(release_enabled=True)
+        manifest["entries"][1] = {
+            "source": "website/editions/edition.md",
+            "destination": "edition.md",
+            "decision": "publish",
+            "publication_review": {
+                "status": "approved",
+                "approved_on": "2026-12-04",
+                "sha256": hashlib.sha256(content.encode()).hexdigest(),
+            },
+        }
+        # Preview entries are not released, so navigation must not require them
+        # for this test; remove the preview entry from both nav and entries.
+        (self.root / "zensical.toml").write_text(
+            '[project]\nsite_name = "Test"\nnav = [{ "Edition" = "edition.md" }]\n'
+        )
+        manifest["entries"] = [manifest["entries"][1]]
+        self.write_manifest(manifest)
+        ps.prepare("release")
+        self.assertTrue((self.output / "edition.md").is_file())
+
+
+if __name__ == "__main__":
+    unittest.main()

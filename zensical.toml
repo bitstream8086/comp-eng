@@ -5,6 +5,35 @@ site_description = "A curated overview of an independent Computer Engineering cu
 docs_dir = "website/site-docs"
 site_dir = "site"
 use_directory_urls = true
+# Explicit extension configuration for Zensical 0.1.5. Specifying this list
+# replaces the generator defaults, so the pinned defaults are reproduced here
+# except for the emoji extension, which the curriculum does not use.
+markdown_extensions = [
+  "abbr",
+  "admonition",
+  "attr_list",
+  "def_list",
+  "footnotes",
+  "md_in_html",
+  { toc = { permalink = true } },
+  { "pymdownx.arithmatex" = { generic = true } },
+  "pymdownx.betterem",
+  "pymdownx.caret",
+  "pymdownx.details",
+  { "pymdownx.highlight" = { anchor_linenums = true, line_spans = "__span", pygments_lang_class = true } },
+  "pymdownx.inlinehilite",
+  "pymdownx.keys",
+  "pymdownx.magiclink",
+  "pymdownx.mark",
+  "pymdownx.smartsymbols",
+  { "pymdownx.superfences" = { custom_fences = [{ name = "mermaid", class = "mermaid" }] } },
+  { "pymdownx.tabbed" = { alternate_style = true, combine_header_slug = true } },
+  { "pymdownx.tasklist" = { custom_checkbox = true } },
+  "pymdownx.tilde",
+]
+
+extra_javascript = ["https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"]
+
 nav = [
   { "Overview" = "index.md" },
   { "Programme" = [
