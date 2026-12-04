@@ -9,11 +9,11 @@ This directory contains one course-specific planning baseline for every course i
 
 **Drafted:** curriculum justification, prerequisite record, draft measurable outcomes, scope and syllabus units/subtopics (workflow Stages 1–5).
 
-**Stage 6 complete for seven courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102 and MTH-103 have twelve unit records and forty-three fully specified sessions. DES-101 also has one bounded design brief. The first five courses are `developing`; MTH-102 and MTH-103 remain `planned` pending owner approval of any transition to `developing`.
+**Stage 6 complete for nine courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, PHY-101 and CSC-101 have sixteen unit records and sixty-five fully specified sessions. DES-101 also has one bounded design brief. Five courses remain `developing`; MTH-102, MTH-103, PHY-101 and CSC-101 remain `planned` pending explicit owner approval of a lifecycle transition.
 
-**Not completed for the remaining 38 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
+**Not completed for the remaining 36 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
 
-The first five courses are developing; MTH-102 and MTH-103 have Stage 6 materials but remain planned pending owner approval of a lifecycle transition; the remaining 38 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Per-course resource verification is recorded for completed packages; remaining resources are not yet verified.
+Five courses are `developing`; four courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The remaining 36 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
 
 ## 2. Source authority snapshot
 
@@ -36,9 +36,9 @@ The approved catalogue and knowledge architecture govern identity and mapped con
 |---|---:|
 | Catalogue courses | 45 |
 | Course specification files | 45 |
-| Stage 6 instructional packages complete | 7 |
-| Learning unit records created | 12 |
-| Learning sessions created | 43 |
+| Stage 6 instructional packages complete | 9 |
+| Learning unit records created | 16 |
+| Learning sessions created | 65 |
 | Bounded design activity records | 1 |
 | Stage 7 assessment instruments completed | 0 |
 | Formal Stage 8 audits completed | 0 |
@@ -97,7 +97,7 @@ The stage-aware topological sort placed every hard prerequisite before its depen
 
 ## 5. QA and approval state
 
-Every course file contains five preliminary audit-readiness entries. MTH-101, DES-101 and HUM-101 have Stage 6 materials but remain NEEDS REVIEW pending Stage 7 and independent validation; the other 42 courses remain at their earlier planning stage. These are not completed Stage 8 audits.
+Every course file contains five preliminary audit-readiness entries. Nine courses have Stage 6 materials; all preliminary audit entries remain NEEDS REVIEW pending Stage 7 and independent validation. These are not completed Stage 8 audits.
 
 | State | Count |
 |---|---:|
