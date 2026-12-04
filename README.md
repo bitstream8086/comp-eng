@@ -105,6 +105,7 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 |---|---|
 | `programme/00-bible.md` | Draft under audit. Not approved. Must be regenerated against the generation rules. |
 | `programme/01-first-month.md` | Superseded draft. Must be rebuilt for Mon 2026-12-07 after the Bible is approved. |
+| `governance/00-curriculum-bible.md` | **Draft outline — awaiting approval.** Governing structure of the programme in eleven sections plus an approval gate. Delegates to the approved framework, architecture, generation standard, knowledge architecture, streams and templates rather than duplicating them. Distinct from `programme/00-bible.md` (the personal Study Bible). |
 | `governance/00-academic-framework.md` | **Approved 2026-12-03**, with programme-owner corrections of the same date: thirteen graduate capabilities, eight domains, four-year progression, five principles, Q as a supporting specialisation. |
 | `governance/01-curriculum-architecture.md` | **Approved 2026-12-03**, including the §§2.4 and 10 amendment defining seven course lifecycle statuses, transition rules and semantic versioning. |
 | `programme/02-streams.md` | **Approved 2026-12-03 — Prompt 4.** Four-stream architecture with CE, Q, CP and LANG capabilities/outcomes, progression, evidence, review criteria and eight-domain mapping. |
@@ -127,7 +128,7 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `degree/prerequisite-graph.md` | **Approved 2026-12-04 — Prompt 8.** PC-01 through PC-05 are applied. The regenerated graph has 66 prerequisite edges, zero corequisites, 12 recommended-preparation relationships; all six checks PASS. |
 | Degree plan and course specifications | **Do not exist yet.** Prompt 9 is now unblocked; no Prompt 9 work has started. |
 
-The academic framework, curriculum architecture, four-stream architecture and Prompt 6 knowledge architecture are approved. All six parts of the course-generation standard (§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`. All five canonical Prompt 5 templates were approved by the programme owner on 2026-12-03. Prompt 7's 45-course catalogue and Prompt 8's prerequisite graph were explicitly approved by the programme owner on 2026-12-04. The approved catalogue and regenerated graph contain 66 prerequisite edges, zero corequisites and 12 recommended-preparation relationships; all six graph checks pass, and no dangling references, cycles or redundant edges remain. PC-01 through PC-05 are resolved. Prompt 9 is now unblocked but has not started. Individual source-part files remain retained as reviewable records.
+The Curriculum Bible outline now records the programme's governing structure and document authority; it is a draft and approves nothing it references. The academic framework, curriculum architecture, four-stream architecture and Prompt 6 knowledge architecture are approved. All six parts of the course-generation standard (§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`. All five canonical Prompt 5 templates were approved by the programme owner on 2026-12-03. Prompt 7's 45-course catalogue and Prompt 8's prerequisite graph were explicitly approved by the programme owner on 2026-12-04. The approved catalogue and regenerated graph contain 66 prerequisite edges, zero corequisites and 12 recommended-preparation relationships; all six graph checks pass, and no dangling references, cycles or redundant edges remain. PC-01 through PC-05 are resolved. Prompt 9 is now unblocked but has not started. Individual source-part files remain retained as reviewable records.
 
 ---
 
@@ -136,6 +137,7 @@ The academic framework, curriculum architecture, four-stream architecture and Pr
 ```
 README.md                          this index
 governance/                        the academic framework and the rules above courses
+  00-curriculum-bible.md           governing programme structure and authority map — draft outline
   00-academic-framework.md         identity, capabilities, domains, progression — approved
   01-curriculum-architecture.md    course identity, levels, credits, prerequisites, lifecycle and versioning — approved
   02-course-generation-standard.md          complete assembled course-generation standard, §§1–13 — approved
