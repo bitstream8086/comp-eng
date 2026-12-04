@@ -146,7 +146,22 @@ pre-deployment QA           PASS (4 pages)
 
 The edition, About page, overview and 404 are present in the release output.
 
-A first workflow run and live URL check are required after the push. Until those are observed, the live deployment is unverified.
+The push triggered the workflow and the site went live at `https://bitstream8086.github.io/comp-eng/`. Observed checks:
+
+```
+overview                     200
+about                        200
+academic framework           200
+search.json                  200
+sitemap.xml                  200
+stylesheet asset             200
+unknown path                 404 (custom page)
+edition approval marker      present
+canonical-source link        present
+independence statement       present
+```
+
+The deployment is verified for those responses. Mobile layout, colour contrast, keyboard navigation and in-browser typesetting remain manually unverified. Rollback has not been exercised: the `gh` credentials available here are invalid, so re-running a previous workflow run requires the Actions interface.
 
 ## Not covered
 
