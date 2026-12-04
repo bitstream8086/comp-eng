@@ -1,491 +1,783 @@
 # Curriculum Bible
 
-**Status:** **Approved outline — programme-owner approval recorded 2026-12-04.** Approval applies only to this outline, not to the completed normative Curriculum Bible or any other document. The exact approved outline was the revision at commit `fc1581b99957e7dc7846529544a6e0e42281ef5d` (file blob `6ce3d2450e18cfc98e100117f68e91bee615e9ab`). The Prompt 7 catalogue and Prompt 8 prerequisite graph retain their separate approvals dated 2026-12-04.
+**Status:** Draft full-text Curriculum Bible — awaiting programme-owner review and approval. This document is not approved. Its governing outline, revision 0.1.0, was explicitly approved by the programme owner on 2026-12-04. Approval of the outline authorised this drafting work; it did not approve this completed text.
 
-**Outline revision:** `0.1.0` (approved 2026-12-04).
+**Draft identifier:** \`draft-1\` (unapproved).
 
-**Identity:** This is the **Curriculum Bible**: the governing structure of the complete Computer Engineering programme. It is not the **Study Bible**. `programme/00-bible.md` is the learner's personal operating plan — streams, day types, sessions, school obligations and weekly queues. The Curriculum Bible governs the programme as an academic artefact. The two documents have different audiences, different authority and different file paths, and neither may be substituted for the other.
+**Approved outline basis:** \`governance/00-curriculum-bible.md\`, outline revision \`0.1.0\`, approved at commit \`fc1581b99957e7dc7846529544e1b38d8dbe7752\` — correction: the exact outline approval commit is \`fc1581b99957e7dc7846529544a6e0e42281ef5d\`, with file blob \`6ce3d2450e18cfc98e100117f68e91bee615e9ab\`. Git history preserves that approved outline revision.
 
-**Purpose:** Establish the governing structure of the programme — what it is, what it must achieve, how it is organised, how competence is evidenced, and which document decides what — before detailed degree planning and course generation proceed. The approved catalogue and prerequisite graph remain approved; reviewing this outline does not reopen either decision or create a new approval condition for them.
+**Identity:** This is the **Curriculum Bible**, the governing integrative document for the complete independent Computer Engineering programme. It is not the **Study Bible**. \`programme/00-bible.md\` is the learner's personal operating plan. The Curriculum Bible governs academic programme structure, evidence, document relationships and revision; the Study Bible governs how the learner organises study and operational work. Neither substitutes for the other.
 
-**Drafting rule:** The Bible **establishes structure and delegates detail**. It refers to the already-approved academic framework, curriculum architecture, course generation standard, knowledge architecture, stream architecture and canonical templates. It does not restate, re-derive or overwrite them. Where the Bible needs a rule that already exists in an approved document, it cites that document and does not repeat the rule.
+**Purpose:** State the programme's governing identity, educational commitments, academic structure, competence and completion expectations, and document-authority rules. It integrates approved academic documents without replacing the specialised rules they own.
 
-**Commissioning instructions:** `programme/prompt-latest.md` and `programme/prompt-recent.md` define the work being commissioned and its order. **Learner-constraint sources (in precedence order):** `sources/clarification.md`, `sources/programme-brief.md`, `sources/prompts-history.md` and `sources/originality-rule.md`. **Academic document authority:** defined by the scoped ownership rules in §11, with the approved academic framework at the top. Outputs under audit are never sources.
-
----
-
-## How to read this outline
-
-Each numbered section below gives four things:
-
-| Element | Meaning |
-|---|---|
-| **Purpose** | The governing question the section must answer. |
-| **Required content** | The subsections the full Bible must contain, each with its normative scope. |
-| **Authoritative references** | The approved documents that carry the detail; the Bible cites, it does not copy. |
-| **Boundary** | What the section must not decide, and which later document decides it instead. |
-
-The outline is deliberately structural. It fixes the shape and authority of the full Bible; it does not yet write the normative prose for every subsection.
-
-### Document map
-
-| Bible section | Governing question | Detail delegated to |
-|---|---|---|
-| 1. Programme identity, scope and limitations | What is this programme, and what does it not claim? | `governance/00-academic-framework.md` §1 |
-| 2. Educational philosophy and graduate capabilities | What must a graduate be able to do, and by what principles is that taught? | Academic framework §§2, 6 |
-| 3. Academic domains and management streams | What bodies of knowledge exist, and how is the work managed? | Academic framework §§3, 5; `programme/02-streams.md` |
-| 4. Four-stage academic progression | In what order does capability develop? | Academic framework §4; `degree/prerequisite-graph.md` |
-| 5. Required, optional and elective course structure | What must every learner study, and what may they choose? | Curriculum architecture §7; `degree/course-catalogue.md` |
-| 6. Academic depth and learning standards | How deep and how rigorous must the work be? | Curriculum architecture §§3, 6; generation standard §§6–9 |
-| 7. Assessment and evidence of competence | How is learning proved, and by whom is it marked? | Generation standard §§4–5, 11–13; assessment template |
-| 8. Laboratory, practical and project requirements | What must be built, measured or simulated? | Curriculum architecture §8; generation standard §9; laboratory and project templates |
-| 9. Research, capstone and graduation expectations | What must exist before the programme is complete? | Academic framework §§2, 4; catalogue §3 |
-| 10. Quality assurance, governance and revision | How is quality checked and change controlled? | Generation standard §§11–13 |
-| 11. Document hierarchy and authority | Which document wins when two disagree? | This Bible, plus the governing sources |
+**Drafting and authority rule:** The approved academic framework remains the highest academic authority. This Bible integrates the framework and delegates subject detail to the approved curriculum architecture, course-generation standard, stream architecture, knowledge architecture, catalogue, prerequisite graph and templates. A summary in this Bible never overrides its source owner.
 
 ---
 
 ## 1. Programme identity, scope and limitations
 
-**Purpose:** Fix what the programme is, who it serves, what it claims and what it must never claim. This section is the constitutional identity of the programme; everything later must be consistent with it.
+### 1.1 Identity and intended scale
 
-**Required content**
+This is an independent, degree-level Computer Engineering curriculum designed at the breadth and depth of a complete four-year undergraduate programme. It is organised by prerequisite-driven progression through four academic stages, not by eight fixed semesters. Its learning materials are intended to follow an MIT OCW Scholar-inspired model: a learner should be able to study independently from stated prerequisites, measurable outcomes, sequenced units, identified resources, instruction, practice and self-checkable assessment.
 
-1.1 **Identity statement.** One authoritative paragraph: the programme is an independent, degree-level Computer Engineering curriculum designed at the scope of a complete four-year undergraduate programme, organised by prerequisite progression rather than eight fixed semesters, presented in an MIT OCW Scholar-inspired independent-learning form, and unaccredited. The four-year description defines the intended breadth and depth of the curriculum; it is not a fixed calendar schedule or a promise that this learner will complete it within four years.
+The four-year description defines the intended academic scale and depth. It is not a fixed calendar schedule, a prescribed pace, a deadline or a promise that this learner will complete the programme within four calendar years. Individual progress follows prerequisites, demonstrated readiness, school obligations and actual capacity.
 
-1.2 **Academic scope.** The programme covers all eight domains, develops the thirteen graduate capabilities, reaches advanced Level 400 work, requires practical and design evidence in every stage, and includes a Stage 4 capstone and independent investigation. Scope is defined by capability and knowledge coverage, not by course count or calendar length.
+### 1.2 Academic scope
 
-1.3 **Learner and operating context.** The programme is designed for a single independent learner with protected school obligations, constrained weekly capacity, a stated hardware budget in LKR, and free/FOSS-only resources. These facts constrain delivery, not academic standards.
+The programme covers all eight approved academic domains — MTH, PHY, CSC, EEE, CPE, SYS, DES and HUM — and develops all thirteen graduate capabilities GC-01 through GC-13. It reaches advanced Level 400 work, requires appropriate practical and design evidence throughout the four stages, and culminates in a substantial integrated engineering project plus a distinct independent investigation.
 
-1.4 **Limitations and non-claims.** The Bible must state, without hedging, that the programme: confers no degree or accreditation; awards no transferable credit; makes no claim of equivalence to any institution's programme; guarantees no admission, employment or competition outcome; cannot certify physical measurements that were only simulated; and does not guarantee completion within four calendar years. The four-year scope is the curriculum's design scale, not a deadline, prescribed pace or guarantee of individual completion. The SLQF-derived workload convention is an internal planning reference, not SLQF approval.
+The programme is defined by its intended capability, knowledge and evidence coverage, not by a course count alone. The approved 45-course catalogue is the present course inventory, not a permanent limit on the programme's size.
 
-1.5 **Standing constraints.** The programme is free and FOSS only; excludes Windows-only and subscription tooling; keeps hardware spending within the recorded monthly LKR budget; uses safe low-voltage practical work only; requires the learner to mark their own assessments; and defines study by bounded outputs rather than clock targets, except the three permitted timed items.
+### 1.3 Intended learner and operating context
 
-1.6 **Programme purpose.** The programme exists to produce a graduate who can analyse an interconnected hardware–software system, change it, and build one, and who can explain and evidence what they did. Breadth, design and independent investigation are required parts of that purpose, not extras.
+The programme is designed for one independent learner studying without a lecturer, cohort, institutional teaching support or external grader. The current learner's school obligations remain protected. Those obligations, the learner's available capacity, the monthly hardware budget and the stated tool constraints affect sequencing, resource selection and workload planning; they do not lower the academic outcomes or assessment standards.
 
-**Authoritative references:** `governance/00-academic-framework.md` §1; `sources/programme-brief.md` A1–A5, E3, E7, F1; `sources/clarification.md` §§5, 6.3, 7.1; `README.md` "Standing constraints".
+The programme uses free learning resources and free/open-source software. Hardware expenditure is planned within the stated LKR 2,000–5,000 monthly budget, with actual costs verified when purchases are proposed. A monthly ceiling is a constraint, not a requirement to spend that amount every month.
 
-**Boundary:** This section does not name courses, set credit totals, allocate stages to dates, or restate the capability and domain tables. Course-level identity belongs to the curriculum architecture; the course list belongs to the catalogue; the calendar belongs to the degree plan.
+The separate school arrangement remains separate. School subjects, school examinations, O/L English and O/L Literature are not additional programme streams and are not absorbed into the Computer Engineering course structure.
+
+### 1.4 Limitations and non-claims
+
+The programme:
+
+- confers no degree, diploma, accreditation or institutional award;
+- awards no transferable academic credit and makes no claim of equivalence to MIT or another institution's programme;
+- does not guarantee university admission, employment, competition qualification, selection or any other external outcome;
+- does not certify a physical measurement, hardware performance or device behaviour that was only simulated or inferred from a model;
+- does not guarantee completion within four calendar years.
+
+The SLQF-derived workload convention in the curriculum architecture is an internal planning reference only. It is not SLQF approval, accreditation or a claim that the programme meets an external credit-award framework. A future formal university degree, if pursued, is separate from this self-study programme.
+
+### 1.5 Standing operating constraints
+
+All dependent programme work must preserve the approved learner constraints:
+
+- free resources and FOSS tools only; no paid subscriptions, paid courses or Windows-only dependencies;
+- practical equipment and purchases must remain within the recorded LKR budget and be justified by learning outcomes;
+- physical home practical work is restricted to safe low-voltage activities; mains-voltage work and unsafe home experiments are prohibited;
+- assessment is self-marked by the learner using supplied keys, worked solutions, rubrics, criteria or reproducible tests; AI must not assign marks or grade work;
+- school obligations are protected and are reduced last;
+- tasks are defined by concrete learning units and outputs, not arbitrary clock targets. The stated exceptions are the three-hour O/L Literature paper, timed school papers at their official duration, and the daily 15-minute reading routine;
+- there is one ordered daily study queue, not parallel hidden queues, and no imposed before-school or commute study, printable checklist or diary format;
+- German has priority over French; French remains a conditional four-week beginner trial and may not displace German or English.
+
+These are delivery and learner-context constraints. They do not create additional academic domains, streams, course prerequisites or graduation examinations.
+
+### 1.6 Programme purpose
+
+The programme exists to develop a learner who can understand an interconnected computing system, analyse how its hardware and software work together, change it to meet a need, build components and systems independently, and explain and evidence the engineering decisions and results. Mathematical and scientific reasoning, design, communication, research and intellectual breadth are integral to that purpose.
+
+**Authority:** \`governance/00-academic-framework.md\` §1; \`sources/programme-brief.md\`; \`sources/clarification.md\`; \`README.md\` — Standing constraints.
+
+**Boundary:** This section does not name courses, allocate courses to stages or dates, prescribe a weekly schedule, set programme credit totals or claim external accreditation.
 
 ---
 
 ## 2. Educational philosophy and graduate capabilities
 
-**Purpose:** State what the programme believes about learning and what a graduate must be able to do, then bind every later document to that closed set of capabilities.
+### 2.1 Governing principles
 
-**Required content**
+The five principles approved in the academic framework govern every course, assessment, project and programme decision:
 
-2.1 **The five governing principles.** Record GP-01 mathematical depth, GP-02 scientific understanding, GP-03 theory and implementation together, GP-04 hardware–software integration, and GP-05 intellectual breadth as non-negotiable. Give each one governing sentence and cite the framework for its full statement. Do not rephrase them into different rules.
+1. **GP-01 — Mathematical depth.** Technical capability rests on stated mathematics, applied where the relevant task requires it.
+2. **GP-02 — Scientific understanding.** Physical behaviour is explained from principles and predicted quantitatively under stated assumptions; measurement tests the model.
+3. **GP-03 — Theory and implementation together.** Knowledge requires an appropriate artefact or checkable result together with an explanation of what was done, why it works and where it is limited.
+4. **GP-04 — Hardware–software integration.** The hardware/software boundary is central to the programme and must be explicitly understood and evidenced.
+5. **GP-05 — Intellectual breadth.** Design, communication and independent investigation are required, not optional additions.
 
-2.2 **The thirteen graduate capabilities.** Adopt GC-01 through GC-13 as the complete and closed capability set. State that every course, assessment and project must justify itself by the capability it develops or evidences, and that a capability named but never assessed is not part of the programme.
+These are the framework's governing principles, not new or reworded principles created by this Bible. The full authoritative formulations remain in \`governance/00-academic-framework.md\` §6.
 
-2.3 **Theory and implementation.** Operationalise GP-03: nothing counts as known until it is built or measured; nothing counts as built until it is explained. Every capability is evidenced by an artefact plus an account of what was made, why it works, what was measured and where it fails.
+### 2.2 Graduate capability set
 
-2.4 **Independent learning.** The Scholar model is the delivery philosophy: prerequisites stated, outcomes measurable, units sequenced, resources identified, assessment defined and self-checkable without a lecturer, cohort or external grader.
+The programme has exactly thirteen graduate capabilities. Their authoritative definitions are in the academic framework §2; the identifiers and titles are repeated here only as an index.
 
-2.5 **Breadth as a requirement.** Design, technical communication, research method and independent investigation are required capabilities. A graduate who can build but cannot specify, explain or investigate does not meet the framework.
+| Capability | Approved title |
+|---|---|
+| GC-01 | Mathematical reasoning |
+| GC-02 | Scientific reasoning |
+| GC-03 | Programming and software construction |
+| GC-04 | Digital systems design |
+| GC-05 | Computer architecture |
+| GC-06 | Embedded and real-time systems |
+| GC-07 | Systems software and networks |
+| GC-08 | Hardware–software integration |
+| GC-09 | Experimentation and measurement |
+| GC-10 | Engineering design |
+| GC-11 | Technical communication |
+| GC-12 | Independent investigation |
+| GC-13 | Multilingual and sustained reading |
 
-2.6 **Capability coverage rule.** Every capability must be developed by at least one domain and evidenced somewhere in the programme. Coverage is demonstrated by mapping and evidence, not by assertion.
+This set is closed. A subordinate document may not add, remove, split, merge or quietly reinterpret a capability. A proposed change must be made first in the academic framework through an explicit programme-owner decision, followed by review of every affected document.
 
-2.7 **Capability change control.** The capability set may be amended only by an approved revision of the academic framework; the Bible may not add, remove or quietly reinterpret a capability.
+### 2.3 Capability and outcome accountability
 
-**Authoritative references:** `governance/00-academic-framework.md` §§2, 6; `programme/02-streams.md` (stream-level outcomes and evidence).
+Every course must identify the capability or capabilities it develops and the learning outcomes through which it does so. Its instruction must teach those outcomes, and its assessment must produce evidence that measures them. A capability mapping is not evidence by itself. Naming a capability in a catalogue entry, course title, project description or assessment heading does not establish that the learner has attained it.
 
-**Boundary:** No new capabilities, principles, outcome statements or course-to-capability maps are created here. Course-level outcome design belongs to the generation standard and the course template.
+Every capability must be developed by at least one domain and demonstrated by retained evidence somewhere in the programme. The programme-level audit must be able to trace each capability through:
+
+\`capability → domain contribution → course outcome → instruction and practice → assessment → retained evidence\`
+
+The exact course-level mapping and assessment instruments belong to the course specifications and their approved templates.
+
+### 2.4 Evidence standard
+
+Evidence must be appropriate to the capability. It normally consists of a retained artefact or checkable result together with an account explaining the method, reasoning, validity, interpretation and limitations. For different kinds of work, the artefact may be a proof, derivation, mathematical model, program, test record, circuit, measurement, design package, research account, spoken explanation or language sample.
+
+Where measurement is relevant, the learner must explain what was measured, the method and uncertainty, and how the result compares with a prediction. Where a result is theoretical or computational, the evidence must instead show the reasoning, assumptions, tests or verification appropriate to that claim. The programme does not require every capability to produce a physical build or measurement where that would be academically inappropriate.
+
+### 2.5 Independent-learning model
+
+Courses are designed for independent study. A course must state its prerequisites and readiness route, learning outcomes, scope, unit sequence, instructional resources, practice, assessment and means of self-checking. Its materials must not depend on a lecturer's unstated explanation, an unavailable cohort, an inaccessible paid platform or an external grader.
+
+The Scholar-inspired format is a pedagogical standard, not a claim that the programme is an MIT course or an MIT credential. The approved course-generation standard and templates define the concrete requirements.
+
+### 2.6 Breadth and capability completion
+
+A graduate must demonstrate engineering capability and the broader work that makes engineering accountable: specifying a need, reasoning mathematically and scientifically, testing claims, communicating decisions, evaluating evidence and conducting an independent investigation. No technical specialisation may displace a required capability.
+
+GC-13 is evidenced through LANG and its approved outcomes. It is not replaced by the engineering capstone or by general technical writing.
+
+**Authority:** \`governance/00-academic-framework.md\` §§2, 6; \`programme/02-streams.md\`; \`governance/02-course-generation-standard.md\`; canonical course and assessment templates.
+
+**Boundary:** This Bible does not create additional graduate capabilities or duplicate course-to-capability maps. Course specifications own the detailed outcome and evidence mapping.
 
 ---
 
 ## 3. Academic domains and management streams
 
-**Purpose:** Keep two different classifications distinct: domains say what knowledge is about; streams say how work is managed, assessed and protected.
+### 3.1 The eight academic domains
 
-**Required content**
+A domain is a body of knowledge. The eight approved domains are all mandatory at programme level:
 
-3.1 **The eight domains.** Adopt MTH, PHY, CSC, EEE, CPE, SYS, DES and HUM as the complete domain set. State that all eight are mandatory, that a graduate missing a whole domain is not a Computer Engineering graduate, and that individual courses may be elective while domains may not be.
+| Domain | Name | Principal programme role |
+|---|---|---|
+| MTH | Mathematics | Mathematical foundations and methods supporting engineering, computing, quantum work and measurement. |
+| PHY | Physics | Scientific models and physical foundations for mechanics, fields, devices, signals and quantum systems. |
+| CSC | Computer science | Programming, algorithms, data structures, software construction and relevant theoretical foundations. |
+| EEE | Electrical and electronic engineering | Circuits, devices, signals, instrumentation, measurement and control foundations. |
+| CPE | Computer engineering | Digital logic, computer organisation and architecture, embedded systems, HDL/FPGA and integration. |
+| SYS | Systems | Operating systems, concurrency, networks, performance and the hardware/software interface. |
+| DES | Design | Requirements, engineering design, architecture, build, verification, evaluation and trade-off reasoning. |
+| HUM | Humanities and communication | Technical communication, argument, research method, source evaluation, ethics, language and sustained reading. |
 
-3.2 **The four management streams.** Adopt CE, Q, CP and LANG. State what each owns: CE the engineering progression; Q a supporting specialisation in quantum computation and hardware; CP algorithmic reasoning and contest performance; LANG produced language and sustained reading.
+The detailed domain scope, dependencies and capability relationships are owned by the academic framework and knowledge architecture. No domain may be removed because its courses are distributed across several streams. A required domain need not make every course in that domain compulsory; programme coverage is established by the required course set and its evidence.
 
-3.3 **Domain and stream are not interchangeable.** A domain is not a stream, a stream is not a course, and a subject is not a stream. Course codes identify primary domains, never streams or semesters.
+### 3.2 The four management streams
 
-3.4 **Why MTH and PHY are not streams.** Record the four framework reasons — no independent scheduling, no independent output, avoidance of additional concurrent queues, and just-in-time delivery inside the task that needs them — and the rule that they are scheduled inside CE, Q or CP work.
+A stream is a management and evidence unit, not a domain, course, textbook or calendar term. The programme has exactly four streams:
 
-3.5 **Stream standing and protection.** CE is the primary stream. Q is a supporting specialisation and remains subordinate in overall priority; Q's hardware/software emphasis is a design target, not a second major. CP supports algorithmic reasoning and does not replace broader computing and engineering knowledge. LANG owns the language and reading capabilities.
+| Stream | Responsibility | Standing |
+|---|---|---|
+| **CE — Computer Engineering** | The main engineering progression across digital systems, architecture, systems programming, electronics, embedded systems, HDL/FPGA and integration. | Primary stream and highest programme priority. |
+| **Q — Quantum** | Mathematical and computational quantum information plus the physics and engineering of real quantum-computing hardware. | Supporting specialisation; always subordinate to CE in overall priority. |
+| **CP — Competitive Programming** | Independent algorithmic problem-solving, correctness, complexity, efficient C++17 implementation and contest performance. | Supporting stream; it complements but does not replace CE. |
+| **LANG — Languages** | German, English development, the conditional French trial and sustained reading. | One managed language and reading stream, not separate queues. |
 
-3.6 **Stream evidence and review.** Each stream must state how competence is evidenced and how it is reviewed for retention, slippage and scope creep. The detail belongs to the approved stream architecture.
+The streams cross academic domains; they do not replace them. A course may support more than one stream while retaining the single management affiliation recorded in the catalogue.
 
-**Authoritative references:** `governance/00-academic-framework.md` §§3, 5; `programme/02-streams.md` §§1–8; `degree/knowledge-architecture.md` §1.
+### 3.3 Stream progression and evidence
 
-**Boundary:** No course list, stream-to-course allocation or weekly queue is created here. Course affiliation belongs to the catalogue; scheduling belongs to the Study Bible and the operational plan.
+The approved stream architecture owns the numbered outcomes, detailed progression structures and stream-specific review criteria. Their programme-level progression is:
+
+- **CE:** progresses through the engineering foundations toward system-level understanding and integration. Digital logic, architecture, systems programming, electronics, embedded systems and HDL/FPGA work may form branches when their prerequisites permit. Integration draws on established capabilities; it does not replace them.
+- **Q:** follows the required mathematics and physics into quantum states, information, circuits and algorithms, then into the physical implementation and engineering limits of real qubit platforms. The approximate 60/40 hardware/software balance is a design target across Q work, not a course-count quota. Simulation, cloud results, calibration data, documented device characteristics and physical measurements must be identified distinctly. Q does not require home fabrication of advanced quantum processors.
+- **CP:** progresses through increasing algorithmic technique and independent problem-solving capability. Technique tiers describe development, not semesters or calendar years. The first suitable annual NOI attempt is a recurring objective when the learner is eligible and prepared; later attempts remain conditional on current eligibility and readiness. IOI is an aspiration through the official selection pathway, not a promised result or graduation condition. No daily problem quota is imposed.
+- **LANG:** German progresses from the confirmed early-A1 starting point through completion of A1 toward A2. English develops grammar, precision, writing craft, speaking and contextual vocabulary. French is a conditional four-week beginner trial with an explicit continue-or-stop decision; it has no assumed long-term proficiency target. Sustained reading remains part of LANG without becoming another stream.
+
+The relevant evidence includes engineering artefacts and technical accounts for CE; justified mathematics, reproducible circuit work and source-grounded hardware analysis for Q; independently derived solutions, correctness arguments, testing, contest records and post-contest analysis for CP; and original listening, speaking, reading and writing evidence for LANG. The detailed stream documents define the applicable evidence and review tests.
+
+### 3.4 Mathematics and physics are domains, not streams
+
+MTH and PHY are essential academic domains but are not independent management streams. Their knowledge is taught and assessed just in time inside CE, Q or CP work where the relevant task requires it. This preserves the distinction between a body of knowledge and a managed progression. Embedding the work does not make it optional or reduce its academic depth.
+
+### 3.5 School-side separation and no stream inflation
+
+School subjects, school examinations, O/L English and O/L Literature remain in the separate school arrangement. They are not additional streams and are not folded into CE, Q, CP or LANG. An internal phase, language branch, course, project or textbook does not become a fifth stream or a separate weekly queue merely because it has its own content.
+
+### 3.6 Priority and capacity safeguards
+
+CE remains primary when study capacity is constrained. Q remains supporting and may deepen as prerequisites permit without becoming an equal second major. CP and LANG retain their approved roles but may not silently displace the CE progression. German remains above French; French is reduced or stopped before German or English is displaced. School obligations remain protected.
+
+**Authority:** \`governance/00-academic-framework.md\` §§3, 5; \`programme/02-streams.md\`; \`degree/knowledge-architecture.md\`; \`degree/course-catalogue.md\`.
+
+**Boundary:** This Bible does not assign courses to individual stages, create extra stream queues or set weekly allocations. Those operational allocations belong to later planning documents.
 
 ---
 
 ## 4. Four-stage academic progression
 
-**Purpose:** Define the programme's progression logic: stages are capability buckets ordered by prerequisites, never timetables.
+### 4.1 Meaning of a stage
 
-**Required content**
+The four stages organise the development of capability and knowledge. They are not semesters, academic years, fixed-duration blocks or separate qualifications. Course levels describe intellectual demand; stages describe the prerequisite-driven progression of the whole programme. A Level 300 course is not automatically a Stage 3 course, and a Level 400 course is not a calendar-year assignment.
 
-4.1 **Stage definitions.** Record the four stages — scientific and mathematical foundations; engineering foundations; computer engineering systems; advanced engineering — with their focus, active domains and capabilities consolidated.
+### 4.2 Stage definitions
 
-4.2 **Prerequisite-driven ordering.** A stage begins when its prerequisite capabilities exist, not when a calendar says so. Calendar order follows the prerequisite graph; the graph never follows the calendar.
+The stage names, broad emphasis and capability progression are fixed by the approved academic framework:
 
-4.3 **Stage entry and exit.** Each stage must state the prerequisite knowledge and capabilities needed to begin its work, and the integrated evidence that demonstrates its intended capabilities. Derive these conditions from the approved academic framework, knowledge architecture, course catalogue and prerequisite graph. Stage boundaries organise and verify progression; they must not create additional course prerequisites, blanket course-access restrictions, calendar deadlines, prescribed durations, examinations, pass thresholds or sign-off requirements that are absent from those approved sources. Exit evidence is capability evidence, not time served or units viewed.
+| Stage | Name and emphasis | Active domains and capability development |
+|---|---|---|
+| **1** | **Scientific and mathematical foundations.** Establish mathematical and physical foundations, first programming, technical writing and reading, and introductory algorithmic practice. | MTH, PHY, CSC and HUM are active. GC-01 and GC-02 are developed; GC-03, GC-11 and GC-13 begin. CP begins at introductory technique tiers. |
+| **2** | **Engineering foundations.** Develop circuits and electronics, digital logic, computer organisation, systems programming, design method, documentation and intermediate algorithmic practice. | All eight domains contribute as required by the framework. GC-04, GC-05, GC-07, GC-09 and GC-10 develop substantially. LANG progresses toward its approved German A2 exit; CP develops at intermediate weight. |
+| **3** | **Computer engineering systems.** Develop embedded systems, operating systems and networks, HDL/FPGA, hardware/software integration and deeper Q work. | CPE, SYS, EEE, CSC, MTH and PHY are especially active, with other domains retained where required. GC-06 and GC-08 develop; GC-12 begins; CP reaches its full stream weight. |
+| **4** | **Advanced engineering.** Consolidate advanced work across the domains through the substantial integrated engineering project, independent investigation and any formally established advanced elective study. | All eight domains contribute. GC-12 is completed through independent investigation, and earlier capabilities are re-evidenced through the complete capstone package and other programme evidence. GC-13 remains independently evidenced through LANG. |
 
-4.4 **Levels are not stages.** The five course levels describe intellectual demand; the four stages describe progression. A Level 300 course may be reached in Stage 2 or Stage 3 depending on prerequisites. Neither is a calendar year.
+These are programme-level emphases, not exclusive lists. Mathematical and scientific work continues through all four stages. The approved stream architecture determines each stream's detailed progression and the knowledge architecture defines the knowledge relationships.
 
-4.5 **Integration in every stage.** Every stage contains at least one artefact combining a hardware element, a software element and a written account, with the hardware–software boundary explained.
+### 4.3 Prerequisite-driven ordering
 
-4.6 **Stage 4 is not a collection of electives.** It must re-evidence the earlier capabilities in one substantial integrated project plus one independent investigation.
+A learner proceeds when the knowledge and capabilities needed for the next work are present. The approved prerequisite graph governs hard course dependencies. Calendar order, course level, catalogue order or an informal notion of a year must not be used to invent a prerequisite that the catalogue does not declare.
 
-4.7 **Progression integrity.** No stage may assume knowledge that has not been taught, declared as a prerequisite, or established through the approved self-study readiness route.
+A stage is an organising view over the progression, not a new prerequisite graph. Course relationships retain their approved distinctions: prerequisite, corequisite, recommended preparation and external formal prerequisite. The current approved catalogue and graph contain no corequisite declarations and assert no external institutional prerequisites.
 
-4.8 **No implicit stage gates.** A stage-entry or stage-exit statement is descriptive unless its underlying requirement is already an approved prerequisite or capability requirement. It must not be used to block unrelated study or to introduce a new progression gate by implication. Any proposed additional mandatory gate—including a new assessment, threshold, approval or restriction—requires an explicit programme-owner decision and the appropriate amendment to the document that owns that rule before it can take effect.
+### 4.4 Entry, exit and readiness
 
-**Authoritative references:** `governance/00-academic-framework.md` §4; `degree/prerequisite-graph.md`; `governance/01-curriculum-architecture.md` §3.
+Stage descriptions may state the knowledge and capabilities normally expected at entry and the evidence that shows the stage's intended development. Those statements must be derived from the framework, knowledge architecture, catalogue, prerequisite graph and approved stream outcomes.
 
-**Boundary:** No semester, term, week, credit or calendar allocation is made here. The degree plan performs that allocation using the approved catalogue and prerequisite graph.
+Stage boundaries must not introduce additional course prerequisites, blanket course-access restrictions, calendar deadlines, prescribed durations, examinations, pass thresholds or sign-off requirements absent from the approved sources. A stage-entry or stage-exit statement is descriptive unless its underlying requirement is already an approved prerequisite or capability requirement.
 
----
+Where the learner has acquired prerequisite knowledge elsewhere or previously, the curriculum architecture's self-study readiness route may establish that knowledge without requiring unnecessary repetition of a whole prerequisite course. A readiness demonstration is not automatic course-completion credit and does not erase knowledge gaps. The relevant course specification must state any applicable diagnostic and evidence.
 
-## 5. Required, optional and elective course structure
+No stage may assume knowledge that has neither been taught nor declared as a prerequisite nor established through the approved readiness route. Any proposed additional mandatory stage gate requires an explicit programme-owner decision and amendment of the document that owns the affected rule.
 
-**Purpose:** Establish how courses are classified and what each classification obliges, without writing the catalogue.
+### 4.5 Integration in every stage
 
-**Required content**
+Every stage must contain at least one artefact combining a hardware element, a software element and a written account that explains the hardware/software boundary. The form and difficulty of the artefact must be appropriate to the stage's learning outcomes and available safe equipment. It must be genuine evidence, not a decorative activity alongside unrelated theory.
 
-5.1 **One requirement status per course.** Every course is exactly one of Required, Elective or Optional. Requirement status is independent of instructional character, delivery format and lifecycle status.
+### 4.6 Stage 4 and the capstone
 
-5.2 **Required courses.** A course may be required only because it develops a capability that cannot otherwise be adequately developed, supplies essential foundational knowledge, provides a necessary design/laboratory/integration experience, or secures required domain coverage. Being common at another university is not a justification.
+Stage 4 is not a collection of unrelated advanced courses. It includes the required \`DES-401\` capstone, with a substantial integrated engineering project and a distinct independent investigation. The two components form one capstone submission package but have separate outcomes, deliverables and assessment criteria. The engineering project does not substitute for the investigation, and the investigation does not substitute for the engineering build and verification.
 
-5.3 **Elective courses.** An elective is an alternative route through a required part of the programme, not an optional activity. An elective group must state its supported capability or domain, permitted courses, prerequisites, required choice or credit amount, and incompatible combinations. Those totals are fixed in the degree plan, not in the catalogue.
+The package re-evidences GC-01 through GC-12 through the appropriate component evidence. GC-13 remains separately evidenced through LANG. The detailed evidence split is specified in §9.
 
-5.4 **Optional courses.** Optional courses are enrichment only. They satisfy no required or elective obligation unless explicitly approved as an eligible elective. The current optional course is conditional and may not displace higher-priority work.
+**Authority:** \`governance/00-academic-framework.md\` §4; \`degree/knowledge-architecture.md\`; \`degree/course-catalogue.md\`; \`degree/prerequisite-graph.md\`; \`programme/02-streams.md\`.
 
-5.5 **No status inflation.** A course must not be labelled Required to preserve an interesting resource, topic or textbook, and a course must not be labelled Optional to avoid justifying its place.
-
-5.6 **Composition by reference, not repetition.** The Bible records the governing composition rules and cites the catalogue for the actual course list. The **approved 2026-12-04** catalogue records 45 courses (44 Required, one Optional, no Elective yet); those numbers are a dated snapshot, not a constitutional rule, and the catalogue remains authoritative for course identity.
-
-5.7 **Coverage obligation.** The required set must cover all eight domains and all thirteen capabilities, and must make the advanced Level 400 work reachable without relying on electives to supply required coverage.
-
-**Authoritative references:** `governance/01-curriculum-architecture.md` §§4, 7, 10; `degree/course-catalogue.md` §§1, 3–6 (approved 2026-12-04).
-
-**Boundary:** The Bible does not name courses, assign codes, set the elective set or fix credit totals. Those belong to the catalogue and the degree plan.
+**Boundary:** This Bible does not assign any of the 45 courses to a stage. That is the next separate curriculum-map deliverable. It does not allocate semesters, calendar years, deadlines, credits or workloads.
 
 ---
 
-## 6. Academic depth and learning standards
+## 5. Course requirement structure and programme composition
 
-**Purpose:** Fix the minimum intellectual standard and the rules that keep level, depth and workload honest.
+### 5.1 Course identity and classification
 
-**Required content**
+Every course has the identity and required metadata defined by the curriculum architecture. Its code identifies its primary academic domain and level, not a stream, semester or calendar year. Its attributes remain distinct:
 
-6.1 **The five levels.** Adopt 100 Foundation, 200 Core, 300 Intermediate/advanced, 400 Advanced and optional 500 Extension, defined by expected intellectual work rather than topic volume.
+- **Requirement status:** Required, Elective or Optional.
+- **Instructional character:** the kind of learning and performance the course requires.
+- **Delivery format:** how the learning is delivered.
+- **Lifecycle status:** where the course stands in its specification, review and adoption process.
+- **Stream affiliation:** the management owner recorded in the catalogue; it is not the course's requirement status or primary domain.
 
-6.2 **Level assignment rules.** Assign level from the highest sustained learning outcomes; do not award a level for terminology; higher-level courses may review foundations without being lowered; no course may rely on undeclared knowledge.
+The catalogue uses \`foundation\` for the affiliation of shared mathematics and physics courses. This is a catalogue affiliation label, not a fifth management stream.
 
-6.3 **The seven depth dimensions.** Require every course to record definitions and concepts, underlying principles, derivation or theoretical reasoning, worked applications, limitations and assumptions, cross-disciplinary connections, and advanced applications appropriate to its level. Dimensions genuinely inapplicable must be declared, explained and replaced by the relevant form of reasoning.
+### 5.2 Required courses
 
-6.4 **Domain standards.** Adopt the mathematical, programming and laboratory standards as mandatory: notation defined before use, assumptions stated, derivations shown, proofs and counterexamples where relevant, exact and numerical results distinguished, reproducible code, declared tool versions, and interpreted rather than merely reported practical results.
+A Required course is compulsory for every learner following the programme, subject to any formally approved programme change. It must be justified because it develops a capability that cannot otherwise be adequately developed, supplies essential foundational knowledge, provides a necessary design/laboratory/integration experience, or secures required domain coverage.
 
-6.5 **Workload and credit.** Use the SLQF-derived internal convention: 50 notional hours per taught/laboratory credit and at least 100 hours per standalone research/training credit. Credit represents total learner effort, not contact time. No total programme credit volume is declared until the degree plan exists.
+The required set must, collectively, cover all eight academic domains and all thirteen graduate capabilities. Advanced Level 400 work must be reachable without relying on an optional course or an unapproved elective to provide essential coverage. A course is not required merely because another university offers a similar subject or because the topic is interesting.
 
-6.6 **Prerequisite minimality.** Use the smallest sufficient prerequisite set; justify every hard dependency by knowledge required; remove redundant edges; keep the graph acyclic; distinguish prerequisite, corequisite, recommended preparation and external formal requirement.
+### 5.3 Elective courses
 
-6.7 **No invented prerequisites or omitted outcomes.** A course may not create a prerequisite, drop an approved outcome, or raise its own level to appear more advanced. Such changes follow the architecture's versioning and approval rules.
+An Elective is chosen from an approved group to satisfy a defined programme requirement. An elective group must identify the capability or domain it serves, the permitted choices, the prerequisite conditions, the number of choices or credit requirement, and any incompatible combinations. A learner's choice must preserve required domain and capability coverage and a feasible prerequisite path.
 
-**Authoritative references:** `governance/01-curriculum-architecture.md` §§3, 5, 6; `governance/02-course-generation-standard.md` §§6–9; `degree/knowledge-architecture.md`.
+The academic framework allows advanced elective study within domains in Stage 4. The approved catalogue currently contains no course classified as Elective and no activated elective group. The catalogue reserves the elective set and any required choices for the later degree-plan decision. Until that decision is made and the necessary course records are approved, no elective obligation or elective substitution exists.
 
-**Boundary:** The Bible does not draft syllabi, unit sequences, derivations, exercises or tool lists. Course specifications carry that evidence.
+An elective must not be invented merely to fill a category, inflate the course count or imitate another institution. If the later degree plan activates an elective requirement, it must do so from an approved course set and demonstrate that the required coverage remains complete.
+
+### 5.4 Optional courses
+
+An Optional course is supplementary enrichment. It is not needed for programme completion and does not satisfy a required or elective obligation unless a separate explicit approval classifies it as an eligible elective.
+
+The approved catalogue records \`HUM-104 — French Beginner Trial\` as Optional. It may be activated only after the four-week introductory trial has been reviewed and the programme owner decides whether to continue. The decision considers retention, willingness to study and its effect on German and English. French does not displace German, English or CE and is not a graduation requirement.
+
+### 5.5 Current catalogue composition
+
+The approved Prompt 7 catalogue is the authority for the named course records. Its approved 2026-12-04 snapshot contains:
+
+| Requirement status | Course count |
+|---|---:|
+| Required | 44 |
+| Elective | 0 |
+| Optional | 1 |
+| **Total** | **45** |
+
+The 45 courses are distributed across the approved course levels as recorded in the catalogue: 11 Level 100, 12 Level 200, 15 Level 300 and 7 Level 400. These are current catalogue facts, not permanent constitutional numbers. Changes must follow the curriculum architecture's revision and approval rules.
+
+### 5.6 Shared foundations and course ownership
+
+A shared course is one course with one course identity and one delivery/specification record. Its contribution to multiple streams does not create duplicate courses, duplicate course completion or separate delivery requirements.
+
+The catalogue identifies:
+- a common programme core, including technical communication/research and engineering ethics;
+- shared mathematics and physics foundations required by CE and Q, with selected foundational mathematics also supporting CP;
+- CE-owned engineering progression and shared engineering/computing preparation;
+- Q-owned quantum specialisation courses, supported by shared mathematics, physics, engineering and computing foundations;
+- CP-owned algorithmic development alongside shared programming and mathematics foundations;
+- required LANG courses and the conditional optional French trial.
+
+The catalogue's stream ownership and shared-requirement tables are authoritative. This Bible does not reproduce the full course list or imply that every course serving a stream is exclusive to it. The course's one catalogue affiliation identifies its management owner; other streams may still rely on it as a shared requirement.
+
+### 5.7 Coverage and change control
+
+Every required course must contribute to approved capability and knowledge coverage. Removing, retitling, narrowing or reclassifying a course may create a coverage gap or dependency change; such changes must be evaluated against the knowledge architecture, catalogue, prerequisite graph and any degree plan before approval.
+
+**Authority:** \`governance/01-curriculum-architecture.md\` §§2–5, 7, 10; \`degree/course-catalogue.md\` §§1, 3–6; \`degree/prerequisite-graph.md\`.
+
+**Boundary:** The Bible does not name every course, set an elective credit total, decide the elective group or assign courses to stages. The provisional curriculum map and later degree plan make those allocations without changing approved catalogue entries by implication.
+
+---
+
+## 6. Academic depth, levels and learning standards
+
+### 6.1 Academic levels
+
+The approved course levels describe intellectual demand:
+
+| Level | Meaning |
+|---|---|
+| **100 — Foundation** | Introduces and establishes the foundational concepts and methods needed for later study. |
+| **200 — Core** | Develops core disciplinary principles, methods and applications. |
+| **300 — Intermediate/advanced** | Requires more independent analysis, integration and engineering application. |
+| **400 — Advanced** | Requires advanced design, analysis, integration, evaluation or investigation. |
+| **500 — Extension** | Optional advanced extension only where explicitly approved. |
+
+A course's level is determined by its highest sustained learning outcomes and assessed intellectual work, not its title, amount of content or use of advanced terminology. A higher-level course may review prerequisite material without being downgraded. No course may rely on undeclared knowledge. Levels do not map automatically to stages or calendar years.
+
+### 6.2 Required depth dimensions
+
+Each course must address the seven depth dimensions appropriate to its outcomes and level:
+
+1. definitions and concepts;
+2. underlying principles;
+3. derivation or theoretical reasoning;
+4. worked applications;
+5. limitations and assumptions;
+6. cross-disciplinary connections;
+7. advanced applications appropriate to the course level.
+
+A dimension that genuinely does not apply must be identified and justified; it must not simply be omitted. The course specification records how the dimensions are taught and assessed. A list of topics or a collection of links is not a substitute for instruction at the declared level.
+
+### 6.3 Mathematical and scientific standards
+
+Mathematical and scientific claims must state assumptions and conditions. Important results must be derived or attributed to an identified source when their derivation is outside scope. Proofs must establish their claims; relevant counterexamples must be used where they expose false generalisations. Exact results must be distinguished from numerical approximations, and equations must be interpreted physically, mathematically or computationally where that meaning is part of the outcome.
+
+Mathematics runs through the programme and is applied where it is needed. Physical explanations must follow from scientific principles and make predictions under stated assumptions. Measurement evaluates the model; an observation without interpretation is not sufficient evidence.
+
+### 6.4 Programming, computational and toolchain standards
+
+Each course requiring programming must define a coherent required language and toolchain, identify relevant compiler/interpreter/runtime and build/test tools, state required versions and provide complete reproducible examples. Underlying computing concepts must be taught rather than hidden behind unexplained frameworks. Testing, debugging, edge cases, correctness and computational cost are explicit learning activities whenever required by the outcomes.
+
+Required examples must be complete and runnable as claimed. Dependencies, setup, inputs, commands and expected outputs must be stated. A framework or tool may assist learning but may not replace the approved outcome.
+
+### 6.5 Workload and credit conventions
+
+The curriculum architecture defines the internal workload convention: 50 notional hours per taught/laboratory credit and at least 100 notional hours per standalone research/training credit. Credit represents total learner effort, not contact or video hours. Workload must be estimated from actual learning activities and stated assumptions, not assigned by course level or copied from another institution.
+
+No total programme credit volume, per-stage credit total, semester load or weekly workload is declared by this Bible. The degree plan must make any later allocation transparently under the approved convention. The use of an internal credit convention creates no transferable credit or accreditation claim.
+
+### 6.6 Prerequisites and readiness
+
+A hard prerequisite is used only where prior knowledge is necessary for normal progression. Every such relationship requires a knowledge rationale. Corequisites are exceptional and require genuine concurrent dependence. Recommended preparation describes useful context but is not a hard gate. External formal prerequisites, if any are ever proposed, must be separately identified and verified; the current catalogue asserts none.
+
+The graph must remain acyclic and free of dangling course references and unjustified redundant edges. The smallest sufficient prerequisite set is preferred. The approved graph currently contains 45 course nodes, 66 hard prerequisite edges, zero corequisites and 12 recommended-preparation relationships; its six recorded validation checks pass. The graph is derived from and validates the catalogue; it does not independently amend course relationships.
+
+For self-study, a documented readiness route may establish that the learner already has prerequisite knowledge. This avoids unnecessary repetition but does not confer automatic course completion. Target courses must teach narrow foundations internally where the approved catalogue and graph rely on that arrangement. The course specifications must preserve the teaching boundaries recorded in the catalogue and Prompt 8 report.
+
+### 6.7 No unapproved scope or outcome changes
+
+A course may not invent prerequisites, omit an approved outcome, change a course's required practical scope or raise its level without following the owning architecture and programme approval process. A course specification implements the approved catalogue; it does not silently redefine it.
+
+**Authority:** \`governance/01-curriculum-architecture.md\` §§3, 5, 6, 9–11; \`governance/02-course-generation-standard.md\` §§6–9; \`degree/knowledge-architecture.md\`; \`degree/course-catalogue.md\`; \`degree/prerequisite-graph.md\`.
+
+**Boundary:** This Bible does not write syllabi, unit sequences, derivations, exercises, tool lists, per-course credit values or total programme workload.
 
 ---
 
 ## 7. Assessment and evidence of competence
 
-**Purpose:** Define what counts as proof of competence and protect the programme's self-marking, evidence-based character.
+### 7.1 Assessment principles
 
-**Required content**
+Every approved learning outcome must be assessed at least once. Each assessment task must map to the outcome or outcomes it measures, and the evidence demanded must be sufficient for the performance being claimed. Marks, answer keys, worked solutions, rubrics and self-check criteria must be available before the learner attempts the relevant assessment.
 
-7.1 **Assessment principles.** Every approved learning outcome is assessed at least once; every assessment maps to an outcome; marks are published before the attempt; answer keys explain reasoning; practical work is reproducible; major projects have deliverables and performance-band rubrics; the final assessment samples the whole course.
+Course assessment samples both individual learning units and the course as a whole. Practical work must be reproducible to the extent claimed. Major projects require defined deliverables and criterion-specific rubrics. The exact assessment architecture is owned by the course-generation standard.
 
-7.2 **Permitted assessment forms.** Adopt problem sets, programming assignments, written examinations, laboratory work, design projects, technical reports and research assignments as the permitted forms. Selection must follow instructional character and outcomes, not convention.
+### 7.2 Assessment forms
 
-7.3 **The four assessment functions.** Entry assessment checks readiness and does not count as evidence of a current outcome; formative assessment gives diagnostic feedback; unit assessment checks unit outcomes; cumulative assessment checks retention and integration across units.
+The programme may use the assessment forms appropriate to the outcome and instructional character: problem sets, programming assignments, written examinations, laboratory work, design projects, technical reports and research assignments. No form is required merely by convention. The task must measure the outcome and produce evidence that can be inspected.
 
-7.4 **Evidence standard.** Competence is evidenced by a retained artefact or checkable result **plus** an account of what was done, why it is valid, what the evidence shows and where it is limited. For theoretical outcomes the artefact may be a derivation, proof, model or worked solution.
+### 7.3 Assessment functions
 
-7.5 **Self-marking and no AI grading.** The learner marks their work against published keys, rubrics, criteria or reproducible tests. No assessment may require an unavailable grader, AI marks or inferred correctness. The programme owner marks their own school papers; the programme never marks them.
+Four functions remain distinct:
 
-7.6 **Assessment integrity.** Distinguish practice, formative assessment, scored assessment and completion evidence. Attendance, time spent, page count and unverified completion claims are never substitutes for evidence.
+- **Entry assessment** checks readiness or identifies gaps. It is not evidence that a current course outcome has been achieved.
+- **Formative assessment** gives diagnostic feedback during learning and helps the learner correct misunderstandings.
+- **Unit assessment** checks the outcomes assigned to a learning unit.
+- **Cumulative assessment** checks retention and integration across units and the course.
 
-7.7 **Assessment change control.** A change to required assessment or completion requirements is a major revision under the architecture and triggers a curriculum-dependency review.
+Practice, formative work, scored assessment and programme-completion evidence must be labelled accurately. Attendance, time spent, page count, resource completion or an unverified statement that work was completed never substitutes for evidence.
 
-**Authoritative references:** `governance/02-course-generation-standard.md` §§4, 5, 11–13; `templates/assessment-template.md`.
+### 7.4 Self-marking and verification
 
-**Boundary:** No assessment instruments, mark schemes or grade scales are created here. The generation standard and the assessment template govern them.
+The learner marks their own work against published answer keys, worked solutions, rubrics, explicit criteria or reproducible tests. AI does not assign marks or grade the learner's work. Feedback may explain concepts, identify inconsistencies or help the learner understand a published criterion, but it must not be represented as an independent official grade.
+
+Answer keys and solutions must explain reasoning sufficiently for self-checking. Code and numerical outputs need a reproducible verification basis. A result that has not been checked must not be presented as verified. The programme owner marks their own school papers; the programme does not mark or grade school work.
+
+### 7.5 Evidence quality
+
+A competence claim must point to retained evidence and explain what that evidence establishes. It must distinguish successful performance from partial work, simulation from physical measurement, calculation from observation, and a correct result from an unsupported assertion. Limitations and unverified outcomes must be recorded rather than hidden.
+
+The form of evidence depends on the outcome. Examples include derivations and proofs for mathematical reasoning; programs, tests and debugging records for software; circuit designs, simulations and safe measurements for electronics; reproducible builds and firmware for embedded systems; design requirements and verification results for engineering design; and original written, spoken or research outputs for communication and investigation.
+
+### 7.6 Programme-level evidence record
+
+At completion, the learner must be able to present an evidence record mapping each graduate capability to the courses, outcomes and retained evidence that demonstrate it. The record should identify the relevant version of the course/assessment, the evidence location, the criterion applied and any limitation. A capability is not complete merely because the catalogue maps a course to it.
+
+**Authority:** \`governance/02-course-generation-standard.md\` §§4–5 and 11–13; \`templates/assessment-template.md\`; \`governance/00-academic-framework.md\` §2.
+
+**Boundary:** This Bible does not create assessment instruments, mark schemes, course grades or a universal numerical pass threshold. Those are specified under the course-generation standard and course templates.
 
 ---
 
 ## 8. Laboratory, practical and project requirements
 
-**Purpose:** Require practical competence and define how physical and virtual work are distinguished, resourced and assessed.
+### 8.1 Practical work follows outcomes
 
-**Required content**
+Practical work must be proportionate to the learning outcomes and instructional character. Theory courses require conceptual and analytical evidence; analytical courses require independent problem-solving; computational courses require reproducible implementation and interpretation; laboratory courses require procedure, data, analysis and uncertainty where relevant; design/project courses require requirements, alternatives, rationale, build, verification and evaluation; research courses require a question, evaluated sources, method, findings and limitations.
 
-8.1 **Practical requirement by character.** Theory requires conceptual and analytical evidence; analytical courses require independent problem-solving; computational courses require executable, reproducible implementation; laboratory courses require preparation, procedure, data, analysis, uncertainty and a record; design/project courses require requirements, alternatives, rationale, build, verification, evaluation and documentation; research courses require a question, sources, method, findings and limitations.
+Not every course requires a physical laboratory. Every practical capability that is claimed must, however, be assessed through evidence appropriate to that capability.
 
-8.2 **Physical and virtual laboratories.** Simulation is used where it genuinely develops the intended skill or equipment is unavailable. Simulation is never presented as physical measurement, and it cannot supply evidence of component tolerances or real-device behaviour it does not model. Where physical implementation is a required outcome, simulation may prepare but cannot replace it.
+### 8.2 Physical and virtual work
 
-8.3 **Safety and operating limits.** All practical work is low-voltage and safe for a home bench. No mains-voltage activity and no unsafe home experiment is permitted. Procedures must state equipment, versions, limits and safety requirements.
+Simulation may be used when it genuinely teaches the intended skill or when equipment is unavailable. A simulation result is evidence about the simulated model and its assumptions; it is not a physical measurement. Simulation cannot establish component tolerances, real-device noise or other behaviour it does not model.
 
-8.4 **Equipment, software and budget.** Practical work uses free/FOSS tools and equipment within the recorded monthly LKR budget. Purchase is milestone-driven, not calendar-driven. Equipment substitution must state which outcomes remain unverified.
+Where physical implementation or measurement is a required outcome, simulation may prepare the learner but cannot replace the required physical evidence. If equipment is unavailable, the record must state what has been verified, what has been simulated and what remains unverified. An alternative activity must not be described as satisfying a physical outcome that it cannot test.
 
-8.5 **Project requirements.** Every major project defines deliverables and a rubric with criterion-specific descriptors for every performance band. Deliverables must evidence the mapped outcomes. A project without a complete rubric is not approvable.
+### 8.3 Safety
 
-8.6 **Hardware–software integration.** Each stage must contain at least one artefact that spans the hardware–software boundary and explains that boundary explicitly. Practical work may not be treated as decorative alongside theory.
+All home practical work is restricted to safe low-voltage activity. Mains-voltage experiments and unsafe home experiments are prohibited. Each laboratory or practical record must identify relevant equipment, software and versions, operating limits, hazards and safety requirements. A procedure that cannot be carried out safely within the learner's environment is not an acceptable required activity.
 
-8.7 **Practical evidence limits.** Where equipment is unavailable, the record must distinguish what was verified, what was simulated, and what remains unverified.
+### 8.4 Equipment, software and budget
 
-**Authoritative references:** `governance/01-curriculum-architecture.md` §8; `governance/02-course-generation-standard.md` §9; `templates/laboratory-template.md`; `templates/project-template.md`.
+Practical work must use free/FOSS tools and equipment supportable within the recorded LKR 2,000–5,000 monthly hardware budget. Purchases should be tied to a learning milestone and its outcomes, not to a recurring assumption that the budget must be spent. Tool and equipment costs must be checked when a purchase is proposed. No course may depend on paid subscriptions, unavailable instructor facilities or Windows-only software.
 
-**Boundary:** No laboratory instructions, component lists, procedures or project briefs are written here. Course-level laboratory and project records carry them.
+For Q, real hardware understanding is developed through physics, electronics, documented platform architecture, control/readout analysis, calibration and benchmark data, and available simulation or cloud access. The programme does not require or imply home fabrication of advanced quantum processors.
+
+### 8.5 Project requirements
+
+A major project must have a defined problem, requirements, constraints, alternatives, design rationale, implementation or prototype, verification plan, test evidence, evaluation, trade-off analysis and technical documentation. Its deliverables must map to the outcomes it claims to assess. The project rubric must describe each performance band for each criterion. A build without an account of its behaviour, verification, failures and limitations is incomplete evidence.
+
+### 8.6 Stage integration
+
+Each of the four stages must contain at least one artefact spanning a hardware element and a software element, accompanied by a written technical account that explains the boundary between them. The artefact must be appropriate to the stage and its established prerequisites. Its purpose is to demonstrate integration as a continuing programme principle, not to create a new hidden stage gate.
+
+**Authority:** \`governance/01-curriculum-architecture.md\` §8; \`governance/02-course-generation-standard.md\` §9; \`templates/laboratory-template.md\`; \`templates/project-template.md\`; \`programme/02-streams.md\`.
+
+**Boundary:** This Bible does not prescribe component lists, laboratory procedures, project briefs or equipment purchases. Those belong to the relevant course, laboratory and project records.
 
 ---
 
 ## 9. Research, capstone and graduation expectations
 
-**Purpose:** Define the programme's terminal expectations: independent investigation, an integrated capstone, and what "complete" means internally.
+### 9.1 Independent investigation
 
-**Required content**
+GC-12 requires the learner to define a question, find and evaluate relevant sources, choose and justify a suitable method, analyse evidence and produce a defensible answer with stated limitations. The method must be independently selected and defended; the learner must not merely execute a method supplied as a recipe.
 
-9.1 **Independent investigation.** GC-12 requires the learner to define a question, find and evaluate sources, choose and justify a method, and produce a defensible answer with stated limitations, without being given the method.
+The investigation may be connected to the broad subject of the engineering project, but it must have a distinct research question, evidence trail and analytical purpose. A project retrospective, a list of sources or a report that only describes the build does not satisfy the independent-investigation requirement.
 
-9.2 **Capstone structure.** `DES-401` is the required Stage 4 capstone. It is one capstone submission package containing two distinct, separately assessable components: (a) an **integrated engineering project**, consisting of a substantial hardware/software artefact and its technical account, including design rationale, implementation, verification and evaluation evidence; and (b) an **independent investigation**, consisting of a distinct research question, evaluated sources, a justified method, findings and limitations, and a separate written research account. The two components may concern the same broad subject, but the investigation must not be reduced to a project report or a retrospective description of the build. Each component must have its own explicit outcomes, evidence requirements and assessment criteria. Neither component substitutes for the other, and completion of the capstone requires satisfactory completion of both.
+### 9.2 DES-401 capstone structure
 
-9.3 **Capability re-evidencing and evidence split.** The **complete DES-401 capstone package** re-evidences GC-01 through GC-12; the integrated engineering artefact alone is not claimed to demonstrate every one of those capabilities. The engineering-project component must provide direct, assessable evidence for the relevant engineering capabilities GC-01 through GC-11, including mathematical and scientific reasoning, software construction, digital design, architecture, embedded and systems work, hardware–software integration, measurement, design and technical communication. The independent-investigation component is the primary evidence for **GC-12**: the learner independently defines the question, evaluates sources, selects and justifies a method, analyses evidence, and produces a defensible answer with stated limitations. It may also evidence technical communication where its own outcome and criteria assess that capability, but this does not remove its separate GC-12 obligation. The full course specification must include a component-to-capability-to-outcome-to-evidence map, with separate assessment criteria for the engineering project and investigation; no capability may be credited merely because it appears in the capstone title or course mapping. The Stage 4 description of one integrated capstone artefact refers to the overall capstone submission package and does not collapse its two components into one assessment. GC-13 remains separately evidenced through LANG and is not replaced by the capstone.
+\`DES-401\` is the required Stage 4 capstone. It is one capstone submission package with two distinct, separately assessable components:
 
-9.4 **Completion expectations.** The programme is complete only when all eight domains are covered, all thirteen capabilities are evidenced, the required practical and design work exists, the capstone and investigation are both passed, and the programme's own audit criteria are satisfied. Completion is an internal determination, not a degree, credit award or accreditation.
+1. **Integrated engineering project.** A substantial hardware/software artefact and its technical account, including requirements, design rationale, implementation, verification, evaluation, relevant measurement or testing, trade-offs and limitations.
+2. **Independent investigation.** A distinct research question, evaluated sources, a justified method, analysis, findings, limitations and a separate written research account.
 
-9.5 **Research integrity.** Sources must be real, evaluated and cited; results must be reproducible or their limits stated; simulation must not be reported as measurement; prior work must be attributed.
+The components may concern the same broad technical subject, but the investigation must not be reduced to the project report or a retrospective description of the build. Each component has its own explicit outcomes, evidence requirements and assessment criteria. Neither component substitutes for the other. Completion of DES-401 requires satisfactory completion of both components under the approved course specification.
 
-9.6 **Post-programme claims.** The record may describe capabilities and evidence. It may not describe the learner as holding an accredited degree or as having completed another institution's programme.
+### 9.3 Capstone capability evidence split
 
-**Authoritative references:** `governance/00-academic-framework.md` §§2, 4; `degree/course-catalogue.md` §3.1 and §6.2 (approved 2026-12-04).
+The **complete DES-401 capstone package** re-evidences GC-01 through GC-12 through the appropriate component evidence. The engineering-project artefact alone is not claimed to demonstrate every capability.
 
-**Boundary:** The Bible does not set the capstone brief, credit value, semester placement or graduation credit totals. The degree plan and the course specification decide those.
+The engineering-project component provides direct, assessable evidence for the relevant engineering capabilities GC-01 through GC-11: mathematical and scientific reasoning; software construction; digital design; architecture; embedded and systems work; hardware/software integration; experimentation and measurement; engineering design; and technical communication. The course specification must identify which project deliverables and criteria demonstrate each claimed capability.
+
+The independent-investigation component is the primary evidence for GC-12. It must independently demonstrate question formulation, source evaluation, method selection and justification, evidence analysis, defensible findings and limitations. It may also provide technical-communication evidence where its own outcomes and criteria assess that capability, but that does not remove its GC-12 obligation.
+
+The full DES-401 course specification must include a component-to-capability-to-outcome-to-evidence map and separate assessment criteria for the engineering project and independent investigation. A capability may not be credited merely because it appears in a course or project title. GC-13 remains separately evidenced through LANG and is not replaced by the capstone.
+
+### 9.4 Programme completion requirements
+
+The programme may be recorded as internally complete only when all of the following are satisfied:
+
+1. **Required course completion:** all courses classified Required in the approved catalogue have been completed under their approved course specifications and assessment criteria. Shared courses are completed once, even where they satisfy more than one stream's requirements.
+2. **Domain coverage:** the required course and evidence set covers all eight academic domains to the scope required by the framework and knowledge architecture.
+3. **Graduate capabilities:** retained evidence demonstrates all thirteen capabilities GC-01 through GC-13. A catalogue mapping alone is insufficient.
+4. **Stage integration:** each of the four stages has its required hardware/software integration artefact and written account, with the boundary explained.
+5. **Practical and design evidence:** all required laboratory, practical, design and project outcomes have appropriate evidence; simulated or inferred work is not misrepresented as physical verification.
+6. **Capstone:** both the integrated engineering project and independent-investigation components of DES-401 are satisfactorily completed and separately evidenced.
+7. **Programme audit:** the completion record demonstrates coverage, traceability, assessment completion, prerequisite integrity, evidence quality and resolution or explicit disclosure of any remaining limitations.
+
+The current catalogue has 44 Required courses, no Elective courses and one Optional course. \`HUM-104\` is not needed for completion. If an elective group is formally activated in a later approved degree plan and catalogue revision, its approved choice requirement will also apply. No elective obligation is currently active.
+
+Course-specific satisfactory performance is determined by the published outcomes, assessments, rubrics and completion criteria in the approved course specifications. This Bible introduces no universal GPA, grade average or numerical programme-wide pass threshold. The degree plan may express the final audit and any approved credit structure, but it may not weaken the capability, domain, practical or capstone requirements established here and in the academic framework.
+
+### 9.5 External milestones are not graduation conditions
+
+NOI participation is a recurring objective when the learner is eligible and prepared; IOI remains an aspiration through the official selection pathway. Neither qualification nor selection is guaranteed, and neither is a condition for programme completion. Eligibility, registration rules and event dates must be checked with the responsible organiser for each cycle.
+
+### 9.6 Nature of the completion record
+
+The completion record may describe the programme's scope, the work completed, the capabilities evidenced and the limitations of the evidence. It must not describe the learner as holding an accredited degree, transferable credit or a qualification awarded by another institution. Internal completion is a programme-owner determination about the evidence; it is not an external academic credential.
+
+**Authority:** \`governance/00-academic-framework.md\` §§2, 4; \`degree/course-catalogue.md\` §§3, 5 and 6; \`degree/prerequisite-graph.md\`; \`programme/02-streams.md\`; \`templates/project-template.md\` and \`templates/assessment-template.md\`.
+
+**Boundary:** This Bible does not set DES-401's detailed brief, individual assessment tasks, credit value, semester placement or total graduation credits. Those belong to the course specification and later degree plan within the requirements above.
 
 ---
 
-## 10. Quality assurance, governance and revision procedures
+## 10. Quality assurance, governance and revision
 
-**Purpose:** Establish how quality is checked, how decisions are recorded, and how change is controlled without silently rewriting approved work.
+### 10.1 Separate academic and publication approval
 
-**Required content**
+Academic approval confirms that an exact document revision is acceptable within its academic role. Publication approval confirms that an exact public edition may be released under the website publication policy. They are separate decisions. Academic approval does not authorise website publication or production deployment.
 
-10.1 **Two independent approvals.** Every substantive academic document requires academic approval (correct for its role) and, separately, publication approval for an exact public edition. Academic approval never implies publication approval.
+### 10.2 Approval gates
 
-10.2 **Approval gates.** Each stage of work has an explicit gate. Nothing downstream of an unapproved gate is treated as approved. Auditing or correcting a draft does not approve it. The programme owner's explicit approval of an exact version is the only approval that counts.
+Each substantive programme document has an explicit approval gate. Work downstream of a gate must not be treated as approved before that gate is passed. Correcting, auditing, generating or committing a document does not itself approve it. Only the programme owner's explicit approval of the exact reviewed revision counts.
 
-10.3 **Five quality audits.** Every course submitted for validation completes the academic, curriculum, pedagogical, assessment and technical audits. Each returns exactly PASS, FAIL or NEEDS REVIEW. PASS requires completed checks and sufficient evidence; absence of a check is NEEDS REVIEW, never PASS; a known defect is FAIL.
+Approval of a governing document does not automatically approve dependent documents. A changed owner document requires the affected dependants to be reviewed and, where required, regenerated and reapproved. An AI-generated document, completed template, successful build or passing automated check is not programme-owner approval.
 
-10.4 **Lifecycle and versioning.** Adopt the seven course lifecycle statuses (`planned` → `specified` → `developing` → `review` → `approved` → `active` → `deprecated`) and semantic versioning (`MAJOR.MINOR.PATCH`). Status transitions require their recorded entry conditions; major revisions require a curriculum-dependency review.
+### 10.3 Course quality assurance
 
-10.5 **Revision triggers and change classes.** State what forces a patch, minor or major revision; what forces a new course code; and what forces re-approval of the catalogue, graph or degree plan. Record prior and new version, date, class, summary, rationale and affected dependencies.
+Every course submitted for approval must complete the five audits defined in the approved course-generation standard:
 
-10.6 **Records and decision log.** Maintain the approval record, audit history, revision history and decision register. Do not overwrite earlier approvals. An AI-generated document, completed template or passing local check is never owner approval.
+| Audit | What it examines |
+|---|---|
+| **Academic** | Contribution to the framework, disciplinary correctness, declared level, depth and validity of academic/engineering claims. |
+| **Curriculum** | Capability mapping, prerequisites, continuity, workload, duplication, metadata, version and lifecycle compliance. |
+| **Pedagogical** | Whether the course teaches its outcomes and supports independent learning with a coherent sequence, practice, feedback and usable resources. |
+| **Assessment** | Whether assessments validly measure outcomes and provide sufficient self-checkable evidence. |
+| **Technical** | Source and link verification, tools and versions, reproducibility, practical-work integrity, evidence limits, template use and document consistency. |
 
-10.7 **Review cycle.** Review the programme against actual output, not intention. Revise standards first, then regenerate dependent documents in order. Record capacity and slippage honestly rather than lowering standards.
+Each audit returns exactly one result: **PASS**, **FAIL** or **NEEDS REVIEW**. PASS requires completed checks and sufficient evidence. A missing or incomplete check is NEEDS REVIEW, not PASS. A known defect is FAIL. All five audits must PASS, and the programme owner must approve the exact reviewed course version before it enters the approved lifecycle state. A separate adoption decision is required before a course becomes active.
 
-10.8 **Defect handling.** A known defect must be recorded and fixed, not hidden behind an incomplete review. A failed audit returns the course to `developing`; it is not "approval pending".
+### 10.4 Course lifecycle and versioning
 
-**Authoritative references:** `governance/02-course-generation-standard.md` §§11–13; `governance/01-curriculum-architecture.md` §2.4; `website/publication-policy.md`; `README.md` "Order of work".
+The approved curriculum architecture defines seven lifecycle states:
 
-**Boundary:** The Bible does not invent new audits, statuses or version rules, and does not approve any document. It binds the programme to the approved ones.
+\`planned → specified → developing → review → approved → active → deprecated\`
+
+A course must satisfy the recorded entry conditions for its status. Lifecycle status is distinct from its Requirement status (Required, Elective or Optional). Course versions use the approved semantic-versioning convention MAJOR.MINOR.PATCH. Major revisions require a curriculum-dependency review; the revision history must preserve the prior approved version and record the reason, date, change class and affected dependencies.
+
+The Bible does not add lifecycle states or alter the versioning rules. The curriculum architecture and course-generation standard remain authoritative.
+
+### 10.5 Revision classes and dependency effects
+
+Changes are made in the document that owns the affected rule. A change to programme identity, capabilities, domains, stages or governing principles begins in the academic framework. Course architecture, course generation, stream ownership, knowledge architecture, course records, prerequisite relationships and publication controls each have their own owner documents.
+
+Before a substantive revision is approved, its record must identify the document and revision being changed, the reason, the owning authority, affected dependent documents, the required update order and the approvals needed. Dependent records must not be described as current against an amended source until the required review or regeneration has occurred.
+
+### 10.6 Decision and revision records
+
+Maintain approval records, audit history, revision history and a decision register. Earlier approvals are preserved and not overwritten. A later decision resolves only the question it explicitly addresses; it does not silently reopen unrelated approved decisions.
+
+### 10.7 Programme review
+
+Review the programme against actual completed work and retained evidence, not intention, time spent or resources collected. When a standard changes, amend the owner document first, then review or regenerate dependants in the correct order. Capacity limits or slippage are recorded honestly; academic standards are not silently lowered to make a schedule appear complete.
+
+### 10.8 Defect handling
+
+A known defect must be recorded and corrected. A course with a failed audit returns to developing under the approved lifecycle rules. NEEDS REVIEW prevents approval until the missing evidence or check is supplied. A partial course package cannot receive PASS merely because its available sections appear correct.
+
+**Authority:** \`governance/02-course-generation-standard.md\` §§11–13; \`governance/01-curriculum-architecture.md\` §§2.4 and 10; \`website/publication-policy.md\`.
+
+**Boundary:** This Bible does not create a sixth audit, invent lifecycle states, modify semantic versioning or approve any course. It binds the programme to the existing approved controls.
 
 ---
 
-## 11. Document hierarchy and authority
+## 11. Document hierarchy, authority and revision control
 
-**Purpose:** Make authority explicit so that conflicts are resolved by scope and ownership, not by document position, edit date or whoever wrote last.
+### 11.1 Distinct kinds of precedence
 
-### 11.1 Two distinct kinds of precedence
+The repository separates three kinds of direction. They must not be collapsed into one ranking.
 
-The repository has two different kinds of source precedence. They must not be collapsed into one ranking.
+**Commissioning instructions — what work is being requested.** \`programme/prompt-latest.md\` and \`programme/prompt-recent.md\` define the commissioned task, scope, deliverables, work order and approval gates for the work they govern. A prompt does not silently amend approved academic policy. If a task requires a policy amendment, the owning document must be revised and receive the approval required for that document.
 
-**Commissioning instructions — what work is being done.** `programme/prompt-latest.md` and `programme/prompt-recent.md` govern the task, scope, deliverables, order of work and approval gates for the work they commission. They do not, merely by being prompts, amend approved academic policy. A prompt may explicitly commission a policy amendment; that amendment takes effect only when the document that owns the policy is revised and receives the approval required for that document.
+**Learner constraints — what the programme must accommodate.** For learner-specific facts and constraints, use the source order recorded in the approved outline: \`sources/clarification.md\`, then \`sources/programme-brief.md\`, then \`sources/prompts-history.md\`, then \`sources/originality-rule.md\`. A later explicit programme-owner decision resolves an earlier intake ambiguity only for the question it addresses. Verify external factual claims and current external requirements against the relevant primary source.
 
-**Learner constraints and source records — what the programme must accommodate.** For learner-specific facts and constraints, use `sources/clarification.md`, then `sources/programme-brief.md`, then `sources/prompts-history.md`, then `sources/originality-rule.md`. Use verified primary sources for external factual claims and published external requirements. A later, explicit programme-owner decision resolves an earlier intake ambiguity only for the question that decision addresses. These records constrain programme design; they do not replace the approved academic-governance documents.
+**Academic document authority — what governs programme content.** The scoped owners in §11.2 govern their subject areas. The academic framework is the highest academic authority. Learner constraints inform programme design but do not replace academic-governance documents.
 
 ### 11.2 Scoped authority of programme documents
 
-The programme documents do not form one simple total ranking. Each approved document owns a defined subject area. A specialised document governs the detail explicitly delegated to it, while remaining within the boundaries set by its higher-level governing documents.
+The programme does not use one simple total ranking for every file. Each approved document owns a defined subject area. A specialised document governs the detail delegated to it while remaining within the boundaries set by its governing documents.
 
 | Document | Authority it owns | Boundary and dependency |
 |---|---|---|
-| `governance/00-academic-framework.md` | **Highest academic authority.** Programme identity, graduate capabilities, academic domains, four-stage progression and the five governing principles. | No subordinate programme document may contradict or amend these matters. A change to them must be made and approved in this framework first. |
-| `governance/01-curriculum-architecture.md` | Course identity and representation, course codes, academic levels, classifications, credit and workload conventions, relationship types, laboratory/project expectations, and course lifecycle and versioning. | Must conform to the academic framework. It governs course-architecture detail within that boundary. |
-| `governance/02-course-generation-standard.md` | The course-generation workflow, course and unit specification requirements, Scholar structure, content depth, instruction, assessment, generation rules and quality audits. | Must conform to the academic framework and curriculum architecture. It governs how courses are specified and generated, not what the programme's graduate capabilities are. |
-| `programme/02-streams.md` | The ownership, progression, outcomes, evidence and review rules for CE, Q, CP and LANG. | Must conform to the academic framework. Course identity and metadata remain governed by the curriculum architecture. |
-| `templates/*` | The required document structures for courses, units, laboratories, projects and assessments. | Implement the approved generation standard and curriculum architecture; a template cannot weaken either. |
-| `degree/knowledge-architecture.md` | The programme's knowledge areas, subtopics and knowledge-dependency relationships. | Must cover the academic framework's domains and capabilities. It does not independently change graduate capabilities or course relationships. |
-| `degree/course-catalogue.md` | The named courses, their approved scope, course metadata, stream affiliation, capability mapping and course-level relationship declarations. | Must conform to the framework, architecture, generation standard, streams and knowledge architecture. It is authoritative for the actual course records it contains. |
-| `degree/prerequisite-graph.md` | The validated graph derived from the catalogue's course relationships, including graph integrity and dependency checks. | It validates and represents the catalogue; it does not independently amend course records. A changed course relationship must be corrected in the catalogue first, then the graph regenerated and revalidated. |
-| `governance/00-curriculum-bible.md` (this document) | The programme-wide structural map, delegation of subject ownership, cross-document relationships and revision procedure. | It integrates and explains the governing documents. It does not outrank them or independently change the academic, course-architecture, generation, stream or assessment rules they own. |
-| Future degree plans, course specifications and learning materials | Course allocation, detailed course definitions, delivery and learner-facing instruction within their assigned scope. | Must conform to all applicable approved governing documents, templates, catalogue records and prerequisite relationships. They cannot silently change those sources. |
-| `programme/00-bible.md`, `programme/01-first-month.md`, `programme/tracker.csv` | The learner's personal operating plan, schedule and progress record. | Operational outputs only. They do not establish or amend academic policy, course content or prerequisite relationships. |
-| `website/publication-policy.md` and the publication manifest | Website eligibility, public-edition review and release controls. | Govern publication only. Publication approval is separate from academic approval and does not change academic authority. |
+| \`governance/00-academic-framework.md\` | **Highest academic authority:** programme identity, graduate capabilities, domains, four-stage progression and governing principles. | No subordinate programme document may contradict or amend these matters. Changes begin here and require approval. |
+| \`governance/01-curriculum-architecture.md\` | Course identity and representation, codes, academic levels, classifications, credit/workload conventions, relationship types, laboratory/project expectations, lifecycle and versioning. | Must conform to the academic framework. |
+| \`governance/02-course-generation-standard.md\` | Course-generation workflow, course and unit specification requirements, Scholar structure, content depth, instruction, assessment, generation rules and course quality audits. | Must conform to the framework and curriculum architecture. It governs how courses are specified, not what the graduate capabilities are. |
+| \`programme/02-streams.md\` | Ownership, progression, outcomes, evidence and review rules for CE, Q, CP and LANG. | Must conform to the academic framework. Course identity and metadata remain governed by the curriculum architecture. |
+| \`templates/*\` | Required structures for course, unit, laboratory, project and assessment documents. | Implement the approved architecture and generation standard; a template cannot weaken either. |
+| \`degree/knowledge-architecture.md\` | Knowledge areas, subtopics and knowledge-dependency relationships. | Must cover the framework's domains and capabilities. It does not independently change capabilities or course relationships. |
+| \`degree/course-catalogue.md\` | Named courses, approved scope and metadata, stream affiliation, capability mapping and course-level relationship declarations. | Must conform to the framework, architecture, generation standard, streams and knowledge architecture. It is authoritative for the course records it contains. |
+| \`degree/prerequisite-graph.md\` | Validated graph derived from catalogue relationships and the associated graph-integrity checks. | Validates and represents the catalogue; it does not independently amend course records. A course relationship is changed in the catalogue first, then the graph is regenerated and revalidated. |
+| This Curriculum Bible | Programme-wide integration, document structure, delegation, cross-document relationships, completion expectations and revision procedure within its assigned scope. | It does not outrank the framework or independently change rules owned by specialised documents. |
+| Future curriculum map and degree plan | Stage allocation, stream/course progression map, course-role composition and later calendar/credit/workload allocation. | Must conform to the approved framework, Bible, architecture, catalogue and graph. It cannot silently change course records or prerequisites. |
+| Future course specifications and learning materials | Detailed course outcomes, units, resources, instruction, assessment and learner-facing materials within approved course scope. | Must conform to all applicable governing documents, templates, catalogue records and prerequisites. |
+| \`programme/00-bible.md\`, \`programme/01-first-month.md\`, \`programme/tracker.csv\` | Personal operating plan, schedule and progress record. | Operational outputs only; they do not establish academic policy or course relationships. |
+| \`website/publication-policy.md\` and publication manifest | Website eligibility, public-edition review and release controls. | Govern publication only. Publication approval is separate from academic approval. |
 
-Where several documents apply, read them together by scope: the higher-level document establishes the governing boundary; the specialised document supplies the detail delegated to it. For example, the framework owns the capability, the course-generation standard specifies how a course must express and assess its outcomes, the template supplies the required structure, and the catalogue identifies the courses assigned to that capability.
+Where several documents apply, read them together by scope. The governing document establishes the boundary; the specialised document supplies its delegated detail. For example, the framework owns a capability, the generation standard specifies how a course must teach and assess it, the template supplies the required document structure, and the catalogue records which courses contribute to it.
 
 ### 11.3 Authority and limits of this Bible
 
-Once the programme owner approves an exact revision, this Bible governs its assigned integrative role: the programme's document structure, delegation map, cross-document relationships and revision procedure. It may clarify how documents interact where the approved governing documents leave the process open, provided that clarification does not contradict or weaken an approved rule.
+This Bible integrates the programme structure and states how its documents relate. It may clarify cross-document procedures where the approved owners leave the process open, provided the clarification does not contradict or weaken an approved rule.
 
-This Bible is **not** a new highest-level academic authority. The approved academic framework remains the top of the academic hierarchy, exactly as its own status statement provides. The curriculum architecture, course-generation standard, stream architecture, knowledge architecture, catalogue and prerequisite graph remain authoritative within their respective scopes.
+It is not a new highest-level academic authority. The approved academic framework remains the top of the academic hierarchy. The curriculum architecture, generation standard, stream architecture, knowledge architecture, catalogue and prerequisite graph remain authoritative within their respective scopes.
 
-The Bible may summarise an owner document for orientation, but the owner document controls if the summary differs. The Bible must then be corrected. It may not add, remove or reinterpret a capability, domain, stage, course rule, assessment requirement, stream rule or prerequisite by presenting that change as an umbrella rule.
+If a summary in this Bible differs from its owner document, the owner document controls and this Bible must be corrected. This Bible may not add, remove or reinterpret a capability, domain, stage, stream rule, course rule, assessment requirement or prerequisite by presenting the change as an umbrella provision.
 
 ### 11.4 Conflict-resolution procedure
 
 When two statements appear to conflict:
 
-1. **Identify the subject.** Determine whether the issue concerns the commissioned task, a learner constraint, academic policy, course architecture, course generation, stream management, a knowledge relationship, a course record, a degree-plan allocation, an operational study plan or publication.
-2. **Apply the relevant commissioning instruction to the work only.** The current prompt controls what is being requested and in what order. If fulfilling it would require changing approved policy, the owning policy document must be amended through its approval process; the prompt does not silently override that document.
-3. **Check the applicable source constraint.** Use the source precedence in §11.1 for learner-specific facts. Verify external factual claims and external course requirements against the relevant primary source.
-4. **Apply the document that owns the subject.** The academic framework controls academic identity, capabilities, domains, stages and principles. The other governing documents control only their delegated scopes and must remain consistent with the framework and their stated dependencies.
-5. **Prefer neither recency nor file position.** A later edit, a lower-level output or a higher row in a repository listing does not acquire authority merely by being newer or appearing first.
-6. **Stop on an unresolved conflict between approved owners.** If two approved documents genuinely conflict after their scopes and dependencies have been applied, do not choose one, blend them or edit around the conflict. Record the conflict and obtain an explicit programme-owner decision. Amend the relevant owner document or documents, then revise affected dependants.
-7. **Keep drafts and outputs subordinate.** A draft, generated course, schedule, tracker, archived conversation or unapproved summary never overrides an approved governing document.
+1. Identify the subject: commissioning instruction, learner constraint, academic policy, course architecture, course generation, stream management, knowledge relationship, course record, degree-plan allocation, operational study plan or publication.
+2. Apply the commissioning instruction to the requested work only. If it would require changing approved policy, revise the owning policy document through its approval process.
+3. Check the relevant learner-constraint source and verify external factual or institutional claims against appropriate primary sources.
+4. Apply the document that owns the subject. The framework controls programme identity, capabilities, domains, stages and principles; specialised owners control only their delegated scopes.
+5. Do not prefer a document merely because it is newer or appears earlier in a list.
+6. If two approved owners genuinely conflict after their scopes and dependencies are applied, stop. Record the conflict and obtain an explicit programme-owner decision. Amend the relevant owner document or documents, then revise affected dependants.
+7. Keep drafts, generated courses, schedules, trackers, archived conversations and unapproved summaries subordinate to approved authorities.
 
-External sources establish facts about external offerings, standards or requirements. They do not silently create or amend this programme's internal academic policy.
+External sources establish facts about external offerings, standards or requirements. They do not silently create or amend internal programme policy.
 
 ### 11.5 Sources versus outputs
 
-`programme/00-bible.md`, `programme/01-first-month.md`, `programme/tracker.csv` and everything under `archive/` are outputs or history. They are never cited as authority for an academic or programme-governance decision. They may be inspected to identify defects in an output, but their contents do not become source requirements merely because they appear in an existing draft.
+\`programme/00-bible.md\`, \`programme/01-first-month.md\`, \`programme/tracker.csv\` and material under \`archive/\` are outputs or history, not authority for academic or governance decisions. They may be inspected to find defects in those outputs but do not become source requirements because they already exist.
+
+A draft course, generated study plan, website page or AI response likewise cannot override an approved governing document.
 
 ### 11.6 Revision authority and dependency order
 
-A rule must be changed in the document that owns it. Do not use this Bible, a course specification, the catalogue, a schedule or a prompt response as a side channel to change a rule owned elsewhere.
+A rule must be changed in the document that owns it. Do not use this Bible, a course specification, catalogue, schedule or prompt response as a side channel to change a rule owned elsewhere.
 
 | Subject of proposed change | Amend and approve first | Then review or regenerate |
 |---|---|---|
-| Programme identity, graduate capabilities, academic domains, stages or governing principles | `governance/00-academic-framework.md` | Every affected governing and dependent document, including the curriculum architecture, generation standard, streams, knowledge architecture, catalogue, prerequisite graph, degree plan, course specifications and this Bible. |
-| Course codes, course-record fields, levels, requirement classifications, credit/workload conventions, relationship definitions, lifecycle or versioning | `governance/01-curriculum-architecture.md` | The generation standard and templates where affected; then affected catalogue records, prerequisite graph, degree plan and course specifications. |
-| Course-generation workflow, course/unit structure, content-depth rules, teaching requirements, assessment rules or course QA | `governance/02-course-generation-standard.md` | Affected templates and course specifications; repeat any required audits. Revisit catalogue or graph records only if the approved change affects their fields, scope or relationships. |
-| Stream ownership, priority, outcomes, progression, evidence or review | `programme/02-streams.md` | Affected catalogue affiliations and mappings, knowledge/capability coverage records and operational plans. |
-| Knowledge areas, subtopics or knowledge-dependency relationships | `degree/knowledge-architecture.md` | Affected course mappings in the catalogue and any dependent curriculum analyses; update and revalidate course prerequisites only where the approved knowledge change exposes a genuine course-dependency change. |
-| Named course, course scope, course metadata, capability mapping or course prerequisite/corequisite/recommended-preparation declaration | `degree/course-catalogue.md` | Regenerate `degree/prerequisite-graph.md` from the exact revised catalogue; rerun the applicable graph and coverage checks; then revise affected degree-plan and course-specification records. |
-| A graph representation or validation defect where the catalogue's course records are already correct | `degree/prerequisite-graph.md` | Regenerate from the exact current catalogue revision and repeat the affected validation checks. Do not change catalogue relationships merely to make a graph rendering pass. |
-| This Bible's document map, delegation description or cross-document revision procedure | `governance/00-curriculum-bible.md` | Recheck every cited owner document and dependant affected by the change; obtain programme-owner approval of the exact Bible revision. |
-| Personal schedule, daily queue, study rhythm or progress-record presentation | The relevant `programme/` operational output | Review affected schedules and tracker entries. Do not use an operational edit to change academic policy or course requirements. |
-| Website eligibility or public release | `website/publication-policy.md` and the publication manifest | Review the exact public edition and release controls separately. This does not alter academic approval. |
+| Programme identity, graduate capabilities, domains, stages or governing principles | \`governance/00-academic-framework.md\` | All affected governing and dependent documents, including architecture, generation standard, streams, knowledge architecture, catalogue, graph, curriculum map, degree plan, course specifications and this Bible. |
+| Course codes, course-record fields, levels, requirement classifications, credit/workload conventions, relationship definitions, lifecycle or versioning | \`governance/01-curriculum-architecture.md\` | Affected generation rules and templates; then catalogue records, prerequisite graph, curriculum map, degree plan and course specifications. |
+| Course-generation workflow, course/unit structure, content-depth, teaching, assessment or course QA | \`governance/02-course-generation-standard.md\` | Affected templates and course specifications; repeat required audits. Revisit catalogue or graph records only if the approved change affects their fields, scope or relationships. |
+| Stream ownership, priority, outcomes, progression, evidence or review | \`programme/02-streams.md\` | Affected catalogue affiliations and mappings, knowledge/capability coverage records and operational plans. |
+| Knowledge areas, subtopics or knowledge dependencies | \`degree/knowledge-architecture.md\` | Affected catalogue mappings and dependent curriculum analyses; update course prerequisites only if a genuine course-dependency change is established. |
+| Named course, course scope, metadata, capability mapping or course prerequisite/corequisite/recommended-preparation declaration | \`degree/course-catalogue.md\` | Regenerate \`degree/prerequisite-graph.md\` from the exact revised catalogue; rerun graph and coverage checks; revise affected curriculum-map, degree-plan and course-specification records. |
+| Graph representation or validation defect where catalogue relationships are correct | \`degree/prerequisite-graph.md\` | Regenerate from the exact current catalogue and repeat affected validation checks. Do not change catalogue relationships merely to make a rendering pass. |
+| This Bible's integrative rules, document map or cross-document revision procedure | This file | Recheck all cited owners and affected dependants; obtain programme-owner approval of the exact revised Bible. |
+| Curriculum-map stage allocation or cross-stream mapping that does not change course records | \`degree/curriculum-map.md\` once created | Recheck stage logic, stream coverage, capability mapping and downstream degree-plan implications; obtain approval of the exact map revision. |
+| Personal schedule, daily queue or progress-record presentation | Relevant \`programme/\` operational output | Review affected schedules and tracker entries; do not change academic policy. |
+| Website eligibility or public release | \`website/publication-policy.md\` and publication manifest | Review the exact public edition and release controls separately; no academic status changes. |
 
-For every substantive change, record the owning document, the exact revision being changed, the reason, the affected dependants, the order in which they must be updated, and the required approvals. Preserve earlier approval and revision records. A dependent document must not be described as current or approved against a changed source until it has been reviewed and, where required, regenerated and reapproved under its own governing rules.
-
-If this Bible merely summarises a changed owner document, update the owner document first and then correct the summary. If a proposed rule falls outside the Bible's assigned integrative scope, amend the appropriate owner document instead of adding the rule here. Approval of this Bible does not approve any other document or waive the approval gates of dependent documents.
+For every substantive change, record the owning document, exact revision, reason, affected dependants, required update order and approvals. Preserve earlier approval records. A dependent document must not be described as current or approved against a changed source until it has been reviewed and, where required, regenerated and reapproved.
 
 ### 11.7 Current document status register
 
-This register distinguishes approved academic authorities, working drafts, future outputs and the separate publication process. **Approved** means that the programme owner approved the identified document or revision; a file's presence, completeness or successful audit does not imply approval. Operational plans and trackers are not academic authorities.
+This register records the repository state at the time of this draft. **Approved** means that the programme owner approved the identified document or revision. File presence, completeness, a successful audit or this Bible's draft status does not imply approval.
 
 **Approved governing documents and records**
 
-| Document | Current status |
+| Document | Status |
 |---|---|
-| `governance/00-academic-framework.md` | **Approved 2026-12-03**, including programme-owner corrections made that date. Highest academic authority. |
-| `governance/01-curriculum-architecture.md` | **Approved 2026-12-03**, including the approved lifecycle and versioning amendments. |
-| `governance/02-course-generation-standard.md` | **Assembled and approved 2026-12-03**, §§1–13. Its six retained part files are also individually approved records. |
-| `programme/02-streams.md` | **Approved 2026-12-03** — four-stream architecture. |
-| `degree/knowledge-architecture.md` | **Approved 2026-12-03** — eight-domain knowledge architecture and recorded starting-level baseline. |
-| `templates/course-template.md`, `unit-template.md`, `laboratory-template.md`, `project-template.md`, `assessment-template.md` | **All five approved 2026-12-03** — canonical Prompt 5 templates. |
-| `degree/course-catalogue.md` | **Approved 2026-12-04 — Prompt 7**; 45 courses, 44 Required and one Optional. |
-| `degree/prerequisite-graph.md` | **Approved 2026-12-04 — Prompt 8**; regenerated from the approved catalogue, 66 hard prerequisite edges, no corequisites and 12 recommended-preparation relationships; all six recorded checks pass. |
+| \`governance/00-academic-framework.md\` | **Approved 2026-12-03.** Highest academic authority. |
+| \`governance/01-curriculum-architecture.md\` | **Approved 2026-12-03**, including approved lifecycle and versioning amendments. |
+| \`governance/02-course-generation-standard.md\` | **Assembled and approved 2026-12-03**, §§1–13; its six retained part files are individually approved records. |
+| \`programme/02-streams.md\` | **Approved 2026-12-03.** Four-stream architecture. |
+| \`degree/knowledge-architecture.md\` | **Approved 2026-12-03.** Eight-domain knowledge architecture and recorded starting-level baseline. |
+| Five canonical files in \`templates/\` | **All approved 2026-12-03.** Course, unit, laboratory, project and assessment templates. |
+| \`degree/course-catalogue.md\` | **Approved 2026-12-04 — Prompt 7.** 45 courses: 44 Required and one Optional. |
+| \`degree/prerequisite-graph.md\` | **Approved 2026-12-04 — Prompt 8.** 45 nodes, 66 hard prerequisite edges, zero corequisites, 12 recommended-preparation relationships; all six recorded checks PASS. |
 
 **Drafts and operational working records**
 
-| Document | Current status |
+| Document | Status |
 |---|---|
-| `governance/00-curriculum-bible.md` | **Approved outline, revision 0.1.0 — approved 2026-12-04.** The full normative Curriculum Bible has not yet been written and requires separate approval. |
-| `programme/00-bible.md` (Study Bible) | **Corrected consistency edition; ready for approval audit, not approved.** Month 1 is not included in this document. |
-| `programme/01-first-month.md` | **Superseded draft; not an active schedule and not approved.** It must be rebuilt against the approved Study Bible before use. |
-| `programme/tracker.csv` | **Existing blank four-week tracker scaffold.** Progress fields are unfilled; it is an operational record, not an approved schedule or governing document. |
+| This file, \`governance/00-curriculum-bible.md\` | **Draft full-text Curriculum Bible — awaiting programme-owner approval.** Its outline revision 0.1.0 was approved 2026-12-04; this full text is a separate approval gate. |
+| \`degree/curriculum-map.md\` | **Not yet created.** The next curriculum-planning deliverable after approval of this full Bible is a provisional four-stage map for all 45 courses. |
+| \`programme/00-bible.md\` (Study Bible) | Corrected consistency edition; ready for approval audit, not approved. |
+| \`programme/01-first-month.md\` | Superseded draft; not an active schedule and not approved. It must be rebuilt against the approved Study Bible before use. |
+| \`programme/tracker.csv\` | Existing blank four-week tracker scaffold; operational record, not an approved schedule or governing document. |
 
 **Not yet created**
 
-| Output | Current status |
+| Output | Status |
 |---|---|
-| Degree plan, individual course specifications and learning materials | **Not yet created.** Their creation and approval are separate downstream work; this outline does not create or approve them. |
+| Provisional curriculum map | To be drafted after approval of this Bible. |
+| Degree plan | Not yet created; it follows the approved curriculum map. |
+| Individual course specifications and learning materials | Not yet created; each requires its own generation, audit and approval process. |
 
 **Separate publication status**
 
-| Document/process | Current status |
+| Document/process | Status |
 |---|---|
-| `website/publication-policy.md` and website release process | **Phase 0 implementation draft; no production release authorised.** Academic approval of this outline would not authorise website publication. Any public edition requires separate review and approval under the publication policy. |
+| \`website/publication-policy.md\` and website release process | Phase 0 implementation draft; no production release authorised. Academic approval of this Bible would not authorise website publication. A public edition requires separate review and approval. |
 
-Reconcile this register against the current repository whenever an approval, revision or lifecycle decision changes. Do not infer approval from a README entry alone: the relevant owner document and the programme owner's recorded decision control.
-
-**Authoritative references:** `governance/00-academic-framework.md` status and §§1–7; `governance/01-curriculum-architecture.md`; `governance/02-course-generation-standard.md`; `programme/02-streams.md`; `README.md` "Precedence", "Order of work" and "Status"; `website/publication-policy.md`.
-
-**Boundary:** This section defines document authority and revision procedure only. It does not amend the approved framework, architecture, generation standard or any other owner document.
-
-## 12. Approval gate and drafting plan
-
-**Purpose:** Separate approval of this outline from approval of the completed Curriculum Bible and from approval to publish any public edition.
-
-### 12.1 What approval of this outline means
-
-The present decision is whether the **structure and drafting plan** are suitable for developing the full Curriculum Bible. Approval confirms only the outline's section coverage, delegation map, document-authority model, boundaries and drafting requirements.
-
-Approval of this outline does **not**:
-- approve the completed Curriculum Bible, which has not yet been written;
-- amend or reapprove the academic framework, curriculum architecture, generation standard, stream architecture, templates, knowledge architecture, catalogue or prerequisite graph;
-- approve the Study Bible, Month 1 schedule, degree plan, course specifications or learning materials;
-- authorise website publication or production deployment.
-
-### 12.2 Checks used for outline approval
-
-The outline review criteria for the programme-owner decision were:
-
-1. all eleven substantive sections cover the required governing questions;
-2. every delegated rule points to the correct current owner document;
-3. the scoped authority and revision rules in §11 do not contradict approved governing documents;
-4. every cited repository path exists and the cited section is relevant;
-5. the status register in §11.7 matches the current repository and recorded programme-owner decisions;
-6. the outline does not reopen an already-approved decision or create an unapproved policy change.
-
-A missing check is not a pass. Any contradiction or inaccurate status entry must be corrected before approval.
-
-### 12.3 Requirements for approval of the completed Curriculum Bible
-
-After the outline is approved, the full Curriculum Bible may be drafted against it. Its later approval is a separate decision and requires, at minimum:
-
-- explicit coverage of all thirteen graduate capabilities, all eight academic domains, all four stages and all four management streams;
-- coherent treatment of assessment, practical evidence, design, research and the capstone;
-- accurate delegation to the documents that own the relevant rules, without duplicating tables that can drift out of sync;
-- traceable references to existing documents and verified external sources where needed;
-- no contradiction with an approved governing document;
-- a current and accurate document status register;
-- programme-owner approval of the exact completed revision.
-
-The completed Bible must not be treated as approved merely because this outline was approved.
-
-### 12.4 Recorded programme-owner decision
-
-**Decision: APPROVED — 2026-12-04.** The programme owner explicitly approved the exact outline revision at commit `fc1581b99957e7dc7846529544a6e0e42281ef5d`, with file blob `6ce3d2450e18cfc98e100117f68e91bee615e9ab`.
-
-The approval confirms the outline's section coverage, delegation map, scoped document-authority model, boundaries and drafting requirements. It permits drafting the completed Curriculum Bible against this outline. It does not approve the completed Bible, the Study Bible, the curriculum map, degree plan, course specifications, learning materials or website publication.
-
-No further confirmation of the Prompt 7 catalogue or Prompt 8 prerequisite graph is requested; both approvals are already recorded. A decision about website publication is also not part of this academic approval gate.
-
-### 12.5 Separate publication approval
-
-The repository is public, but that does not make a document an approved website edition. If a public edition of the Curriculum Bible is proposed later, it must be prepared and reviewed separately under `website/publication-policy.md`. Academic approval is not publication approval.
-
-### 12.6 Approval statement
-
-This file is an **approved outline only**. The completed normative Curriculum Bible remains a separate, unwritten document and requires its own review and explicit programme-owner approval. The Prompt 7 catalogue and Prompt 8 prerequisite graph retain their separate approvals dated 2026-12-04. Approval of this outline permits drafting the full Curriculum Bible against it; it does not approve that later document or waive any other approval gate.
-
-**Boundary:** This section defines the approval gates for the outline and the later completed Curriculum Bible. It creates no programme content, publication approval or approval of downstream outputs.
+Reconcile this register whenever an approval, revision or lifecycle decision changes. The relevant owner document and programme-owner decision control; a README entry alone does not confer approval.
 
 ---
 
-**Current approval state:** Curriculum Bible outline, revision `0.1.0`, **approved 2026-12-04**. The next gate is review and approval of the completed normative Curriculum Bible. The catalogue and prerequisite graph retain their separate approvals; website publication remains a separate process.
+## 12. Approval gate and next work
+
+### 12.1 Status of this document
+
+The approved outline authorised the full Curriculum Bible to be drafted. This file is now the completed-text candidate for review, not an approved normative Bible. It supersedes the outline as the current content at this path; the exact approved outline remains identifiable in Git history by its approval commit and file blob recorded in the header.
+
+### 12.2 Approval criteria
+
+Before approving this exact full-text revision, verify that:
+
+1. all thirteen graduate capabilities, eight domains, four stages and four management streams are represented consistently with their approved owner documents;
+2. the five governing principles, course requirement rules, learning standards and assessment expectations are not weakened or silently changed;
+3. the stage definitions and capstone evidence split respect the approved framework, catalogue and prerequisite graph;
+4. all required laboratory, safety, practical, research and completion expectations are clear and do not misrepresent simulated work as physical measurement;
+5. the document hierarchy, conflict procedure and revision dependencies respect the approved scoped-authority model;
+6. the status register matches the current repository and recorded decisions;
+7. no new course prerequisite, elective obligation, stage gate, credit total, semester structure, grading threshold or publication approval has been invented;
+8. references point to the correct owner documents and the full text contains no unresolved contradiction with an approved authority.
+
+A missing check is not a pass. Any material contradiction or inaccurate status entry must be corrected before approval.
+
+### 12.3 Meaning of approval
+
+Approval confirms that this exact full-text revision is accepted as the normative Curriculum Bible within the scope assigned by the academic framework and the approved outline. It does not amend or reapprove the framework, curriculum architecture, generation standard, stream architecture, knowledge architecture, catalogue, prerequisite graph or templates.
+
+Approval does not approve the Study Bible, Month 1 schedule, curriculum map, degree plan, course specifications, learning materials or a public website edition. Those outputs have separate approval gates.
+
+### 12.4 Next deliverable after approval
+
+After the completed Curriculum Bible is explicitly approved, the next programme-planning deliverable is a **provisional four-stage curriculum map** at \`degree/curriculum-map.md\`. It will allocate the 45 approved courses to the four academic stages and show how CE, Q, CP and LANG progress; distinguish shared foundations from specialisation requirements; clarify required, elective and optional structure; place the two DES-401 capstone components in Stage 4; and map graduation requirements to competency evidence.
+
+That map must preserve the approved catalogue and 66-edge prerequisite graph. It must not prematurely fix semesters, calendar dates, total credit volume or workload. Once reviewed and approved, it can serve as the basis for the later degree plan.
+
+### 12.5 Programme-owner decision
+
+**Current decision requested:** approve or return for revision this exact full-text Curriculum Bible draft, identified by its current commit and file content after it is committed.
+
+No further approval of the Prompt 7 catalogue, Prompt 8 prerequisite graph or the Curriculum Bible outline is requested; their approvals remain recorded. Website publication is not part of this academic approval gate.
+
+**Boundary:** This section defines the review and approval gate for the completed Curriculum Bible and identifies the next deliverable. It does not itself approve the document or create the curriculum map.
+
+---
+
+## Drafting basis and source snapshot
+
+This draft was prepared against the approved outline and the following repository versions as fetched from \`main\` on 2026-12-04:
+
+| Source | File blob SHA |
+|---|---|
+| Approved academic framework | \`f7ebfb84eb457a996c74fcd438874bddebc31823\` |
+| Approved curriculum architecture | \`be804b604a0f4f1500da6caa24f6bfc5fb82c258\` |
+| Approved course-generation standard | \`21ffb2707e1baf31aab8c808001222db83c0b6d6\` |
+| Approved four-stream architecture | \`4233c5656b1e714333e52d5d87f58fdbea61ae8f\` |
+| Approved knowledge architecture | \`ee593490ab385a506670ef89f580eac03075841a\` |
+| Approved course catalogue | \`e50e7a7b17fd4275930a415803d69e4691aaa204\` |
+| Approved prerequisite graph | \`67eb033334110fb915fa198964394730aeea95ef\` |
+| Approved course template | \`4aa4442b37b062361071dbc8f44f1dba3d4a5db6\` |
+| Approved assessment template | \`af0840911a7ce177f670a6e52b0aa829994a14d5\` |
+
+If any source changes before this Bible is approved, recheck the affected sections and update the source snapshot. A source hash records the version consulted; it does not freeze or amend the source document.
+
+**Document status:** Full-text draft. Programme-owner approval is required before this Bible becomes the approved normative document.
