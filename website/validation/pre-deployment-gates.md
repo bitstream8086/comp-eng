@@ -81,7 +81,7 @@ Static checks performed:
 - the academic-framework edition carries its canonical-source link;
 - the overview and About pages carry the independence and non-accreditation statement.
 
-**Manual checks not performed.** Mobile layout, colour contrast, keyboard navigation and in-browser MathJax typesetting were not inspected: no browser is available in this environment. They remain required before release and are not covered by the PASS above.
+**Manual checks.** Mobile layout and keyboard navigation were subsequently inspected in headless Firefox; see the audit below. Colour contrast, touch behaviour, screen-reader output and in-browser MathJax typesetting remain unverified.
 
 ## Publication review — 2026-12-04
 
@@ -162,6 +162,36 @@ independence statement       present
 ```
 
 The deployment is verified for those responses. Mobile layout, colour contrast, keyboard navigation and in-browser typesetting remain manually unverified. Rollback has not been exercised: the `gh` credentials available here are invalid, so re-running a previous workflow run requires the Actions interface.
+
+## Mobile and keyboard audit — 2026-12-04
+
+Environment: Firefox 161 headless with geckodriver 0.37.1, at 500×900 CSS pixels (the minimum headless window width, which still uses the mobile breakpoint) and 1280×900 for desktop. Screenshots were inspected for the closed, drawer-open and search-open states.
+
+Defects found and fixed:
+
+- the drawer, search and table-of-contents toggles were `<label>` elements with no keyboard access;
+- closed drawer and TOC links remained in the tab order, so focus moved into off-canvas content;
+- Escape did not close the drawer or TOC, and focus was not returned to the toggle;
+- the search overlay did not cover the header, so the site title and drawer button showed through it;
+- the search dialog's own close button left its full-screen host covering the page.
+
+The fixes are in `website/pages/assets/a11y.js` and `a11y.css`, copied into the generated site by `prepare_site.py` and loaded through `extra_css` and `extra_javascript`. Toggles receive button semantics and names, hidden panels are made inert, Escape closes and restores focus, and the search dialog's `open` state drives the header and overlay.
+
+Observed results:
+
+```
+horizontal overflow (all pages)        none (edition table scrolls inside its wrapper)
+closed tab order                       nav/TOC links excluded
+Navigation toggle                      Enter opens, focus enters nav, Escape closes
+Table of contents                      Enter opens, focus enters TOC, Escape closes
+Search                                 Enter opens, input focused in shadow root, typing returns results
+Search close button                    dialog closes, header restored
+Search Escape                          closes, focus returns to toggle
+focus ring on toggles                  2px solid accent
+heading permalink target               30×37 px
+```
+
+Not verified: a true 390 px device viewport (Firefox clamps headless windows to 500 px), touch gestures, screen-reader announcement, and colour contrast measurement.
 
 ## Not covered
 

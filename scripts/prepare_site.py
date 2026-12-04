@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "website" / "publication-manifest.yml"
 ZENSICAL_CONFIG = ROOT / "zensical.toml"
 OUTPUT = ROOT / "website" / "site-docs"
+ASSETS = ROOT / "website" / "pages" / "assets"
 ALLOWED_SOURCE_ROOTS = {
     ("website", "pages"),
     ("website", "editions"),
@@ -192,6 +193,23 @@ def verify_release_approval(entry: dict[str, Any], content: str, source: str) ->
         )
 
 
+def copy_assets() -> None:
+    """Copy reviewed site assets into the generated documentation directory."""
+    if not ASSETS.exists():
+        return
+    if ASSETS.is_symlink():
+        raise PublicationError(f"Assets directory may not be a symlink: {ASSETS}")
+    for source in sorted(ASSETS.rglob("*")):
+        if source.is_symlink():
+            raise PublicationError(f"Asset may not be a symlink: {source}")
+        if not source.is_file():
+            continue
+        relative = source.relative_to(ASSETS)
+        target = OUTPUT / "assets" / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(source.read_bytes())
+
+
 def prepare(mode: str) -> int:
     manifest = load_manifest()
     if mode == "release" and manifest["release_enabled"] is not True:
@@ -253,6 +271,8 @@ def prepare(mode: str) -> int:
         target = OUTPUT.joinpath(*destination.parts)
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(content, encoding="utf-8")
+
+    copy_assets()
 
     print(f"Prepared {len(staged)} allowlisted page(s) for {mode} build.")
     print(f"Generated documentation source: {OUTPUT.relative_to(ROOT)}")

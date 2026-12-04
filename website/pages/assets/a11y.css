@@ -1,0 +1,18 @@
+.md-header__button[role="button"]:focus-visible,
+.md-sidebar-button[role="button"]:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color, currentColor);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+body.search-open .md-header__title,
+body.search-open .md-header__button[for="__drawer"] {
+  visibility: hidden;
+}
+
+.md-typeset .headerlink {
+  display: inline-block;
+  min-width: 1.5rem;
+  min-height: 1.5rem;
+  text-align: center;
+}
