@@ -110,6 +110,19 @@ sha256: b1362e43cd26f06265a2707e16e95b9baf8b52210e54647df3a6f655bb782913
 
 `release_enabled` remains `false`, and production deployment remains unauthorised. The overview and About pages remain preview-only, so the site as a whole has not been reviewed for release. `website/publication-policy.md` is still a Phase 0 implementation draft.
 
+## Page publication approvals — 2026-12-04
+
+The programme owner approved the Overview and About pages as written. The manifest now marks all three pages `publish` with an approval date and content hash:
+
+```
+website/pages/index.md   0fc7f240e9eae32d7f149bc78b94c0af07e78ac8fe31434c5cec9d76a3c7bf39
+website/pages/about.md   5292920f3576f0ae795f7613813df8fae583de5c06c14c57299349f03647828e
+```
+
+With all three entries publishable, the manifest and navigation now agree for a release build. `release_enabled` nevertheless remains `false` because site-wide release and deployment are separate decisions.
+
+The Overview page still describes the site as an early prototype. That wording was part of the approved content and was not changed; editing it would create a new revision requiring approval.
+
 ## Not covered
 
 - Publication review of `website/editions/academic-framework.md` (programme-owner decision).

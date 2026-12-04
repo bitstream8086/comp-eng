@@ -5,13 +5,21 @@ release_enabled: false
 entries:
   - source: website/pages/index.md
     destination: index.md
-    decision: preview
-    note: Newly authored general overview. Prototype only; not approved for production publication.
+    decision: publish
+    note: Newly authored general overview. Publication approved 2026-12-04; production deployment not authorised.
+    publication_review:
+      status: approved
+      approved_on: "2026-12-04"
+      sha256: 0fc7f240e9eae32d7f149bc78b94c0af07e78ac8fe31434c5cec9d76a3c7bf39
 
   - source: website/pages/about.md
     destination: about.md
-    decision: preview
-    note: Newly authored explanation of the project and publication controls. Prototype only.
+    decision: publish
+    note: Newly authored explanation of the project and publication controls. Publication approved 2026-12-04; production deployment not authorised.
+    publication_review:
+      status: approved
+      approved_on: "2026-12-04"
+      sha256: 5292920f3576f0ae795f7613813df8fae583de5c06c14c57299349f03647828e
 
   - source: website/editions/academic-framework.md
     destination: programme/academic-framework.md

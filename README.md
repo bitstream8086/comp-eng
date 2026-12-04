@@ -278,7 +278,7 @@ A Zensical-based website prototype is being developed separately from the canoni
 
 - `website/publication-policy.md` defines the default-deny publication rules and the two separate academic/publication approvals.
 - `website/migration-plan.md` sets out the approved phased path to a deployed GitHub Pages site; it authorises no deployment until its gates pass.
-- `website/publication-manifest.yml` is the explicit page allowlist. It currently contains one approved entry (the academic-framework edition, approved 2026-12-04) and two preview entries; production release is disabled.
+- `website/publication-manifest.yml` is the explicit page allowlist. It currently contains three publication-approved entries (the overview, About page and academic-framework edition, all approved 2026-12-04); production release is disabled.
 - `website/pages/` contains the prototype overview and about pages.
 - `scripts/prepare_site.py` stages only allowlisted Markdown pages into the generated documentation directory.
 - `zensical.toml` and `requirements-site.txt` configure the pinned Zensical build.
