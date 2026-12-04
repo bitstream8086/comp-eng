@@ -212,5 +212,18 @@ Automated checks run against the local preview build (index, academic-framework 
 - Screen-reader announcement and reading order (requires NVDA/VoiceOver/JAWS).
 - A true 390 px viewport (Firefox clamps headless windows to 500 px).
 - In-browser MathJax typesetting on the live site: no published page currently contains mathematics; build-time rendering is verified by `scripts/check_rendering.py`.
-- Rollback of a previous successful deployment (not yet exercised).
+- Rollback of a previous successful deployment: **exercised 2026-12-04** (see §Rollback verification below).
 - Publication review of any further editions beyond the three approved pages.
+
+## Rollback verification — 2026-12-04
+
+Procedure: re-ran a previous successful `pages.yml` deployment (run `47359033995`, commit `c2d1fd5`, 3 published pages) via `gh run rerun`, then restored the current deployment (run `47359945917`, commit `c17c44e`, 4 published pages) the same way.
+
+Observed:
+
+- Re-run completed successfully (`completed` / `success`).
+- Live site reverted to the 3-page state: `programme/curriculum-architecture/` returned `404`; `programme/academic-framework/` and the overview returned `200`.
+- Restoration re-run completed successfully.
+- Live site returned to the 4-page state: `programme/curriculum-architecture/` returned `200`.
+
+Result: **PASS**. Re-running a prior successful workflow run restores the earlier published site; re-running the latest restores the current one. Rollback via the GitHub Actions interface works as documented.
