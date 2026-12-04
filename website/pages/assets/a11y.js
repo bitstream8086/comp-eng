@@ -162,4 +162,14 @@
   mobile.addEventListener("change", () => {
     for (const entry of entries) sync(entry);
   });
+
+  // Make runtime-generated scrollable table wrappers keyboard focusable.
+  function fixScrollWraps() {
+    for (const el of document.querySelectorAll(".md-typeset__scrollwrap")) {
+      if (!el.hasAttribute("tabindex")) el.setAttribute("tabindex", "0");
+    }
+  }
+  fixScrollWraps();
+  const scrollWrapObserver = new MutationObserver(fixScrollWraps);
+  scrollWrapObserver.observe(document.body, { childList: true, subtree: true });
 })();

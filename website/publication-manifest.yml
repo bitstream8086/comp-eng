@@ -6,7 +6,7 @@ entries:
   - source: website/pages/index.md
     destination: index.md
     decision: publish
-    note: Newly authored general overview. Publication approved 2026-12-04; production deployment not authorised.
+    note: Newly authored general overview. Publication approved 2026-12-04; production deployment authorised 2026-12-04.
     publication_review:
       status: approved
       approved_on: "2026-12-04"
@@ -15,7 +15,7 @@ entries:
   - source: website/pages/about.md
     destination: about.md
     decision: publish
-    note: Newly authored explanation of the project and publication controls. Publication approved 2026-12-04; production deployment not authorised.
+    note: Newly authored explanation of the project and publication controls. Publication approved 2026-12-04; production deployment authorised 2026-12-04.
     publication_review:
       status: approved
       approved_on: "2026-12-04"
@@ -24,7 +24,7 @@ entries:
   - source: website/editions/academic-framework.md
     destination: programme/academic-framework.md
     decision: publish
-    note: First sanitised public edition of an approved canonical document. Publication approved 2026-12-04; production deployment not authorised.
+    note: First sanitised public edition of an approved canonical document. Publication approved 2026-12-04; production deployment authorised 2026-12-04.
     publication_review:
       status: approved
       approved_on: "2026-12-04"

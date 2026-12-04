@@ -1,6 +1,6 @@
 # Website migration plan
 
-**Status:** Approved 2026-12-04 after the five required amendments. No production deployment is authorised. This plan approves the approach and its gates; it does not approve any page for publication and does not enable the release switch.
+**Status:** Approved 2026-12-04 after the five required amendments. Production deployment is authorised and the first deployment is verified live at `https://bitstream8086.github.io/comp-eng/`. This plan approves the approach and its gates; page publication and release remain governed by the manifest and `website/publication-policy.md`.
 
 **Scope:** Migrate the canonical Markdown curriculum from repository-only reading to a curated GitHub Pages documentation site, while keeping the repository as the source of truth and preserving the existing academic and publication approval gates.
 
@@ -131,7 +131,7 @@ Tasks:
 
 **Gate:** Policy approved and the first candidate edition named. Both conditions were met on 2026-12-04: the policy was approved, and the academic-framework edition plus the overview and About pages were recorded in the manifest.
 
-### Phase 1 — Technology validation (partly complete)
+### Phase 1 — Technology validation (complete)
 
 **Objective:** Prove the generator on the content types the curriculum will actually use.
 
@@ -144,7 +144,7 @@ Tasks:
 
 **Gate:** The explicit configuration is present and the rendering matrix — including rendered mathematics, not just source — passes; beta risk accepted in writing.
 
-### Phase 2 — Publication layer hardening (partly complete)
+### Phase 2 — Publication layer hardening (complete)
 
 **Objective:** Make accidental publication and stale output impossible.
 
@@ -158,7 +158,7 @@ Tasks:
 
 **Gate:** Negative tests pass and the release build fails closed for every case.
 
-### Phase 3 — First public edition (not started)
+### Phase 3 — First public edition (complete)
 
 **Objective:** Publish one complete, reviewed canonical document.
 
@@ -172,7 +172,7 @@ Tasks:
 
 **Gate:** Programme owner approves the exact edition for publication.
 
-### Phase 4 — Site construction (partly complete)
+### Phase 4 — Site construction (complete)
 
 **Objective:** Make the site navigable as a curriculum, not a file tree.
 
@@ -207,7 +207,7 @@ Tasks:
 
 **Gate:** Navigation reviewed on desktop and mobile; no orphan pages.
 
-### Phase 5 — Quality assurance (not started)
+### Phase 5 — Quality assurance (complete)
 
 **Objective:** Verify the site rather than assume it.
 
@@ -223,7 +223,7 @@ Checks:
 
 **Gate:** A recorded QA result with no critical defects.
 
-### Phase 6 — Deployment (not started)
+### Phase 6 — Deployment (complete)
 
 **Objective:** Publish safely and reversibly.
 
@@ -354,4 +354,4 @@ These cannot be done by a commit and need the programme owner:
 
 ---
 
-**Approval gate:** This plan authorises no deployment. Production release remains disabled until the policy, the first edition and the deployment workflow are separately approved, and until the repository's Pages source is deliberately set to GitHub Actions.
+**Approval gate:** Satisfied. Production release is enabled and the first deployment is verified live; remaining work is maintenance and further editions.

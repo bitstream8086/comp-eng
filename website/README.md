@@ -25,16 +25,17 @@ python scripts/verify_outputs.py preview
 python scripts/check_site_qa.py
 ~~~
 
-See `validation/pre-deployment-gates.md` for the recorded Phase 1 and Phase 2 results.
+See `validation/pre-deployment-gates.md` for the recorded validation and deployment results.
 
 ## Production build
 
 ~~~sh
 python scripts/prepare_site.py --mode release
 zensical build --clean
+python scripts/verify_outputs.py release
 ~~~
 
-A release build currently fails intentionally: production release is disabled in website/publication-manifest.yml and no entry has production publication approval. Do not enable it merely to make the command pass.
+A release build stages only entries recorded as `publish` with a matching content hash. It requires `release_enabled: true` in the manifest and runs through `.github/workflows/pages.yml`, which deploys to GitHub Pages from `main` only.
 
 ## Layout
 
@@ -44,4 +45,4 @@ A release build currently fails intentionally: production release is disabled in
 - publication-manifest.yml is the exact allowlist.
 - publication-policy.md defines the review and release rules.
 
-The website build workflow validates a preview build only. It does not deploy the site to GitHub Pages.
+The preview workflow (`.github/workflows/website-build.yml`) validates builds on pull requests and pushes. Production deployment runs only from `main` through `.github/workflows/pages.yml`.

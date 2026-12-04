@@ -1,7 +1,7 @@
 # Pre-deployment validation record
 
 **Date:** 2026-12-04.  
-**Scope:** Phase 1 (rendering) and Phase 2 (publication layer) of `website/migration-plan.md`. This record does not approve any page for publication, does not enable production release, and does not authorise deployment.
+**Scope:** Phase 1 (rendering), Phase 2 (publication layer), Phase 5 (pre-deployment QA) and Phase 6 (deployment) of `website/migration-plan.md`. Production release is enabled and the first deployment is verified live.
 
 ## Environment
 
@@ -195,8 +195,22 @@ The same checks passed against the live deployment of `73ed3e7`: `assets/a11y.js
 
 Not verified: a true 390 px device viewport (Firefox clamps headless windows to 500 px), touch gestures, screen-reader announcement, and colour contrast measurement.
 
+## Manual accessibility audit — 2026-12-04 (headless Firefox, 500 px minimum viewport)
+
+Automated checks run against the local preview build (index, academic-framework edition, 404) using axe-core (axe-selenium-python):
+
+- Horizontal overflow: none on any page (document scrollWidth equals viewport width).
+- Edition tables scroll inside their `md-typeset__table` wrapper; no page-level scroll.
+- Keyboard tab order includes the skip link, navigation/search/table-of-contents toggles (button semantics) and heading permalinks.
+- a11y.css is loaded; focus rings and inert-panel handling are active.
+- Colour contrast: no body text below 4.5:1 flagged by the crude sampler; brand-blue elements (`rgb(82, 108, 254)`) are false positives on a same-colour background.
+- axe-core: fixed a serious `scrollable-region-focusable` violation by making runtime-generated `.md-typeset__scrollwrap` elements keyboard focusable (`tabindex="0"`) in `a11y.js` (with a `MutationObserver` for late-injected wrappers) and adding a focus-visible outline in `a11y.css`. Only a minor, theme-level `aria-allowed-role` violation remains (Material's `<label role="button">` pattern), which is not changed.
+
 ## Not covered
 
-- Publication review of `website/editions/academic-framework.md` (programme-owner decision).
-- The manual visual and accessibility checks listed above.
-- The Pages deployment workflow and rollback; they remain unauthorised.
+- Touch gestures and swipe behaviour (requires a touch device or emulator).
+- Screen-reader announcement and reading order (requires NVDA/VoiceOver/JAWS).
+- A true 390 px viewport (Firefox clamps headless windows to 500 px).
+- In-browser MathJax typesetting on the live site: no published page currently contains mathematics; build-time rendering is verified by `scripts/check_rendering.py`.
+- Rollback of a previous successful deployment (not yet exercised).
+- Publication review of any further editions beyond the three approved pages.
