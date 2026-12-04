@@ -2,11 +2,13 @@
 
 **Status:** Provisional curriculum map draft — awaiting programme-owner review and approval. This is a planning allocation, not an approved degree plan.
 
-**Revision:** `0.1.0` (draft).
+**Revision:** `0.1.1` (review-corrected draft).
 
 **Authority:** Prepared under the approved Curriculum Bible. The academic framework remains the highest academic authority; the curriculum architecture, stream architecture, catalogue and prerequisite graph retain authority within their respective scopes.
 
 **Purpose:** Allocate all 45 courses in the approved catalogue across the four academic stages, show their stream roles and shared foundations, preserve the approved prerequisite structure, and connect course progression to the programme's graduation evidence.
+
+**Change note:** Review revision `0.1.1` corrects the recommended-preparation table structure and aligns all eleven entries with the approved catalogue. Course allocations, requirement classifications, hard prerequisites, capability mappings and deferred degree-plan decisions are unchanged.
 
 **Approval basis:** The full-text Curriculum Bible was approved by the programme owner on 2026-12-04. Its approved text revision is `draft-2`, pre-approval blob `21696ecd48c5984812bc2fddec725d538d63873a`; the approval record is in `governance/00-curriculum-bible.md`.
 
@@ -279,23 +281,23 @@ The hard-prerequisite column in each stage table reproduces the catalogue's decl
 
 ### 9.2 Important recommended-preparation relationships
 
-These are recommended preparation, not hard prerequisites. The course specifications must not turn them into hidden gates:
+These are recommended preparation, not hard prerequisites. Each course must teach any narrower knowledge needed for its own assessed outcomes; none of these recommendations may become a hidden entry gate.
 
-| Target course | Recommended preparation |
-|---|---|
-| `MTH-301` | `MTH-202` | Non-mandatory context only; the catalogue scope explicitly preserves entry without this full course as a hard gate. |
-| `MTH-302` | `MTH-301` | Non-mandatory context only; the catalogue scope explicitly preserves entry without this full course as a hard gate. |
-| `PHY-101` | `MTH-103` | Non-mandatory context only; the catalogue scope explicitly preserves entry without this full course as a hard gate. |
-| `PHY-202` | `MTH-202`, `MTH-203`, `PHY-202` | Non-mandatory context only; the catalogue scope explicitly preserves entry without this full course as a hard gate. |
-| `CSC-101` | `MTH-102` | Non-mandatory context only; the catalogue scope explicitly preserves entry without this full course as a hard gate. |
-| `CSC-302` | `CPE-201` | Non-mandatory context only; the catalogue scope explicitly preserves entry without this full course as a hard gate. |
-| `EEE-201` | `MTH-301` | Non-mandatory context only; the catalogue scope explicitly preserves entry without this full course as a hard gate. |
-| `EEE-202` | `CPE-101`, `EEE-202` | Non-mandatory context only; the catalogue scope explicitly preserves entry without this full course as a hard gate. |
-| `CPE-301` | `CPE-201`, `CPE-201` | Non-mandatory context only; the catalogue scope explicitly preserves entry without this full course as a hard gate. |
-| `SYS-201` | `CSC-202` | Non-mandatory context only; the catalogue scope explicitly preserves entry without this full course as a hard gate. |
-| `DES-101` | `HUM-101` | Non-mandatory context only; the catalogue scope explicitly preserves entry without this full course as a hard gate. |
+| Target course | Recommended preparation | Why it is useful; why it is not a gate |
+|---|---|---|
+| `MTH-301` | `MTH-202` | Broader linear-algebra and complex-method fluency; MTH-301 teaches the specific matrix, eigenvalue and complex methods required for its own outcomes. |
+| `MTH-302` | `MTH-301` | Helpful for numerical treatment of differential equations; it is not a concurrent-entry requirement. |
+| `PHY-101` | `MTH-103` | Useful for calculus-based extensions; the required mechanics and thermal-physics baseline is achievable from algebra and trigonometry. |
+| `PHY-202` | `MTH-202`, `MTH-203` | Broader linear-algebra, complex-method and probability fluency; PHY-202 teaches the focused quantum mathematics needed for its own outcomes. |
+| `CSC-101` | `MTH-102` | Supports logic and discrete reasoning; prior completion is not assumed for introductory C++ programming. |
+| `CSC-302` | `CPE-201` | Provides processor and instruction-set context; CSC-302 teaches a minimal abstract target machine and does not require the specific CPE-201 ISA. |
+| `EEE-201` | `MTH-301` | Useful for higher-order differential-equation, Laplace and state-space analysis; the required first-order circuit outcomes are taught within EEE-201. |
+| `EEE-202` | `CPE-101` | Provides digital-signal context; EEE-202 teaches the electrical logic-interface concepts it assesses and does not assume prior digital-logic design. |
+| `CPE-301` | `CPE-201` | Provides architecture context for examples; the required FPGA work uses general combinational and sequential designs, not a processor implementation. |
+| `SYS-201` | `CSC-202` | Provides software-construction workflow context; SYS-201 teaches the minimum development and verification practices needed for its own exercises. |
+| `DES-101` | `HUM-101` | Provides technical-communication and argument context; DES-101 teaches and assesses the requirements-writing conventions needed for its own outcomes. |
 
-The full rationale for each relationship remains in the approved catalogue. This map does not promote any recommendation into a hard prerequisite.
+The full relationship rationale remains in the approved catalogue. This map does not promote any recommendation into a hard prerequisite.
 
 ### 9.3 Placement notes
 
