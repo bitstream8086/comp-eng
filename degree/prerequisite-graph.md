@@ -459,6 +459,7 @@ The table in §6.6 is the accepted **baseline audit verdict** for the original P
 | Course nodes | 45 |
 | Prerequisite edges | 68 (down from 100) |
 | Corequisites | 0 (down from 6) |
+| Recommended-preparation relationships added by PC-03 | 5 |
 | Unknown prerequisite/corequisite codes | 0 |
 | Topological sort | All 45 nodes processed |
 | Cycles | 0 |
@@ -573,8 +574,6 @@ All sources below are MIT-owned official pages. The OCW syllabi are identified b
 
 ## 9. Approval gate
 
-Prompt 8 has produced this revised draft graph and validation report. PC-02 and the MTH-302 part of PC-03 have been applied to the Prompt 7 draft; no other conditional change has been applied. The catalogue remains **Draft — awaiting programme-owner approval**. This report also remains **Draft — awaiting programme-owner approval**.
+Prompt 8 has produced the revised draft catalogue graph and validation report. PC-01, PC-02 and PC-03 have been resolved and applied: the three programme courses remain independently designed; the 32 transitive edges have been removed; and all six former corequisite declarations have been reclassified as recommended preparation, leaving zero corequisites. The catalogue remains **Draft — awaiting programme-owner approval**. This report also remains **Draft — awaiting programme-owner approval**.
 
-The immediate unresolved programme-owner decision is whether MTH-202, MTH-301 and PHY-202 should explicitly adopt MIT 18.06, 18.03 and 8.04 as reference offerings (PC-01 Option A), or remain independently designed programme courses (Option B). The exact current MIT offering must be specified if Option A is selected.
-
-After that decision, resolve the observable PC-03, PC-04 and PC-05 criteria, apply only the accepted catalogue changes, and re-run the graph validation against the resulting exact catalogue revision. Do not proceed to Prompt 9, degree-plan construction or course specification generation until the catalogue and this graph have both been explicitly approved.
+The remaining decisions are PC-04 (the CPE-402 prerequisite and its checkable FPGA implementation condition) and PC-05 (the scope-dependent prerequisite gates). After those are resolved, update the catalogue only with the accepted decisions, regenerate the exact graph and repeat all six validation checks. Do not proceed to Prompt 9, degree-plan construction or course specification generation until both the catalogue and this graph have been explicitly approved.
