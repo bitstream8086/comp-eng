@@ -480,9 +480,9 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-04, GC-05, GC-08, GC-09, GC-10 — Digital systems design; Computer architecture; Hardware–software integration; Experimentation and measurement; Engineering design.
 - **Knowledge areas covered:** CPE-02 (CPE-02.3 through CPE-02.7); CPE-05 (CPE-05.2); SYS-03 (SYS-03.4, SYS-03.5); SYS-05 (SYS-05.1, SYS-05.2, SYS-05.3).
-- **Prerequisites:** `CPE-401`.
+- **Prerequisites:** `CPE-201`.
 - **Corequisites:** None.
-- **Scope:** Analyses advanced processor microarchitecture, memory hierarchy, parallel execution and architecture-level performance trade-offs using quantitative models and reproducible evaluation.
+- **Scope:** Analyses advanced processor microarchitecture, memory hierarchy, parallel execution and architecture-level performance trade-offs using quantitative models and reproducible evaluation. Required practical work is computational/virtual-laboratory modelling, simulation and quantitative performance evaluation. A synthesizable-Verilog submission or FPGA-target demonstration is not currently a required assessment component.
 
 
 ### SYS — Systems
