@@ -51,13 +51,13 @@ The outline is deliberately structural. It fixes the shape and authority of the 
 
 **Required content**
 
-1.1 **Identity statement.** One authoritative paragraph: the programme is an independent, degree-level Computer Engineering curriculum, organised by prerequisite progression rather than eight fixed semesters, presented in an MIT OCW Scholar-inspired independent-learning form, and unaccredited.
+1.1 **Identity statement.** One authoritative paragraph: the programme is an independent, degree-level Computer Engineering curriculum designed at the scope of a complete four-year undergraduate programme, organised by prerequisite progression rather than eight fixed semesters, presented in an MIT OCW Scholar-inspired independent-learning form, and unaccredited. The four-year description defines the intended breadth and depth of the curriculum; it is not a fixed calendar schedule or a promise that this learner will complete it within four years.
 
 1.2 **Academic scope.** The programme covers all eight domains, develops the thirteen graduate capabilities, reaches advanced Level 400 work, requires practical and design evidence in every stage, and includes a Stage 4 capstone and independent investigation. Scope is defined by capability and knowledge coverage, not by course count or calendar length.
 
 1.3 **Learner and operating context.** The programme is designed for a single independent learner with protected school obligations, constrained weekly capacity, a stated hardware budget in LKR, and free/FOSS-only resources. These facts constrain delivery, not academic standards.
 
-1.4 **Limitations and non-claims.** The Bible must state, without hedging, that the programme: confers no degree or accreditation; awards no transferable credit; makes no claim of equivalence to any institution's programme; guarantees no admission, employment or competition outcome; cannot certify physical measurements that were only simulated; and does not promise completion within four calendar years. The SLQF-derived workload convention is an internal planning reference, not SLQF approval.
+1.4 **Limitations and non-claims.** The Bible must state, without hedging, that the programme: confers no degree or accreditation; awards no transferable credit; makes no claim of equivalence to any institution's programme; guarantees no admission, employment or competition outcome; cannot certify physical measurements that were only simulated; and does not guarantee completion within four calendar years. The four-year scope is the curriculum's design scale, not a deadline, prescribed pace or guarantee of individual completion. The SLQF-derived workload convention is an internal planning reference, not SLQF approval.
 
 1.5 **Standing constraints.** The programme is free and FOSS only; excludes Windows-only and subscription tooling; keeps hardware spending within the recorded monthly LKR budget; uses safe low-voltage practical work only; requires the learner to mark their own assessments; and defines study by bounded outputs rather than clock targets, except the three permitted timed items.
 
@@ -129,7 +129,7 @@ The outline is deliberately structural. It fixes the shape and authority of the 
 
 4.2 **Prerequisite-driven ordering.** A stage begins when its prerequisite capabilities exist, not when a calendar says so. Calendar order follows the prerequisite graph; the graph never follows the calendar.
 
-4.3 **Stage entry and exit.** Each stage must state what knowledge must already exist to enter, and what integrated evidence must exist to leave. Exit evidence is capability evidence, not time served or units viewed.
+4.3 **Stage entry and exit.** Each stage must state the prerequisite knowledge and capabilities needed to begin its work, and the integrated evidence that demonstrates its intended capabilities. Derive these conditions from the approved academic framework, knowledge architecture, course catalogue and prerequisite graph. Stage boundaries organise and verify progression; they must not create additional course prerequisites, blanket course-access restrictions, calendar deadlines, prescribed durations, examinations, pass thresholds or sign-off requirements that are absent from those approved sources. Exit evidence is capability evidence, not time served or units viewed.
 
 4.4 **Levels are not stages.** The five course levels describe intellectual demand; the four stages describe progression. A Level 300 course may be reached in Stage 2 or Stage 3 depending on prerequisites. Neither is a calendar year.
 
@@ -138,6 +138,8 @@ The outline is deliberately structural. It fixes the shape and authority of the 
 4.6 **Stage 4 is not a collection of electives.** It must re-evidence the earlier capabilities in one substantial integrated project plus one independent investigation.
 
 4.7 **Progression integrity.** No stage may assume knowledge that has not been taught, declared as a prerequisite, or established through the approved self-study readiness route.
+
+4.8 **No implicit stage gates.** A stage-entry or stage-exit statement is descriptive unless its underlying requirement is already an approved prerequisite or capability requirement. It must not be used to block unrelated study or to introduce a new progression gate by implication. Any proposed additional mandatory gate—including a new assessment, threshold, approval or restriction—requires an explicit programme-owner decision and the appropriate amendment to the document that owns that rule before it can take effect.
 
 **Authoritative references:** `governance/00-academic-framework.md` §4; `degree/prerequisite-graph.md`; `governance/01-curriculum-architecture.md` §3.
 
