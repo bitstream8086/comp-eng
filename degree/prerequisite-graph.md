@@ -237,17 +237,19 @@ The three examples below were nevertheless checked as reference cases, because t
 
 The current MIT catalogue also lists 8.03 with Calculus II (GIR) and Physics II (GIR) as prerequisites. This makes 8.02-level physics an upstream requirement in the current 8.03 → 8.04 path, but it still does not make 8.02 a **direct** 8.04 prerequisite. This is another reason to preserve the distinction between direct and upstream dependencies.
 
-### 3.3 Conditional programme analogues — not yet approved mappings
+### 3.3 Possible subject analogues — no assumed programme alignment
 
-The following are close subject-matter analogues based on titles and scope. They are **not declared MIT course mappings in the catalogue**. The conditions below must not be converted into external formal-prerequisite claims unless the programme explicitly chooses and records the relevant MIT offering.
+The courses below have overlapping subject matter with these MIT offerings. This is a comparison of content and published requirements, **not** an assertion that the programme has adopted MIT course numbers. No MIT offering is a default target, and its formal prerequisite must not be treated as a universal mathematical or engineering necessity.
 
-| Programme course | Possible MIT analogue | Current catalogue relationship | Conditional programme readiness gate if that analogue is intended |
+| Programme course | Possible MIT subject | Official MIT requirement verified | Programme-level implication (only if that exact offering is deliberately selected) |
 |---|---|---|---|
-| \`MTH-202\` — Linear Algebra and Complex Methods | MIT \`18.06\` | Current: \`MTH-101\`, \`MTH-103\`. | Use \`MTH-201\` as the programme prerequisite if following the 18.06 requirement for multivariable / Calculus II-level preparation. Since \`MTH-201\` already requires \`MTH-103\`, direct \`MTH-101\` and \`MTH-103\` edges would be redundant. |
-| \`MTH-301\` — Differential Equations and Dynamical Systems | MIT \`18.03\` | Current: \`MTH-103\`, \`MTH-202\`; no corequisite. | Keep \`MTH-103\` as a programme prerequisite. Add \`MTH-201\` as a programme corequisite if adopting the older OCW structure. Do not require \`MTH-202\` merely because it is linear algebra: 18.06 is not a formal prerequisite for 18.03 in the cited OCW syllabus or current catalogue. |
-| \`PHY-202\` — Modern Physics and Quantum Foundations | Possible MIT \`8.04\` analogue | Current: \`PHY-201\`, \`MTH-202\`, \`MTH-203\`. | If following 8.04, the natural programme gates are \`PHY-201\` (provided its specification covers the required waves / E&M foundations) and \`MTH-301\`. \`MTH-201\` is upstream preparation through the proposed \`MTH-301\` corequisite, not a direct 8.04 prerequisite. \`MTH-202\` and \`MTH-203\` are not stated formal prerequisites for 8.04; keep them only if this programme's own outcomes independently justify them. |
+| \`MTH-202\` — Linear Algebra and Complex Methods | \`18.06\` — Linear Algebra | Current MIT catalogue: prerequisite **Calculus II (GIR)**. Spring 2010 OCW syllabus: prerequisite **18.02 Multivariable Calculus**. | For the current catalogue, a programme equivalent might be \`MTH-103\` only if its eventual syllabus covers the relevant Calculus II content. For the Spring 2010 OCW offering, \`MTH-201\` is the closer programme analogue to 18.02. Neither requirement proves that multivariable calculus is intrinsically necessary for the current MTH-202 scope. |
+| \`MTH-301\` — Differential Equations and Dynamical Systems | \`18.03\` — Differential Equations | Current MIT catalogue: **no formal prerequisite**; corequisite **Calculus II (GIR)**. Spring 2010 OCW syllabus: prerequisite **18.01**; corequisite **18.02**. | The old OCW structure could map to \`MTH-103\` as prerequisite and \`MTH-201\` as corequisite. The current listing does not support claiming either as a formal prerequisite. The programme must define its own calculus readiness from the MTH-301 scope. Linear algebra / 18.06 is not a formal prerequisite in either source checked. |
+| \`PHY-202\` — Modern Physics and Quantum Foundations | \`8.04\` — Quantum Physics I | Current MIT catalogue: prerequisites **8.03 and (18.03 or 18.032)**. Spring 2013 OCW syllabus: **8.03 (or 6.013) and 18.03 (or 18.034)**. | A programme analogue must show that \`PHY-201\` covers the necessary 8.03-level physics and that \`MTH-301\` covers the relevant differential-equation preparation. \`MTH-202\` and \`MTH-203\` are not direct formal prerequisites in the cited 8.04 offerings. Upstream physics/calculus preparation for MIT 8.03 is not a direct 8.04 prerequisite. |
 
-This comparison exposes a potential three-course mismatch: \`MTH-301\` currently requires \`MTH-202\`, while a possible \`PHY-202\` / 8.04 alignment would require \`MTH-301\`. If \`MTH-202\` is also aligned to 18.06, blindly adding the likely 8.04 dependency would produce an unnecessary path through linear algebra and could create a cycle if the mathematics relationships were changed inconsistently. The conditional corrections in §7 are designed to avoid that problem.
+For 8.04, the Spring 2013 syllabus discusses mechanics, electricity and magnetism, and waves at the level of 8.01, 8.02 and 8.03 as background. That statement is separate from its formal prerequisites. In particular, 8.02 and 18.02 must not be reported as direct 8.04 prerequisites merely because they can be upstream preparation for the required courses.
+
+The report therefore treats the MIT courses as optional comparators. It does not push the programme toward MIT alignment. The programme scope and learning outcomes determine internal readiness; an MIT course's requirement is copied only after the programme owner chooses the exact offering as a reference resource.
 
 ---
 
@@ -286,9 +288,9 @@ The audit is against the programme course scopes actually recorded in the catalo
 | \`MTH-102\` | \`MTH-101 → MTH-102\` — **KEEP**: establishes the algebraic and symbolic fluency expected in a first discrete-mathematics course. |
 | \`MTH-103\` | \`MTH-101 → MTH-103\` — **KEEP**: algebra, functions and trigonometry are the necessary precalculus foundation. |
 | \`MTH-201\` | \`MTH-103 → MTH-201\` — **KEEP**: single-variable calculus is the foundation for multivariable and vector calculus. |
-| \`MTH-202\` | \`MTH-101 → MTH-202\` — **REMOVE — REDUNDANT**: \`MTH-103\` already requires \`MTH-101\`. \`MTH-103 → MTH-202\` — **REVIEW**: this is not the stated 18.06 prerequisite if the course is intended to follow that MIT offering; \`MTH-201\` is the relevant multivariable / Calculus II-level preparation. |
+| \`MTH-202\` | \`MTH-101 → MTH-202\` — **REMOVE — REDUNDANT**: \`MTH-103\` already requires \`MTH-101\`; this edge was removed under PC-02. \`MTH-103 → MTH-202\` — **KEEP**: the present programme scope of linear algebra and complex methods does not require multivariable calculus. If the programme later chooses a particular MIT 18.06 offering as its reference, map that offering's exact formal preparation separately; the current catalogue and Spring 2010 OCW offering do not state the same requirement. |
 | \`MTH-203\` | \`MTH-102 → MTH-203\` — **KEEP**: sets, counting and logical reasoning support probability spaces and discrete probability. \`MTH-103 → MTH-203\` — **KEEP**: calculus supports continuous distributions and calculus-based probability/statistics. |
-| \`MTH-301\` | \`MTH-103 → MTH-301\` — **KEEP**: single-variable calculus is the essential basis for ordinary differential equations. \`MTH-202 → MTH-301\` — **REVIEW / PROPOSE REMOVE**: linear algebra may help with systems and state-space methods, but the catalogue does not show it as a necessary entry condition, and MIT 18.03 does not list 18.06 as a formal prerequisite. Teach the required matrix methods in the course or use a narrower readiness diagnostic; add \`MTH-201\` as a corequisite if adopting the historical OCW structure. |
+| \`MTH-301\` | \`MTH-103 → MTH-301\` — **KEEP AS THE BASELINE KNOWLEDGE DEPENDENCY**: single-variable calculus is the mathematical basis for ordinary differential equations. This direct edge was removed as transitive under PC-02 because the baseline catalogue also required \`MTH-202\`; restore it if the MTH-202 gate is removed. \`MTH-202 → MTH-301\` — **REVIEW AS A PROGRAMME-ONLY GATE**: retain only if an MTH-301 entry-unit assessment requires the learner to use MTH-202 vector-space, matrix or eigenstructure outcomes before MTH-301 teaches or refreshes them. Otherwise remove this gate, restore \`MTH-103\` as the prerequisite, and teach the narrower matrix methods needed for state-space analysis within MTH-301. MIT 18.03 does not make 18.06 a formal prerequisite. |
 | \`MTH-302\` | \`MTH-103 → MTH-302\` — **REMOVE — REDUNDANT**: \`MTH-202\` already requires \`MTH-103\`. \`MTH-202 → MTH-302\` — **KEEP**: linear algebra and complex/matrix methods are central to numerical linear algebra and scientific computing. \`CSC-101 → MTH-302\` — **KEEP**: the course explicitly requires reproducible computational work. |
 | \`MTH-303\` | \`MTH-201 → MTH-303\` — **KEEP**: calculus-based modelling and optimisation. \`MTH-203 → MTH-303\` — **KEEP**: uncertainty and statistical reasoning. \`MTH-302 → MTH-303\` — **KEEP**: numerical methods support computational optimisation and model validation. |
 
@@ -298,7 +300,7 @@ The audit is against the programme course scopes actually recorded in the catalo
 |---|---|
 | \`PHY-101\` | \`MTH-101 → PHY-101\` — **KEEP**: algebraic, functional and trigonometric fluency is necessary for introductory quantitative physics. |
 | \`PHY-201\` | \`PHY-101 → PHY-201\` — **KEEP**: prior mechanics and thermal-physics foundations. \`MTH-201 → PHY-201\` — **KEEP**: multivariable/vector calculus supports fields and integral theorems. |
-| \`PHY-202\` | \`PHY-201 → PHY-202\` — **KEEP**: E&M and wave foundations are relevant to modern and quantum physics. \`MTH-202 → PHY-202\` — **REVIEW**: it may be useful mathematical preparation, but it is not a formal prerequisite for MIT 8.04; retain it as a hard gate only if this programme's own quantum outcomes require the full course. \`MTH-203 → PHY-202\` — **REVIEW**: probability concepts are relevant to quantum measurement, but a full probability/statistics course is not stated as an 8.04 formal prerequisite; identify the exact outcomes that need it or teach the necessary probability within \`PHY-202\`. |
+| \`PHY-202\` | \`PHY-201 → PHY-202\` — **KEEP**: E&M and wave foundations are relevant to modern and quantum physics. \`MTH-202 → PHY-202\` — **REVIEW AS A PROGRAMME-ONLY GATE**: retain only if a required PHY-202 entry assessment uses vector-space, inner-product or eigenvalue methods from MTH-202 before PHY-202 teaches or refreshes them; otherwise teach the necessary quantum-state linear algebra within PHY-202. \`MTH-203 → PHY-202\` — **REVIEW AS A PROGRAMME-ONLY GATE**: retain only if a required PHY-202 entry assessment depends on probability/statistical methods at MTH-203 level before PHY-202 teaches or refreshes them; otherwise make it recommended preparation or teach the necessary probability within PHY-202. Neither edge is implied by MIT 8.04's direct formal prerequisites. |
 | \`PHY-301\` | \`PHY-101 → PHY-301\` — **REMOVE — REDUNDANT**: \`PHY-202\` already requires \`PHY-201\`, which requires \`PHY-101\`. \`PHY-202 → PHY-301\` — **KEEP**: quantum and modern-physics foundations support band and semiconductor physics. \`MTH-203 → PHY-301\` — **REMOVE — REDUNDANT**: \`PHY-202\` already requires \`MTH-203\`. |
 | \`PHY-401\` | \`PHY-202 → PHY-401\` — **REMOVE — REDUNDANT**: \`PHY-301\` already requires \`PHY-202\`. \`PHY-301 → PHY-401\` — **REMOVE — REDUNDANT**: the direct \`CPE-302\` path already includes \`EEE-202\`, which requires \`PHY-301\`. \`EEE-202 → PHY-401\` — **REMOVE — REDUNDANT**: \`CPE-302\` already requires \`EEE-202\`. \`EEE-301 → PHY-401\` — **REMOVE — REDUNDANT**: both \`EEE-302\` and \`EEE-401\` already require \`EEE-301\`. \`EEE-302 → PHY-401\` — **KEEP**: instrumentation and measurement are directly relevant to calibration, readout and benchmarking. \`EEE-401 → PHY-401\` — **KEEP**: control systems are relevant to device control and calibration. \`CPE-302 → PHY-401\` — **KEEP**: embedded control and hardware/software interfaces support the platform-engineering scope. |
 
@@ -484,27 +486,27 @@ The catalogue remains a draft. The following items remain unresolved and are not
 
 ### PC-01 — Decide whether to adopt three MIT offerings as explicit reference resources
 
-The catalogue currently does **not** adopt MIT course numbers. The programme's courses are independent courses unless the programme owner explicitly decides otherwise. MIT requirements must not be treated as a default standard or as proof of mathematical necessity.
+The catalogue currently does **not** adopt MIT course numbers. The programme's courses are independently designed unless the programme owner explicitly decides otherwise. An MIT prerequisite is a property of a selected MIT offering, not proof of a universal mathematical or engineering requirement.
 
-For the present MTH-202 scope, \`MTH-103 → MTH-202\` is **KEEP**: algebra, functions and single-variable calculus do not imply a need for multivariable calculus in order to study vector spaces, transformations, eigenstructure, inner products and complex methods. MIT 18.06's prerequisite is a property of that selected MIT course offering, not a universal prerequisite for linear algebra.
+For the current MTH-202 scope, \`MTH-103 → MTH-202\` is **KEEP**. Vector spaces, transformations, eigenstructure, inner products and complex methods do not inherently require multivariable calculus. The course may use MIT material as a resource without copying the associated formal prerequisite as a programme gate.
 
-There are two legitimate choices:
+There are two choices:
 
 **Option A — Explicit MIT resource alignment**
 
-If the programme owner elects to use the specific MIT offerings 18.06, 18.03 and 8.04 as the principal reference resources for MTH-202, MTH-301 and PHY-202, adopt the following programme relationships:
+If the programme owner elects to use MIT 18.06, 18.03 and 8.04 as explicit reference offerings, first identify the exact offering/version for each course. The official requirements differ between current catalogue entries and archived OCW terms:
 
-1. **MTH-202 / MIT 18.06:** change the programme prerequisite from \`MTH-103\` to \`MTH-201\`. The latter provides the multivariable / Calculus II-level preparation stated by the selected 18.06 offering. This is a chosen programme alignment, not a universal mathematical requirement for linear algebra.
-2. **MTH-301 / MIT 18.03:** use \`MTH-103\` as programme prerequisite. Do not use \`MTH-202\` as a prerequisite merely because it is linear algebra; 18.06 is not a formal prerequisite for 18.03 in the sources checked. If adopting the Spring 2010 / Fall 2011 OCW structure, \`MTH-201\` may be a corequisite. If adopting the current MIT catalogue entry, record its Calculus II (GIR) corequisite separately and decide whether the programme's \`MTH-201\` is its appropriate internal equivalent.
-3. **PHY-202 / MIT 8.04:** require \`PHY-201\` and \`MTH-301\` as the programme gate if following the cited Spring 2013 OCW offering's subject preparation and 18.03 prerequisite. Reclassify \`MTH-203\` as recommended preparation unless programme outcomes independently require completed probability/statistics before entry. Verify that \`PHY-201\` covers the necessary waves and E&M outcomes.
+1. **MTH-202 / MIT 18.06:** the current MIT catalogue states Calculus II (GIR); Spring 2010 OCW states 18.02 Multivariable Calculus. If using the current catalogue offering, \`MTH-103\` may be the programme equivalent only after its course specification verifies the full Calculus II preparation. If using Spring 2010 OCW, \`MTH-201\` is the closer analogue to 18.02. Do not select \`MTH-201\` by default or imply it is a universal linear-algebra prerequisite.
+2. **MTH-301 / MIT 18.03:** the current catalogue has no formal prerequisite and lists Calculus II (GIR) as a corequisite. Spring 2010 OCW states 18.01 prerequisite and 18.02 corequisite. For that historical offering, the programme analogues could be \`MTH-103\` prerequisite and \`MTH-201\` corequisite. If using the current catalogue, map its Calculus II corequisite only after confirming what preparation MTH-301 actually needs. Do not require \`MTH-202\` because MIT 18.06 is not a formal prerequisite for 18.03.
+3. **PHY-202 / MIT 8.04:** the current catalogue states 8.03 and either 18.03 or 18.032; Spring 2013 OCW states 8.03 (or 6.013) and 18.03 (or 18.034). \`PHY-201\` may be the programme analogue to the required physics course only if its specified learning outcomes cover the relevant 8.03-level foundations. \`MTH-301\` may be an analogue to 18.03 only if its specified syllabus matches the required differential-equation preparation. The exact programme gate must be justified from those mappings; neither \`MTH-202\` nor \`MTH-203\` should be imposed as a supposed 8.04 formal prerequisite.
 
-Record the exact MIT offering, term or catalogue year, official prerequisite, corequisite and recommended background separately. Do not use an archived OCW offering's rule as a statement about the current catalogue.
+The 18.06 / 18.03 / 8.04 course mappings and their programme equivalents must be recorded explicitly. A selected MIT offering's formal prerequisite, corequisite and recommended preparation must remain separate fields. Any stricter internal readiness gate must be labelled as a programme decision.
 
 **Option B — Keep all three as independently designed programme courses**
 
-Do not assign MIT course numbers as formal mappings. Keep \`MTH-103\` as the MTH-202 prerequisite. Retain any further programme prerequisite only when a stated entry-level outcome in the target course depends on knowledge not taught within that target course. For MTH-301 and PHY-202, apply the observable programme-only criteria in PC-05 below. MIT requirements remain comparative reference information only.
+Do not assign MIT course numbers as adopted mappings. Keep \`MTH-103\` as the MTH-202 prerequisite. Resolve the MTH-301 and PHY-202 gates using the observable programme-only conditions in PC-05. MIT requirements remain comparative reference information only.
 
-The choice is an explicit programme-owner decision. Neither option is assumed by this report.
+Neither option is assumed or preferred by this report.
 
 ### PC-02 — Remove the 32 transitive edges
 
@@ -551,13 +553,13 @@ A topic's appearance in a course is not, by itself, sufficient for a hard prereq
 
 A what-if cycle check was run on the **current 68-edge graph** after the applied PC-02 and MTH-302 changes. The test exhaustively enumerated the alternative branches below. Corequisites are recorded separately and are not treated as prerequisite arrows.
 
-- **Option A (MIT alignment):** the three PC-01 relationship changes described above are applied.
+- **Option A (illustrative historical-OCW alignment bundle):** the tested graph models the candidate changes `MTH-202 ← MTH-201`, `MTH-301 ← MTH-103` with `MTH-201` corequisite, and `PHY-202 ← PHY-201, MTH-301`. This is one possible programme mapping based on the historical OCW requirements, not a model of every possible current-catalogue alignment. If the programme owner selects the current MIT catalogue rather than those archived offerings, rerun the exact graph test after mapping the current Calculus II / Physics II requirements to programme outcomes.
 - **Option B (independent courses):** the existing MTH-202, MTH-301 and PHY-202 relationships remain subject to the three observable tests in PC-05.
 - Each relevant conditional PC-05 edge is enumerated as either retained (criterion met) or removed (criterion not met).
 - CPE-402 is tested both without CPE-301 and with CPE-301 as an additional prerequisite under the FPGA assessment condition.
 - PC-02 remains applied in all branches.
 
-**Results:**
+**Results for the stated historical-OCW candidate bundle and independent-course alternative:**
 
 | Scenario family | Conditional edges varied | Variants tested | Prerequisite-edge count across variants | Cycles |
 |---|---:|---:|---:|---:|
