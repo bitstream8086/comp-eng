@@ -67,12 +67,12 @@ degree.
 | 3 | Knowledge architecture: eight-domain topic dependency graph | **Approved 2026-12-03 — Prompt 6** |
 | 4 | Course catalogue: named and coded courses mapped to the knowledge graph | **Approved 2026-12-04 — Prompt 7** |
 | 5 | Prerequisite graph: validate course dependencies and external prerequisites | **Approved 2026-12-04 — Prompt 8** |
-| 6 | Full Curriculum Bible | **draft committed; awaiting programme-owner approval** |
-| 7 | Provisional four-stage curriculum map for all 45 courses | after full Bible approval |
+| 6 | Full Curriculum Bible | **approved 2026-12-04** |
+| 7 | Provisional four-stage curriculum map for all 45 courses | authorised after Bible approval; current deliverable |
 | 8 | Course specifications and learning materials | after curriculum-map approval |
 | 9 | Degree plan and programme audit | after curriculum map and course-definition work |
 
-Nothing downstream of a gate is treated as approved before that gate is approved. Prompt 7's 45-course catalogue and Prompt 8's regenerated prerequisite graph were both explicitly approved by the programme owner on 2026-12-04. PC-01 through PC-05 are applied: the three mathematics/physics courses remain independently designed; 32 baseline redundant edges were removed, with necessary foundations restored; all former corequisites became recommended preparation; CPE-402 requires CPE-201 only; and the six scope-dependent tests were resolved with in-course teaching boundaries recorded. The final graph has 66 hard prerequisites, zero corequisites, 12 recommended-preparation relationships, no dangling references, no cycles and no redundant edges. The Curriculum Bible outline (revision 0.1.0) was explicitly approved on 2026-12-04. The full-text Curriculum Bible is now drafted at `governance/00-curriculum-bible.md` and awaits its own programme-owner approval. After that approval, the next deliverable is a provisional four-stage curriculum map; the map must precede degree-plan allocation. Month 1 is never written before the Study Bible it derives from.
+Nothing downstream of a gate is treated as approved before that gate is approved. Prompt 7's 45-course catalogue and Prompt 8's regenerated prerequisite graph were both explicitly approved by the programme owner on 2026-12-04. PC-01 through PC-05 are applied: the three mathematics/physics courses remain independently designed; 32 baseline redundant edges were removed, with necessary foundations restored; all former corequisites became recommended preparation; CPE-402 requires CPE-201 only; and the six scope-dependent tests were resolved with in-course teaching boundaries recorded. The final graph has 66 hard prerequisites, zero corequisites, 12 recommended-preparation relationships, no dangling references, no cycles and no redundant edges. The Curriculum Bible outline (revision 0.1.0) was explicitly approved on 2026-12-04. The completed full-text Curriculum Bible was approved by the programme owner on 2026-12-04; its approved text is revision `draft-2`, blob `21696ecd48c5984812bc2fddec725d538d63873a`, with the approval recorded in `governance/00-curriculum-bible.md`. The next deliverable is the provisional four-stage curriculum map; the map must precede degree-plan allocation. Month 1 is never written before the Study Bible it derives from.
 
 ---
 
@@ -127,7 +127,7 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 |---|---|
 | `programme/00-bible.md` | **Corrected consistency edition; ready for approval audit, not approved.** Month 1 is not included. |
 | `programme/01-first-month.md` | **Superseded draft; not an active schedule and not approved.** Rebuild against the approved Study Bible before use. |
-| `governance/00-curriculum-bible.md` | **Full-text Curriculum Bible draft (`draft-1`) — awaiting programme-owner approval.** Its outline, revision 0.1.0, was approved 2026-12-04; approval of the full text is a separate gate. Distinct from `programme/00-bible.md` (the personal Study Bible). |
+| `governance/00-curriculum-bible.md` | **Approved full-text Curriculum Bible — approved 2026-12-04.** Approved text revision `draft-2`, blob `21696ecd48c5984812bc2fddec725d538d63873a`. Distinct from `programme/00-bible.md` (the personal Study Bible). |
 | `governance/00-academic-framework.md` | **Approved 2026-12-03**, with programme-owner corrections of the same date: thirteen graduate capabilities, eight domains, four-year progression, five principles, Q as a supporting specialisation. |
 | `governance/01-curriculum-architecture.md` | **Approved 2026-12-03**, including the §§2.4 and 10 amendment defining seven course lifecycle statuses, transition rules and semantic versioning. |
 | `programme/02-streams.md` | **Approved 2026-12-03 — Prompt 4.** Four-stream architecture with CE, Q, CP and LANG capabilities/outcomes, progression, evidence, review criteria and eight-domain mapping. |
@@ -161,7 +161,7 @@ The Curriculum Bible outline was approved on 2026-12-04 and authorises the full 
 ```
 README.md                          this index
 governance/                        the academic framework and the rules above courses
-  00-curriculum-bible.md           governing programme structure and authority map — approved outline
+  00-curriculum-bible.md           governing programme structure and authority map — approved full text
   00-academic-framework.md         identity, capabilities, domains, progression — approved
   01-curriculum-architecture.md    course identity, levels, credits, prerequisites, lifecycle and versioning — approved
   02-course-generation-standard.md          complete assembled course-generation standard, §§1–13 — approved
