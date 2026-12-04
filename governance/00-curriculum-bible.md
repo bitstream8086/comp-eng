@@ -721,7 +721,7 @@ This register records the repository state at the time of this draft. **Approved
 | Document | Status |
 |---|---|
 | This file, `governance/00-curriculum-bible.md` | **Approved full-text Curriculum Bible — approved 2026-12-04.** The approved text is revision `draft-2`, blob `21696ecd48c5984812bc2fddec725d538d63873a`. |
-| `degree/curriculum-map.md` | **Not yet created.** The next curriculum-planning deliverable after approval of this full Bible is a provisional four-stage map for all 45 courses. |
+| `degree/curriculum-map.md` | **Approved 2026-12-04 — revision `0.1.1`.** All 45 catalogue courses are allocated once across four stages; all 66 approved prerequisite edges are preserved; approval is recorded against pre-approval blob `21b6fead90b9f1e3e7a3b24aa38baa53fd5a4ccc`. The Stage 4 elective group remains a degree-planning dependency. |
 | `programme/00-bible.md` (Study Bible) | Corrected consistency edition; ready for approval audit, not approved. |
 | `programme/01-first-month.md` | Superseded draft; not an active schedule and not approved. It must be rebuilt against the approved Study Bible before use. |
 | `programme/tracker.csv` | Existing blank four-week tracker scaffold; operational record, not an approved schedule or governing document. |
@@ -730,9 +730,8 @@ This register records the repository state at the time of this draft. **Approved
 
 | Output | Status |
 |---|---|
-| Provisional curriculum map | To be drafted after approval of this Bible. |
-| Degree plan | Not yet created; it follows the approved curriculum map. |
-| Individual course specifications and learning materials | Not yet created; each requires its own generation, audit and approval process. |
+| Degree plan | Not yet created; it follows the approved map and sufficiently complete course-definition work. Course and programme credit/workload totals must wait for defensible course workload estimates. |
+| Individual course specifications and learning materials | Not yet created; each requires its own nine-stage generation, validation and approval process. |
 
 **Separate publication status**
 
@@ -776,6 +775,8 @@ Approval does not approve the Study Bible, Month 1 schedule, curriculum map, deg
 After the completed Curriculum Bible is explicitly approved, the next programme-planning deliverable is a **provisional four-stage curriculum map** at `degree/curriculum-map.md`. It will allocate the 45 approved courses to the four academic stages and show how CE, Q, CP and LANG progress; distinguish shared foundations from specialisation requirements; clarify required, elective and optional structure; place the two DES-401 capstone components in Stage 4; and map graduation requirements to competency evidence.
 
 That map must preserve the approved catalogue and 66-edge prerequisite graph. It must not prematurely fix semesters, calendar dates, total credit volume or workload. Once reviewed and approved, it can serve as the basis for the later degree plan.
+
+**Completion of this gate:** The programme owner approved `degree/curriculum-map.md` revision `0.1.1` on 2026-12-04, against the exact pre-approval content blob `21b6fead90b9f1e3e7a3b24aa38baa53fd5a4ccc`. The map is now an approved stage-allocation record. The next production work is the individual course specifications and learning materials, each following the approved nine-stage course-generation workflow. The detailed degree plan follows when those course definitions provide sound scope, assessment and workload estimates; it must not invent credit totals, semesters or workload before that evidence exists.
 
 ### 12.5 Programme-owner decision
 
