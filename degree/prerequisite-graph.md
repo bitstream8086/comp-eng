@@ -377,7 +377,7 @@ Corequisites are not included in that DAG calculation. They describe concurrent 
 
 **PASS at catalogue-graph level.** Every referenced prerequisite code exists, the recommended-preparation references resolve, and no corequisites remain. There are six legitimate roots, and the graph has a coherent progression from foundational mathematics, programming, design and communication into later technical courses.
 
-This is a structural result, not proof that all eventual course outcomes are taught. Course specifications must still identify each required knowledge item and its readiness evidence. The conditional MIT analogue review identifies three relationships that should be resolved before detailed course specifications are generated.
+This is a structural result, not proof that all eventual course outcomes are taught. Course specifications must still identify each required knowledge item and its readiness evidence. The remaining scope-dependent relationships are the PC-05 items listed in §7; PC-01 is resolved and no MIT course mapping is adopted.
 
 ### 6.3 Unjustified or over-strong prerequisites
 
@@ -524,7 +524,7 @@ The CPE-402 catalogue entry specifies:
 - Delivery: Scholar self-study, text-led and computational/virtual laboratory.
 - Scope: advanced processor microarchitecture, memory hierarchy, parallel execution and architecture-level performance trade-offs using quantitative models and reproducible evaluation.
 
-It does **not** specify a required submission in which the learner writes synthesizable Verilog and demonstrates it on an FPGA target. The required practical work recorded in the catalogue is computational/virtual-laboratory modelling, simulation and quantitative performance evaluation. No physical FPGA implementation is asserted.
+No individual CPE-402 course specification or assessment instrument has been generated yet; the catalogue is the current authority for the course's required practical scope. It specifies computational/virtual-laboratory delivery and reproducible quantitative evaluation, but does **not** specify a required submission in which the learner writes synthesizable Verilog and demonstrates it on an FPGA target. The catalogue therefore records the practical direction as modelling, simulation and quantitative performance evaluation, with task-level assessment design deferred to the course specification. No FPGA implementation is asserted.
 
 Therefore the catalogue now records:
 
