@@ -179,7 +179,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Knowledge areas covered:** PHY-01; PHY-04.
 - **Prerequisites:** `MTH-101`.
 - **Corequisites:** None.
-- **Recommended preparation:** `MTH-103` — useful for calculus-based extensions to mechanics and thermal modelling, but the required entry knowledge is algebra, functions and trigonometry from `MTH-101`; any calculus method needed for a required outcome must be taught within `PHY-101` before its assessed use.
+- **Recommended preparation:** `MTH-103` — useful for calculus-based extensions to mechanics and thermal modelling, but the required entry knowledge is algebra, functions and trigonometry; any calculus method needed for a required outcome must be taught within this course before its assessed use.
 - **Scope:** Explains motion, forces, energy, momentum, rotation, oscillations, heat transfer and thermodynamic behaviour using quantitative models. Required baseline outcomes are achievable from algebraic and trigonometric foundations; calculus-based methods may enrich the treatment but are not assumed at entry.
 
 #### PHY-201 — Electricity, Magnetism, Waves and Optics
@@ -252,7 +252,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Knowledge areas covered:** CSC-01; CSC-06 (CSC-06.1, CSC-06.2).
 - **Prerequisites:** `MTH-101`.
 - **Corequisites:** None.
-- **Recommended preparation:** `MTH-102` — useful for logic, sets and discrete reasoning, but not assumed for introductory C++ programming; `CSC-101` teaches the programming logic required by its own outcomes.
+- **Recommended preparation:** `MTH-102` — useful for logic, sets and discrete reasoning, but not assumed for introductory C++ programming; this course teaches the programming logic required by its own outcomes.
 - **Scope:** Develops computational thinking and C++17 program construction alongside binary, numeric and text representation, tracing and basic correctness.
 
 #### CSC-201 — Data Structures and Algorithmic Foundations
@@ -339,7 +339,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Knowledge areas covered:** EEE-01; MTH-10 (MTH-10.2).
 - **Prerequisites:** `PHY-201`, `MTH-202`.
 - **Corequisites:** None.
-- **Recommended preparation:** `MTH-301` — useful for deeper differential-equation treatment of circuit dynamics, but not required for entry or for the baseline transient outcomes in `EEE-201`.
+- **Recommended preparation:** `MTH-301` — useful for deeper differential-equation treatment of circuit dynamics, but not required for entry or for the baseline transient outcomes in this course.
 - **Scope:** Develops quantitative analysis of low-voltage networks, circuit laws, network theorems, first-order transients, phasors, loading and circuit models. The course specification must teach the methods required for its assessed first-order transient work; higher-order differential-equation, Laplace-transform and state-space analysis belongs in later courses whose prerequisites include `MTH-301`.
 
 #### EEE-202 — Electronic Devices and Circuits
@@ -499,7 +499,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Knowledge areas covered:** SYS-01.
 - **Prerequisites:** `CPE-201`.
 - **Corequisites:** None.
-- **Recommended preparation:** `CSC-202` — useful for modular software construction, version control, build workflows, testing and maintenance, but not required for entry; `SYS-201` must teach or specify the minimum development practices needed for its own exercises.
+- **Recommended preparation:** `CSC-202` — useful for modular software construction, version control, build workflows, testing and maintenance, but not required for entry; this course must teach or specify the minimum development practices needed for its own exercises.
 - **Scope:** Uses systems C and low-level interfaces to explain memory, machine representation, compilation, linking and hardware-facing software behaviour. The course specification must provide the minimum build, debugging and verification practices needed for its own assessed work rather than assume prior completion of `CSC-202`.
 
 #### SYS-301 — Operating Systems and Concurrency
@@ -573,7 +573,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Knowledge areas covered:** DES-01; DES-02.
 - **Prerequisites:** None.
 - **Corequisites:** None.
-- **Recommended preparation:** `HUM-101` — useful for technical explanation, evidence-based argument and clear documentation, but not required for entry; `DES-101` teaches the requirements-writing and specification conventions needed for its own outcomes.
+- **Recommended preparation:** `HUM-101` — useful for technical explanation, evidence-based argument and clear documentation, but not required for entry; this course teaches the requirements-writing and specification conventions needed for its own outcomes.
 - **Scope:** Converts a need into a bounded problem, verifiable requirements, system architecture and justified design representations. The course specification must teach and assess its own requirements-writing conventions rather than assume prior completion of `HUM-101`.
 
 #### DES-301 — Build, Test, Verification and Validation
