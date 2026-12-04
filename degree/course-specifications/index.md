@@ -9,7 +9,9 @@ This directory contains one course-specific planning baseline for every course i
 
 **Drafted:** curriculum justification, prerequisite record, draft measurable outcomes, scope and syllabus units/subtopics (workflow Stages 1–5).
 
-**Not completed:** complete instruction and unit/session materials (Stage 6); actual assessment instruments, marks, verified answers and rubrics (Stage 7); formal Stage 8 audits; Stage 9 programme-owner approval/publication. Canonical unit, laboratory, project and assessment templates are referenced for later outputs; component records have not been represented as completed.
+**Stage 6 complete for the first course:** MTH-101 now has two unit records and seven fully specified sessions, plus a provider-checked free resource. MTH-101 is `developing`; its Stage 7 assessments, independent audits and Stage 9 approval remain outstanding.
+
+**Not completed for the remaining 44 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
 
 All lifecycle states remain planned. No internal credit values or notional workload hours are assigned because actual activity/assessment inventories do not yet exist. No external resources, URLs, software versions, calculations, code outputs, measurements or reproducibility claims are represented as verified.
 
@@ -34,18 +36,13 @@ The approved catalogue and knowledge architecture govern identity and mapped con
 |---|---:|
 | Catalogue courses | 45 |
 | Course specification files | 45 |
-| Required | 44 |
-| Optional | 1 |
-| Elective | 0 |
-| Hard prerequisite edges | 66 |
-| Corequisite relationships | 0 |
-| Recommended-preparation relationships | 15 |
-| Course-to-knowledge-area occurrences | 85 |
-| Mapped subtopic occurrences (including approved overlap) | 358 |
-| Planned syllabus units | 80 |
-| Draft learning outcomes | 160 |
-| Stage 1 / 2 / 3 / 4 courses | 11 / 11 / 16 / 7 |
-| Level 100 / 200 / 300 / 400 courses | 11 / 12 / 15 / 7 |
+| Stage 6 instructional packages complete | 1 |
+| Learning unit records created | 2 |
+| Learning sessions created | 7 |
+| Stage 7 assessment instruments completed | 0 |
+| Formal Stage 8 audits completed | 0 |
+| Courses approved | 0 |
+| Courses active | 0 |
 
 The stage-aware topological sort placed every hard prerequisite before its dependent course. All 45 catalogue IDs appear once; catalogue relationships match all 66 edges in the approved graph. The order below is used for generation, not a study timetable.
 
@@ -99,7 +96,7 @@ The stage-aware topological sort placed every hard prerequisite before its depen
 
 ## 5. QA and approval state
 
-Every course file contains five preliminary audit-readiness entries: Academic, Curriculum, Pedagogical, Assessment and Technical. Each is NEEDS REVIEW with missing evidence and corrective action stated. These are not completed Stage 8 audits.
+Every course file contains five preliminary audit-readiness entries. MTH-101 has Stage 6 materials but remains NEEDS REVIEW pending Stage 7 and independent validation; the other 44 courses remain at their earlier planning stage. These are not completed Stage 8 audits.
 
 | State | Count |
 |---|---:|
