@@ -1,11 +1,11 @@
 # Prerequisite graph and validation report
 
-**Status:** Draft — Prompt 8; awaiting programme-owner approval.  
-**Source catalogue:** `degree/course-catalogue.md`, SHA `7cfaea8ef0f1f28c2bc993af476b870f0f009534` (read from `main`).  
+**Status:** Approved — Prompt 8; programme-owner approval recorded 2026-12-04.  
+**Source catalogue:** `degree/course-catalogue.md`, SHA `e50e7a7b17fd4275930a415803d69e4691aaa204` (read from `main`; approved 2026-12-04).  
 **Governing architecture:** `governance/01-curriculum-architecture.md`, SHA `be804b604a0f4f1500da6caa24f6bfc5fb82c258`.  
-**Scope:** Exact prerequisite-graph regeneration and six-check validation of the current Prompt 7 draft after programme-owner decisions PC-01 through PC-05. The catalogue remains unapproved; this audit does not approve it.
+**Scope:** Exact prerequisite-graph regeneration and six-check validation of the revised Prompt 7 catalogue after programme-owner decisions PC-01 through PC-05. Both the catalogue and this graph were explicitly approved by the programme owner on 2026-12-04.
 
-This graph is regenerated directly from the exact Prompt 7 catalogue revision identified above. PC-01 through PC-05 are applied; both catalogue and report remain drafts until their separate approval gates are passed.
+This graph was regenerated directly from the exact Prompt 7 catalogue revision identified above. PC-01 through PC-05 are applied. The programme owner approved both the catalogue and this graph on 2026-12-04; this report records the approved graph revision.
 
 ---
 
@@ -506,7 +506,7 @@ The programme owner has selected and applied:
 - **PC-02:** all 32 transitive prerequisite edges removed from the catalogue.
 - **PC-03:** MTH-301 changed from corequisite to recommended preparation for MTH-302; all five remaining former corequisites were also reclassified as recommended preparation under the observable criteria in §4. The live catalogue now has zero corequisites.
 
-The catalogue remains a draft. The following items remain unresolved and are not applied.
+The catalogue's PC-01 through PC-05 decisions are applied and the revised catalogue has been approved. The following subsections preserve the decision record; they are not unresolved proposals.
 
 ### PC-01 — Keep the three courses independently designed
 
@@ -608,6 +608,6 @@ All sources below are MIT-owned official pages. The OCW syllabi are identified b
 
 ## 9. Approval gate
 
-Prompt 8 has produced the revised draft catalogue graph and validation report. PC-01 through PC-05 have been resolved and applied: the three programme courses remain independently designed; the 32 transitive edges have been removed; all six former corequisite declarations have been reclassified as recommended preparation, leaving zero corequisites; CPE-402 requires CPE-201 only; and the six scope-dependent PC-05 cases have been settled with their foundations restored where necessary. The final draft graph has 66 prerequisite edges, zero corequisites, 12 recommended-preparation relationships, no cycles and no redundant edges. The catalogue remains **Draft — awaiting programme-owner approval**. This report also remains **Draft — awaiting programme-owner approval**.
+Prompt 8 was approved by the programme owner on 2026-12-04, together with the revised Prompt 7 catalogue. PC-01 through PC-05 are resolved and applied: the three programme courses remain independently designed; the 32 baseline transitive edges were removed and necessary foundations restored where required; all six former corequisite declarations are recommended preparation, leaving zero corequisites; CPE-402 requires CPE-201 only; and all six scope-dependent cases were settled. The approved graph has 66 prerequisite edges, zero corequisites, 12 recommended-preparation relationships, no dangling references, cycles or redundant edges. The exact source catalogue SHA is recorded at the top of this report.
 
-Prompt 8 is ready for programme-owner review. Do not proceed to Prompt 9, degree-plan construction or course specification generation until both the catalogue and this graph have been explicitly approved.
+**Approval record:** Prompt 8 prerequisite graph and validation report approved by the programme owner on 2026-12-04. Prompt 9 is now unblocked, but has not been started by this approval-recording operation.
