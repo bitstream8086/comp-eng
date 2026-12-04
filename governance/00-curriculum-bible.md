@@ -2,11 +2,11 @@
 
 **Status:** Draft full-text Curriculum Bible — awaiting programme-owner review and approval. This document is not approved. Its governing outline, revision 0.1.0, was explicitly approved by the programme owner on 2026-12-04. Approval of the outline authorised this drafting work; it did not approve this completed text.
 
-**Draft identifier:** \`draft-1\` (unapproved).
+**Draft identifier:** `draft-1` (unapproved).
 
-**Approved outline basis:** \`governance/00-curriculum-bible.md\`, outline revision \`0.1.0\`, approved at commit \`fc1581b99957e7dc7846529544e1b38d8dbe7752\` — correction: the exact outline approval commit is \`fc1581b99957e7dc7846529544a6e0e42281ef5d\`, with file blob \`6ce3d2450e18cfc98e100117f68e91bee615e9ab\`. Git history preserves that approved outline revision.
+**Approved outline basis:** `governance/00-curriculum-bible.md`, outline revision `0.1.0`, approved at commit `fc1581b99957e7dc7846529544a6e0e42281ef5d`, with file blob `6ce3d2450e18cfc98e100117f68e91bee615e9ab`. Git history preserves that approved outline revision.
 
-**Identity:** This is the **Curriculum Bible**, the governing integrative document for the complete independent Computer Engineering programme. It is not the **Study Bible**. \`programme/00-bible.md\` is the learner's personal operating plan. The Curriculum Bible governs academic programme structure, evidence, document relationships and revision; the Study Bible governs how the learner organises study and operational work. Neither substitutes for the other.
+**Identity:** This is the **Curriculum Bible**, the governing integrative document for the complete independent Computer Engineering programme. It is not the **Study Bible**. `programme/00-bible.md` is the learner's personal operating plan. The Curriculum Bible governs academic programme structure, evidence, document relationships and revision; the Study Bible governs how the learner organises study and operational work. Neither substitutes for the other.
 
 **Purpose:** State the programme's governing identity, educational commitments, academic structure, competence and completion expectations, and document-authority rules. It integrates approved academic documents without replacing the specialised rules they own.
 
@@ -67,7 +67,7 @@ These are delivery and learner-context constraints. They do not create additiona
 
 The programme exists to develop a learner who can understand an interconnected computing system, analyse how its hardware and software work together, change it to meet a need, build components and systems independently, and explain and evidence the engineering decisions and results. Mathematical and scientific reasoning, design, communication, research and intellectual breadth are integral to that purpose.
 
-**Authority:** \`governance/00-academic-framework.md\` §1; \`sources/programme-brief.md\`; \`sources/clarification.md\`; \`README.md\` — Standing constraints.
+**Authority:** `governance/00-academic-framework.md` §1; `sources/programme-brief.md`; `sources/clarification.md`; `README.md` — Standing constraints.
 
 **Boundary:** This section does not name courses, allocate courses to stages or dates, prescribe a weekly schedule, set programme credit totals or claim external accreditation.
 
@@ -85,7 +85,7 @@ The five principles approved in the academic framework govern every course, asse
 4. **GP-04 — Hardware–software integration.** The hardware/software boundary is central to the programme and must be explicitly understood and evidenced.
 5. **GP-05 — Intellectual breadth.** Design, communication and independent investigation are required, not optional additions.
 
-These are the framework's governing principles, not new or reworded principles created by this Bible. The full authoritative formulations remain in \`governance/00-academic-framework.md\` §6.
+These are the framework's governing principles, not new or reworded principles created by this Bible. The full authoritative formulations remain in `governance/00-academic-framework.md` §6.
 
 ### 2.2 Graduate capability set
 
@@ -115,7 +115,7 @@ Every course must identify the capability or capabilities it develops and the le
 
 Every capability must be developed by at least one domain and demonstrated by retained evidence somewhere in the programme. The programme-level audit must be able to trace each capability through:
 
-\`capability → domain contribution → course outcome → instruction and practice → assessment → retained evidence\`
+`capability → domain contribution → course outcome → instruction and practice → assessment → retained evidence`
 
 The exact course-level mapping and assessment instruments belong to the course specifications and their approved templates.
 
@@ -137,7 +137,7 @@ A graduate must demonstrate engineering capability and the broader work that mak
 
 GC-13 is evidenced through LANG and its approved outcomes. It is not replaced by the engineering capstone or by general technical writing.
 
-**Authority:** \`governance/00-academic-framework.md\` §§2, 6; \`programme/02-streams.md\`; \`governance/02-course-generation-standard.md\`; canonical course and assessment templates.
+**Authority:** `governance/00-academic-framework.md` §§2, 6; `programme/02-streams.md`; `governance/02-course-generation-standard.md`; canonical course and assessment templates.
 
 **Boundary:** This Bible does not create additional graduate capabilities or duplicate course-to-capability maps. Course specifications own the detailed outcome and evidence mapping.
 
@@ -198,7 +198,7 @@ School subjects, school examinations, O/L English and O/L Literature remain in t
 
 CE remains primary when study capacity is constrained. Q remains supporting and may deepen as prerequisites permit without becoming an equal second major. CP and LANG retain their approved roles but may not silently displace the CE progression. German remains above French; French is reduced or stopped before German or English is displaced. School obligations remain protected.
 
-**Authority:** \`governance/00-academic-framework.md\` §§3, 5; \`programme/02-streams.md\`; \`degree/knowledge-architecture.md\`; \`degree/course-catalogue.md\`.
+**Authority:** `governance/00-academic-framework.md` §§3, 5; `programme/02-streams.md`; `degree/knowledge-architecture.md`; `degree/course-catalogue.md`.
 
 **Boundary:** This Bible does not assign courses to individual stages, create extra stream queues or set weekly allocations. Those operational allocations belong to later planning documents.
 
@@ -245,11 +245,11 @@ Every stage must contain at least one artefact combining a hardware element, a s
 
 ### 4.6 Stage 4 and the capstone
 
-Stage 4 is not a collection of unrelated advanced courses. It includes the required \`DES-401\` capstone, with a substantial integrated engineering project and a distinct independent investigation. The two components form one capstone submission package but have separate outcomes, deliverables and assessment criteria. The engineering project does not substitute for the investigation, and the investigation does not substitute for the engineering build and verification.
+Stage 4 is not a collection of unrelated advanced courses. It includes the required `DES-401` capstone, with a substantial integrated engineering project and a distinct independent investigation. The two components form one capstone submission package but have separate outcomes, deliverables and assessment criteria. The engineering project does not substitute for the investigation, and the investigation does not substitute for the engineering build and verification.
 
 The package re-evidences GC-01 through GC-12 through the appropriate component evidence. GC-13 remains separately evidenced through LANG. The detailed evidence split is specified in §9.
 
-**Authority:** \`governance/00-academic-framework.md\` §4; \`degree/knowledge-architecture.md\`; \`degree/course-catalogue.md\`; \`degree/prerequisite-graph.md\`; \`programme/02-streams.md\`.
+**Authority:** `governance/00-academic-framework.md` §4; `degree/knowledge-architecture.md`; `degree/course-catalogue.md`; `degree/prerequisite-graph.md`; `programme/02-streams.md`.
 
 **Boundary:** This Bible does not assign any of the 45 courses to a stage. That is the next separate curriculum-map deliverable. It does not allocate semesters, calendar years, deadlines, credits or workloads.
 
@@ -267,7 +267,7 @@ Every course has the identity and required metadata defined by the curriculum ar
 - **Lifecycle status:** where the course stands in its specification, review and adoption process.
 - **Stream affiliation:** the management owner recorded in the catalogue; it is not the course's requirement status or primary domain.
 
-The catalogue uses \`foundation\` for the affiliation of shared mathematics and physics courses. This is a catalogue affiliation label, not a fifth management stream.
+The catalogue uses `foundation` for the affiliation of shared mathematics and physics courses. This is a catalogue affiliation label, not a fifth management stream.
 
 ### 5.2 Required courses
 
@@ -287,7 +287,7 @@ An elective must not be invented merely to fill a category, inflate the course c
 
 An Optional course is supplementary enrichment. It is not needed for programme completion and does not satisfy a required or elective obligation unless a separate explicit approval classifies it as an eligible elective.
 
-The approved catalogue records \`HUM-104 — French Beginner Trial\` as Optional. It may be activated only after the four-week introductory trial has been reviewed and the programme owner decides whether to continue. The decision considers retention, willingness to study and its effect on German and English. French does not displace German, English or CE and is not a graduation requirement.
+The approved catalogue records `HUM-104 — French Beginner Trial` as Optional. It may be activated only after the four-week introductory trial has been reviewed and the programme owner decides whether to continue. The decision considers retention, willingness to study and its effect on German and English. French does not displace German, English or CE and is not a graduation requirement.
 
 ### 5.5 Current catalogue composition
 
@@ -320,7 +320,7 @@ The catalogue's stream ownership and shared-requirement tables are authoritative
 
 Every required course must contribute to approved capability and knowledge coverage. Removing, retitling, narrowing or reclassifying a course may create a coverage gap or dependency change; such changes must be evaluated against the knowledge architecture, catalogue, prerequisite graph and any degree plan before approval.
 
-**Authority:** \`governance/01-curriculum-architecture.md\` §§2–5, 7, 10; \`degree/course-catalogue.md\` §§1, 3–6; \`degree/prerequisite-graph.md\`.
+**Authority:** `governance/01-curriculum-architecture.md` §§2–5, 7, 10; `degree/course-catalogue.md` §§1, 3–6; `degree/prerequisite-graph.md`.
 
 **Boundary:** The Bible does not name every course, set an elective credit total, decide the elective group or assign courses to stages. The provisional curriculum map and later degree plan make those allocations without changing approved catalogue entries by implication.
 
@@ -386,7 +386,7 @@ For self-study, a documented readiness route may establish that the learner alre
 
 A course may not invent prerequisites, omit an approved outcome, change a course's required practical scope or raise its level without following the owning architecture and programme approval process. A course specification implements the approved catalogue; it does not silently redefine it.
 
-**Authority:** \`governance/01-curriculum-architecture.md\` §§3, 5, 6, 9–11; \`governance/02-course-generation-standard.md\` §§6–9; \`degree/knowledge-architecture.md\`; \`degree/course-catalogue.md\`; \`degree/prerequisite-graph.md\`.
+**Authority:** `governance/01-curriculum-architecture.md` §§3, 5, 6, 9–11; `governance/02-course-generation-standard.md` §§6–9; `degree/knowledge-architecture.md`; `degree/course-catalogue.md`; `degree/prerequisite-graph.md`.
 
 **Boundary:** This Bible does not write syllabi, unit sequences, derivations, exercises, tool lists, per-course credit values or total programme workload.
 
@@ -431,7 +431,7 @@ The form of evidence depends on the outcome. Examples include derivations and pr
 
 At completion, the learner must be able to present an evidence record mapping each graduate capability to the courses, outcomes and retained evidence that demonstrate it. The record should identify the relevant version of the course/assessment, the evidence location, the criterion applied and any limitation. A capability is not complete merely because the catalogue maps a course to it.
 
-**Authority:** \`governance/02-course-generation-standard.md\` §§4–5 and 11–13; \`templates/assessment-template.md\`; \`governance/00-academic-framework.md\` §2.
+**Authority:** `governance/02-course-generation-standard.md` §§4–5 and 11–13; `templates/assessment-template.md`; `governance/00-academic-framework.md` §2.
 
 **Boundary:** This Bible does not create assessment instruments, mark schemes, course grades or a universal numerical pass threshold. Those are specified under the course-generation standard and course templates.
 
@@ -469,7 +469,7 @@ A major project must have a defined problem, requirements, constraints, alternat
 
 Each of the four stages must contain at least one artefact spanning a hardware element and a software element, accompanied by a written technical account that explains the boundary between them. The artefact must be appropriate to the stage and its established prerequisites. Its purpose is to demonstrate integration as a continuing programme principle, not to create a new hidden stage gate.
 
-**Authority:** \`governance/01-curriculum-architecture.md\` §8; \`governance/02-course-generation-standard.md\` §9; \`templates/laboratory-template.md\`; \`templates/project-template.md\`; \`programme/02-streams.md\`.
+**Authority:** `governance/01-curriculum-architecture.md` §8; `governance/02-course-generation-standard.md` §9; `templates/laboratory-template.md`; `templates/project-template.md`; `programme/02-streams.md`.
 
 **Boundary:** This Bible does not prescribe component lists, laboratory procedures, project briefs or equipment purchases. Those belong to the relevant course, laboratory and project records.
 
@@ -485,7 +485,7 @@ The investigation may be connected to the broad subject of the engineering proje
 
 ### 9.2 DES-401 capstone structure
 
-\`DES-401\` is the required Stage 4 capstone. It is one capstone submission package with two distinct, separately assessable components:
+`DES-401` is the required Stage 4 capstone. It is one capstone submission package with two distinct, separately assessable components:
 
 1. **Integrated engineering project.** A substantial hardware/software artefact and its technical account, including requirements, design rationale, implementation, verification, evaluation, relevant measurement or testing, trade-offs and limitations.
 2. **Independent investigation.** A distinct research question, evaluated sources, a justified method, analysis, findings, limitations and a separate written research account.
@@ -514,7 +514,7 @@ The programme may be recorded as internally complete only when all of the follow
 6. **Capstone:** both the integrated engineering project and independent-investigation components of DES-401 are satisfactorily completed and separately evidenced.
 7. **Programme audit:** the completion record demonstrates coverage, traceability, assessment completion, prerequisite integrity, evidence quality and resolution or explicit disclosure of any remaining limitations.
 
-The current catalogue has 44 Required courses, no Elective courses and one Optional course. \`HUM-104\` is not needed for completion. If an elective group is formally activated in a later approved degree plan and catalogue revision, its approved choice requirement will also apply. No elective obligation is currently active.
+The current catalogue has 44 Required courses, no Elective courses and one Optional course. `HUM-104` is not needed for completion. If an elective group is formally activated in a later approved degree plan and catalogue revision, its approved choice requirement will also apply. No elective obligation is currently active.
 
 Course-specific satisfactory performance is determined by the published outcomes, assessments, rubrics and completion criteria in the approved course specifications. This Bible introduces no universal GPA, grade average or numerical programme-wide pass threshold. The degree plan may express the final audit and any approved credit structure, but it may not weaken the capability, domain, practical or capstone requirements established here and in the academic framework.
 
@@ -526,7 +526,7 @@ NOI participation is a recurring objective when the learner is eligible and prep
 
 The completion record may describe the programme's scope, the work completed, the capabilities evidenced and the limitations of the evidence. It must not describe the learner as holding an accredited degree, transferable credit or a qualification awarded by another institution. Internal completion is a programme-owner determination about the evidence; it is not an external academic credential.
 
-**Authority:** \`governance/00-academic-framework.md\` §§2, 4; \`degree/course-catalogue.md\` §§3, 5 and 6; \`degree/prerequisite-graph.md\`; \`programme/02-streams.md\`; \`templates/project-template.md\` and \`templates/assessment-template.md\`.
+**Authority:** `governance/00-academic-framework.md` §§2, 4; `degree/course-catalogue.md` §§3, 5 and 6; `degree/prerequisite-graph.md`; `programme/02-streams.md`; `templates/project-template.md` and `templates/assessment-template.md`.
 
 **Boundary:** This Bible does not set DES-401's detailed brief, individual assessment tasks, credit value, semester placement or total graduation credits. Those belong to the course specification and later degree plan within the requirements above.
 
@@ -562,7 +562,7 @@ Each audit returns exactly one result: **PASS**, **FAIL** or **NEEDS REVIEW**. P
 
 The approved curriculum architecture defines seven lifecycle states:
 
-\`planned → specified → developing → review → approved → active → deprecated\`
+`planned → specified → developing → review → approved → active → deprecated`
 
 A course must satisfy the recorded entry conditions for its status. Lifecycle status is distinct from its Requirement status (Required, Elective or Optional). Course versions use the approved semantic-versioning convention MAJOR.MINOR.PATCH. Major revisions require a curriculum-dependency review; the revision history must preserve the prior approved version and record the reason, date, change class and affected dependencies.
 
@@ -586,7 +586,7 @@ Review the programme against actual completed work and retained evidence, not in
 
 A known defect must be recorded and corrected. A course with a failed audit returns to developing under the approved lifecycle rules. NEEDS REVIEW prevents approval until the missing evidence or check is supplied. A partial course package cannot receive PASS merely because its available sections appear correct.
 
-**Authority:** \`governance/02-course-generation-standard.md\` §§11–13; \`governance/01-curriculum-architecture.md\` §§2.4 and 10; \`website/publication-policy.md\`.
+**Authority:** `governance/02-course-generation-standard.md` §§11–13; `governance/01-curriculum-architecture.md` §§2.4 and 10; `website/publication-policy.md`.
 
 **Boundary:** This Bible does not create a sixth audit, invent lifecycle states, modify semantic versioning or approve any course. It binds the programme to the existing approved controls.
 
@@ -598,9 +598,9 @@ A known defect must be recorded and corrected. A course with a failed audit retu
 
 The repository separates three kinds of direction. They must not be collapsed into one ranking.
 
-**Commissioning instructions — what work is being requested.** \`programme/prompt-latest.md\` and \`programme/prompt-recent.md\` define the commissioned task, scope, deliverables, work order and approval gates for the work they govern. A prompt does not silently amend approved academic policy. If a task requires a policy amendment, the owning document must be revised and receive the approval required for that document.
+**Commissioning instructions — what work is being requested.** `programme/prompt-latest.md` and `programme/prompt-recent.md` define the commissioned task, scope, deliverables, work order and approval gates for the work they govern. A prompt does not silently amend approved academic policy. If a task requires a policy amendment, the owning document must be revised and receive the approval required for that document.
 
-**Learner constraints — what the programme must accommodate.** For learner-specific facts and constraints, use the source order recorded in the approved outline: \`sources/clarification.md\`, then \`sources/programme-brief.md\`, then \`sources/prompts-history.md\`, then \`sources/originality-rule.md\`. A later explicit programme-owner decision resolves an earlier intake ambiguity only for the question it addresses. Verify external factual claims and current external requirements against the relevant primary source.
+**Learner constraints — what the programme must accommodate.** For learner-specific facts and constraints, use the source order recorded in the approved outline: `sources/clarification.md`, then `sources/programme-brief.md`, then `sources/prompts-history.md`, then `sources/originality-rule.md`. A later explicit programme-owner decision resolves an earlier intake ambiguity only for the question it addresses. Verify external factual claims and current external requirements against the relevant primary source.
 
 **Academic document authority — what governs programme content.** The scoped owners in §11.2 govern their subject areas. The academic framework is the highest academic authority. Learner constraints inform programme design but do not replace academic-governance documents.
 
@@ -610,19 +610,19 @@ The programme does not use one simple total ranking for every file. Each approve
 
 | Document | Authority it owns | Boundary and dependency |
 |---|---|---|
-| \`governance/00-academic-framework.md\` | **Highest academic authority:** programme identity, graduate capabilities, domains, four-stage progression and governing principles. | No subordinate programme document may contradict or amend these matters. Changes begin here and require approval. |
-| \`governance/01-curriculum-architecture.md\` | Course identity and representation, codes, academic levels, classifications, credit/workload conventions, relationship types, laboratory/project expectations, lifecycle and versioning. | Must conform to the academic framework. |
-| \`governance/02-course-generation-standard.md\` | Course-generation workflow, course and unit specification requirements, Scholar structure, content depth, instruction, assessment, generation rules and course quality audits. | Must conform to the framework and curriculum architecture. It governs how courses are specified, not what the graduate capabilities are. |
-| \`programme/02-streams.md\` | Ownership, progression, outcomes, evidence and review rules for CE, Q, CP and LANG. | Must conform to the academic framework. Course identity and metadata remain governed by the curriculum architecture. |
-| \`templates/*\` | Required structures for course, unit, laboratory, project and assessment documents. | Implement the approved architecture and generation standard; a template cannot weaken either. |
-| \`degree/knowledge-architecture.md\` | Knowledge areas, subtopics and knowledge-dependency relationships. | Must cover the framework's domains and capabilities. It does not independently change capabilities or course relationships. |
-| \`degree/course-catalogue.md\` | Named courses, approved scope and metadata, stream affiliation, capability mapping and course-level relationship declarations. | Must conform to the framework, architecture, generation standard, streams and knowledge architecture. It is authoritative for the course records it contains. |
-| \`degree/prerequisite-graph.md\` | Validated graph derived from catalogue relationships and the associated graph-integrity checks. | Validates and represents the catalogue; it does not independently amend course records. A course relationship is changed in the catalogue first, then the graph is regenerated and revalidated. |
+| `governance/00-academic-framework.md` | **Highest academic authority:** programme identity, graduate capabilities, domains, four-stage progression and governing principles. | No subordinate programme document may contradict or amend these matters. Changes begin here and require approval. |
+| `governance/01-curriculum-architecture.md` | Course identity and representation, codes, academic levels, classifications, credit/workload conventions, relationship types, laboratory/project expectations, lifecycle and versioning. | Must conform to the academic framework. |
+| `governance/02-course-generation-standard.md` | Course-generation workflow, course and unit specification requirements, Scholar structure, content depth, instruction, assessment, generation rules and course quality audits. | Must conform to the framework and curriculum architecture. It governs how courses are specified, not what the graduate capabilities are. |
+| `programme/02-streams.md` | Ownership, progression, outcomes, evidence and review rules for CE, Q, CP and LANG. | Must conform to the academic framework. Course identity and metadata remain governed by the curriculum architecture. |
+| `templates/*` | Required structures for course, unit, laboratory, project and assessment documents. | Implement the approved architecture and generation standard; a template cannot weaken either. |
+| `degree/knowledge-architecture.md` | Knowledge areas, subtopics and knowledge-dependency relationships. | Must cover the framework's domains and capabilities. It does not independently change capabilities or course relationships. |
+| `degree/course-catalogue.md` | Named courses, approved scope and metadata, stream affiliation, capability mapping and course-level relationship declarations. | Must conform to the framework, architecture, generation standard, streams and knowledge architecture. It is authoritative for the course records it contains. |
+| `degree/prerequisite-graph.md` | Validated graph derived from catalogue relationships and the associated graph-integrity checks. | Validates and represents the catalogue; it does not independently amend course records. A course relationship is changed in the catalogue first, then the graph is regenerated and revalidated. |
 | This Curriculum Bible | Programme-wide integration, document structure, delegation, cross-document relationships, completion expectations and revision procedure within its assigned scope. | It does not outrank the framework or independently change rules owned by specialised documents. |
 | Future curriculum map and degree plan | Stage allocation, stream/course progression map, course-role composition and later calendar/credit/workload allocation. | Must conform to the approved framework, Bible, architecture, catalogue and graph. It cannot silently change course records or prerequisites. |
 | Future course specifications and learning materials | Detailed course outcomes, units, resources, instruction, assessment and learner-facing materials within approved course scope. | Must conform to all applicable governing documents, templates, catalogue records and prerequisites. |
-| \`programme/00-bible.md\`, \`programme/01-first-month.md\`, \`programme/tracker.csv\` | Personal operating plan, schedule and progress record. | Operational outputs only; they do not establish academic policy or course relationships. |
-| \`website/publication-policy.md\` and publication manifest | Website eligibility, public-edition review and release controls. | Govern publication only. Publication approval is separate from academic approval. |
+| `programme/00-bible.md`, `programme/01-first-month.md`, `programme/tracker.csv` | Personal operating plan, schedule and progress record. | Operational outputs only; they do not establish academic policy or course relationships. |
+| `website/publication-policy.md` and publication manifest | Website eligibility, public-edition review and release controls. | Govern publication only. Publication approval is separate from academic approval. |
 
 Where several documents apply, read them together by scope. The governing document establishes the boundary; the specialised document supplies its delegated detail. For example, the framework owns a capability, the generation standard specifies how a course must teach and assess it, the template supplies the required document structure, and the catalogue records which courses contribute to it.
 
@@ -650,7 +650,7 @@ External sources establish facts about external offerings, standards or requirem
 
 ### 11.5 Sources versus outputs
 
-\`programme/00-bible.md\`, \`programme/01-first-month.md\`, \`programme/tracker.csv\` and material under \`archive/\` are outputs or history, not authority for academic or governance decisions. They may be inspected to find defects in those outputs but do not become source requirements because they already exist.
+`programme/00-bible.md`, `programme/01-first-month.md`, `programme/tracker.csv` and material under `archive/` are outputs or history, not authority for academic or governance decisions. They may be inspected to find defects in those outputs but do not become source requirements because they already exist.
 
 A draft course, generated study plan, website page or AI response likewise cannot override an approved governing document.
 
@@ -660,17 +660,17 @@ A rule must be changed in the document that owns it. Do not use this Bible, a co
 
 | Subject of proposed change | Amend and approve first | Then review or regenerate |
 |---|---|---|
-| Programme identity, graduate capabilities, domains, stages or governing principles | \`governance/00-academic-framework.md\` | All affected governing and dependent documents, including architecture, generation standard, streams, knowledge architecture, catalogue, graph, curriculum map, degree plan, course specifications and this Bible. |
-| Course codes, course-record fields, levels, requirement classifications, credit/workload conventions, relationship definitions, lifecycle or versioning | \`governance/01-curriculum-architecture.md\` | Affected generation rules and templates; then catalogue records, prerequisite graph, curriculum map, degree plan and course specifications. |
-| Course-generation workflow, course/unit structure, content-depth, teaching, assessment or course QA | \`governance/02-course-generation-standard.md\` | Affected templates and course specifications; repeat required audits. Revisit catalogue or graph records only if the approved change affects their fields, scope or relationships. |
-| Stream ownership, priority, outcomes, progression, evidence or review | \`programme/02-streams.md\` | Affected catalogue affiliations and mappings, knowledge/capability coverage records and operational plans. |
-| Knowledge areas, subtopics or knowledge dependencies | \`degree/knowledge-architecture.md\` | Affected catalogue mappings and dependent curriculum analyses; update course prerequisites only if a genuine course-dependency change is established. |
-| Named course, course scope, metadata, capability mapping or course prerequisite/corequisite/recommended-preparation declaration | \`degree/course-catalogue.md\` | Regenerate \`degree/prerequisite-graph.md\` from the exact revised catalogue; rerun graph and coverage checks; revise affected curriculum-map, degree-plan and course-specification records. |
-| Graph representation or validation defect where catalogue relationships are correct | \`degree/prerequisite-graph.md\` | Regenerate from the exact current catalogue and repeat affected validation checks. Do not change catalogue relationships merely to make a rendering pass. |
+| Programme identity, graduate capabilities, domains, stages or governing principles | `governance/00-academic-framework.md` | All affected governing and dependent documents, including architecture, generation standard, streams, knowledge architecture, catalogue, graph, curriculum map, degree plan, course specifications and this Bible. |
+| Course codes, course-record fields, levels, requirement classifications, credit/workload conventions, relationship definitions, lifecycle or versioning | `governance/01-curriculum-architecture.md` | Affected generation rules and templates; then catalogue records, prerequisite graph, curriculum map, degree plan and course specifications. |
+| Course-generation workflow, course/unit structure, content-depth, teaching, assessment or course QA | `governance/02-course-generation-standard.md` | Affected templates and course specifications; repeat required audits. Revisit catalogue or graph records only if the approved change affects their fields, scope or relationships. |
+| Stream ownership, priority, outcomes, progression, evidence or review | `programme/02-streams.md` | Affected catalogue affiliations and mappings, knowledge/capability coverage records and operational plans. |
+| Knowledge areas, subtopics or knowledge dependencies | `degree/knowledge-architecture.md` | Affected catalogue mappings and dependent curriculum analyses; update course prerequisites only if a genuine course-dependency change is established. |
+| Named course, course scope, metadata, capability mapping or course prerequisite/corequisite/recommended-preparation declaration | `degree/course-catalogue.md` | Regenerate `degree/prerequisite-graph.md` from the exact revised catalogue; rerun graph and coverage checks; revise affected curriculum-map, degree-plan and course-specification records. |
+| Graph representation or validation defect where catalogue relationships are correct | `degree/prerequisite-graph.md` | Regenerate from the exact current catalogue and repeat affected validation checks. Do not change catalogue relationships merely to make a rendering pass. |
 | This Bible's integrative rules, document map or cross-document revision procedure | This file | Recheck all cited owners and affected dependants; obtain programme-owner approval of the exact revised Bible. |
-| Curriculum-map stage allocation or cross-stream mapping that does not change course records | \`degree/curriculum-map.md\` once created | Recheck stage logic, stream coverage, capability mapping and downstream degree-plan implications; obtain approval of the exact map revision. |
-| Personal schedule, daily queue or progress-record presentation | Relevant \`programme/\` operational output | Review affected schedules and tracker entries; do not change academic policy. |
-| Website eligibility or public release | \`website/publication-policy.md\` and publication manifest | Review the exact public edition and release controls separately; no academic status changes. |
+| Curriculum-map stage allocation or cross-stream mapping that does not change course records | `degree/curriculum-map.md` once created | Recheck stage logic, stream coverage, capability mapping and downstream degree-plan implications; obtain approval of the exact map revision. |
+| Personal schedule, daily queue or progress-record presentation | Relevant `programme/` operational output | Review affected schedules and tracker entries; do not change academic policy. |
+| Website eligibility or public release | `website/publication-policy.md` and publication manifest | Review the exact public edition and release controls separately; no academic status changes. |
 
 For every substantive change, record the owning document, exact revision, reason, affected dependants, required update order and approvals. Preserve earlier approval records. A dependent document must not be described as current or approved against a changed source until it has been reviewed and, where required, regenerated and reapproved.
 
@@ -682,24 +682,24 @@ This register records the repository state at the time of this draft. **Approved
 
 | Document | Status |
 |---|---|
-| \`governance/00-academic-framework.md\` | **Approved 2026-12-03.** Highest academic authority. |
-| \`governance/01-curriculum-architecture.md\` | **Approved 2026-12-03**, including approved lifecycle and versioning amendments. |
-| \`governance/02-course-generation-standard.md\` | **Assembled and approved 2026-12-03**, §§1–13; its six retained part files are individually approved records. |
-| \`programme/02-streams.md\` | **Approved 2026-12-03.** Four-stream architecture. |
-| \`degree/knowledge-architecture.md\` | **Approved 2026-12-03.** Eight-domain knowledge architecture and recorded starting-level baseline. |
-| Five canonical files in \`templates/\` | **All approved 2026-12-03.** Course, unit, laboratory, project and assessment templates. |
-| \`degree/course-catalogue.md\` | **Approved 2026-12-04 — Prompt 7.** 45 courses: 44 Required and one Optional. |
-| \`degree/prerequisite-graph.md\` | **Approved 2026-12-04 — Prompt 8.** 45 nodes, 66 hard prerequisite edges, zero corequisites, 12 recommended-preparation relationships; all six recorded checks PASS. |
+| `governance/00-academic-framework.md` | **Approved 2026-12-03.** Highest academic authority. |
+| `governance/01-curriculum-architecture.md` | **Approved 2026-12-03**, including approved lifecycle and versioning amendments. |
+| `governance/02-course-generation-standard.md` | **Assembled and approved 2026-12-03**, §§1–13; its six retained part files are individually approved records. |
+| `programme/02-streams.md` | **Approved 2026-12-03.** Four-stream architecture. |
+| `degree/knowledge-architecture.md` | **Approved 2026-12-03.** Eight-domain knowledge architecture and recorded starting-level baseline. |
+| Five canonical files in `templates/` | **All approved 2026-12-03.** Course, unit, laboratory, project and assessment templates. |
+| `degree/course-catalogue.md` | **Approved 2026-12-04 — Prompt 7.** 45 courses: 44 Required and one Optional. |
+| `degree/prerequisite-graph.md` | **Approved 2026-12-04 — Prompt 8.** 45 nodes, 66 hard prerequisite edges, zero corequisites, 12 recommended-preparation relationships; all six recorded checks PASS. |
 
 **Drafts and operational working records**
 
 | Document | Status |
 |---|---|
-| This file, \`governance/00-curriculum-bible.md\` | **Draft full-text Curriculum Bible — awaiting programme-owner approval.** Its outline revision 0.1.0 was approved 2026-12-04; this full text is a separate approval gate. |
-| \`degree/curriculum-map.md\` | **Not yet created.** The next curriculum-planning deliverable after approval of this full Bible is a provisional four-stage map for all 45 courses. |
-| \`programme/00-bible.md\` (Study Bible) | Corrected consistency edition; ready for approval audit, not approved. |
-| \`programme/01-first-month.md\` | Superseded draft; not an active schedule and not approved. It must be rebuilt against the approved Study Bible before use. |
-| \`programme/tracker.csv\` | Existing blank four-week tracker scaffold; operational record, not an approved schedule or governing document. |
+| This file, `governance/00-curriculum-bible.md` | **Draft full-text Curriculum Bible — awaiting programme-owner approval.** Its outline revision 0.1.0 was approved 2026-12-04; this full text is a separate approval gate. |
+| `degree/curriculum-map.md` | **Not yet created.** The next curriculum-planning deliverable after approval of this full Bible is a provisional four-stage map for all 45 courses. |
+| `programme/00-bible.md` (Study Bible) | Corrected consistency edition; ready for approval audit, not approved. |
+| `programme/01-first-month.md` | Superseded draft; not an active schedule and not approved. It must be rebuilt against the approved Study Bible before use. |
+| `programme/tracker.csv` | Existing blank four-week tracker scaffold; operational record, not an approved schedule or governing document. |
 
 **Not yet created**
 
@@ -713,7 +713,7 @@ This register records the repository state at the time of this draft. **Approved
 
 | Document/process | Status |
 |---|---|
-| \`website/publication-policy.md\` and website release process | Phase 0 implementation draft; no production release authorised. Academic approval of this Bible would not authorise website publication. A public edition requires separate review and approval. |
+| `website/publication-policy.md` and website release process | Phase 0 implementation draft; no production release authorised. Academic approval of this Bible would not authorise website publication. A public edition requires separate review and approval. |
 
 Reconcile this register whenever an approval, revision or lifecycle decision changes. The relevant owner document and programme-owner decision control; a README entry alone does not confer approval.
 
@@ -748,7 +748,7 @@ Approval does not approve the Study Bible, Month 1 schedule, curriculum map, deg
 
 ### 12.4 Next deliverable after approval
 
-After the completed Curriculum Bible is explicitly approved, the next programme-planning deliverable is a **provisional four-stage curriculum map** at \`degree/curriculum-map.md\`. It will allocate the 45 approved courses to the four academic stages and show how CE, Q, CP and LANG progress; distinguish shared foundations from specialisation requirements; clarify required, elective and optional structure; place the two DES-401 capstone components in Stage 4; and map graduation requirements to competency evidence.
+After the completed Curriculum Bible is explicitly approved, the next programme-planning deliverable is a **provisional four-stage curriculum map** at `degree/curriculum-map.md`. It will allocate the 45 approved courses to the four academic stages and show how CE, Q, CP and LANG progress; distinguish shared foundations from specialisation requirements; clarify required, elective and optional structure; place the two DES-401 capstone components in Stage 4; and map graduation requirements to competency evidence.
 
 That map must preserve the approved catalogue and 66-edge prerequisite graph. It must not prematurely fix semesters, calendar dates, total credit volume or workload. Once reviewed and approved, it can serve as the basis for the later degree plan.
 
@@ -764,19 +764,22 @@ No further approval of the Prompt 7 catalogue, Prompt 8 prerequisite graph or th
 
 ## Drafting basis and source snapshot
 
-This draft was prepared against the approved outline and the following repository versions as fetched from \`main\` on 2026-12-04:
+This draft was prepared against the approved outline and the following repository versions as fetched from `main` on 2026-12-04:
 
 | Source | File blob SHA |
 |---|---|
-| Approved academic framework | \`f7ebfb84eb457a996c74fcd438874bddebc31823\` |
-| Approved curriculum architecture | \`be804b604a0f4f1500da6caa24f6bfc5fb82c258\` |
-| Approved course-generation standard | \`21ffb2707e1baf31aab8c808001222db83c0b6d6\` |
-| Approved four-stream architecture | \`4233c5656b1e714333e52d5d87f58fdbea61ae8f\` |
-| Approved knowledge architecture | \`ee593490ab385a506670ef89f580eac03075841a\` |
-| Approved course catalogue | \`e50e7a7b17fd4275930a415803d69e4691aaa204\` |
-| Approved prerequisite graph | \`67eb033334110fb915fa198964394730aeea95ef\` |
-| Approved course template | \`4aa4442b37b062361071dbc8f44f1dba3d4a5db6\` |
-| Approved assessment template | \`af0840911a7ce177f670a6e52b0aa829994a14d5\` |
+| Approved academic framework | `f7ebfb84eb457a996c74fcd438874bddebc31823` |
+| Approved curriculum architecture | `be804b604a0f4f1500da6caa24f6bfc5fb82c258` |
+| Approved course-generation standard | `21ffb2707e1baf31aab8c808001222db83c0b6d6` |
+| Approved four-stream architecture | `4233c5656b1e714333e52d5d87f58fdbea61ae8f` |
+| Approved knowledge architecture | `ee593490ab385a506670ef89f580eac03075841a` |
+| Approved course catalogue | `e50e7a7b17fd4275930a415803d69e4691aaa204` |
+| Approved prerequisite graph | `67eb033334110fb915fa198964394730aeea95ef` |
+| Approved course template | `4aa4442b37b062361071dbc8f44f1dba3d4a5db6` |
+| Approved unit template | `81b02ab9a24226532c730e7498a72eaa1db785f5` |
+| Approved laboratory template | `c2b4c73eb033b5da3dec043dfb42ec3d5bcfc379` |
+| Approved project template | `e93e6ad371974d5abe07d4d9d6b9723ecb303660` |
+| Approved assessment template | `af0840911a7ce177f670a6e52b0aa829994a14d5` |
 
 If any source changes before this Bible is approved, recheck the affected sections and update the source snapshot. A source hash records the version consulted; it does not freeze or amend the source document.
 
