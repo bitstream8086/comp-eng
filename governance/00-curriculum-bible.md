@@ -1,8 +1,8 @@
 # Curriculum Bible
 
-**Status:** Draft full-text Curriculum Bible — awaiting programme-owner review and approval. This document is not approved. Its governing outline, revision 0.1.0, was explicitly approved by the programme owner on 2026-12-04. Approval of the outline authorised this drafting work; it did not approve this completed text.
+**Status:** Approved full-text Curriculum Bible — approved by the programme owner on 2026-12-04. The approval applies to the exact completed text identified below; subsequent metadata recording does not change its approved academic content.
 
-**Draft identifier:** `draft-2` (unapproved; revised after programme-owner review).
+**Approved text revision:** `draft-2` (approved 2026-12-04; pre-approval blob SHA `21696ecd48c5984812bc2fddec725d538d63873a`).
 
 **Approved outline basis:** `governance/00-curriculum-bible.md`, outline revision `0.1.0`, approved at commit `fc1581b99957e7dc7846529544a6e0e42281ef5d`, with file blob `6ce3d2450e18cfc98e100117f68e91bee615e9ab`. Git history preserves that approved outline revision.
 
@@ -720,7 +720,7 @@ This register records the repository state at the time of this draft. **Approved
 
 | Document | Status |
 |---|---|
-| This file, `governance/00-curriculum-bible.md` | **Draft full-text Curriculum Bible — awaiting programme-owner approval.** Its outline revision 0.1.0 was approved 2026-12-04; this full text is a separate approval gate. |
+| This file, `governance/00-curriculum-bible.md` | **Approved full-text Curriculum Bible — approved 2026-12-04.** The approved text is revision `draft-2`, blob `21696ecd48c5984812bc2fddec725d538d63873a`. |
 | `degree/curriculum-map.md` | **Not yet created.** The next curriculum-planning deliverable after approval of this full Bible is a provisional four-stage map for all 45 courses. |
 | `programme/00-bible.md` (Study Bible) | Corrected consistency edition; ready for approval audit, not approved. |
 | `programme/01-first-month.md` | Superseded draft; not an active schedule and not approved. It must be rebuilt against the approved Study Bible before use. |
@@ -748,7 +748,7 @@ Reconcile this register whenever an approval, revision or lifecycle decision cha
 
 ### 12.1 Status of this document
 
-The approved outline authorised the full Curriculum Bible to be drafted. This file is now the completed-text candidate for review, not an approved normative Bible. It supersedes the outline as the current content at this path; the exact approved outline remains identifiable in Git history by its approval commit and file blob recorded in the header.
+The approved outline authorised the full Curriculum Bible to be drafted. The programme owner subsequently approved the completed text identified in the header as revision `draft-2`, blob `21696ecd48c5984812bc2fddec725d538d63873a`, on 2026-12-04. This file is the approved normative Curriculum Bible. The earlier approved outline remains identifiable in Git history by its approval commit and file blob recorded in the header.
 
 ### 12.2 Approval criteria
 
@@ -767,7 +767,7 @@ A missing check is not a pass. Any material contradiction or inaccurate status e
 
 ### 12.3 Meaning of approval
 
-Approval confirms that this exact full-text revision is accepted as the normative Curriculum Bible within the scope assigned by the academic framework and the approved outline. It does not amend or reapprove the framework, curriculum architecture, generation standard, stream architecture, knowledge architecture, catalogue, prerequisite graph or templates.
+Approval of the exact full-text revision `draft-2` (blob `21696ecd48c5984812bc2fddec725d538d63873a`) confirms that it is accepted as the normative Curriculum Bible within the scope assigned by the academic framework and the approved outline. It does not amend or reapprove the framework, curriculum architecture, generation standard, stream architecture, knowledge architecture, catalogue, prerequisite graph or templates.
 
 Approval does not approve the Study Bible, Month 1 schedule, curriculum map, degree plan, course specifications, learning materials or a public website edition. Those outputs have separate approval gates.
 
@@ -779,9 +779,9 @@ That map must preserve the approved catalogue and 66-edge prerequisite graph. It
 
 ### 12.5 Programme-owner decision
 
-**Current decision requested:** approve or return for revision this exact full-text Curriculum Bible draft, identified by its current commit and file content after it is committed.
+**Decision recorded:** approved by the programme owner on 2026-12-04. The approval applies to full-text revision `draft-2`, blob `21696ecd48c5984812bc2fddec725d538d63873a`.
 
-No further approval of the Prompt 7 catalogue, Prompt 8 prerequisite graph or the Curriculum Bible outline is requested; their approvals remain recorded. Website publication is not part of this academic approval gate.
+No further approval of the Prompt 7 catalogue, Prompt 8 prerequisite graph or the Curriculum Bible outline was required; their approvals remain recorded. Website publication is not part of this academic approval gate.
 
 **Boundary:** This section defines the review and approval gate for the completed Curriculum Bible and identifies the next deliverable. It does not itself approve the document or create the curriculum map.
 
@@ -808,4 +808,4 @@ This draft was prepared against the approved outline and the following repositor
 
 If any source changes before this Bible is approved, recheck the affected sections and update the source snapshot. A source hash records the version consulted; it does not freeze or amend the source document.
 
-**Document status:** Full-text draft. Programme-owner approval is required before this Bible becomes the approved normative document.
+**Document status:** Approved full-text Curriculum Bible. Programme-owner approval was recorded on 2026-12-04 for revision `draft-2`, blob `21696ecd48c5984812bc2fddec725d538d63873a`.
