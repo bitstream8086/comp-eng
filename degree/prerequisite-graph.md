@@ -3,9 +3,9 @@
 **Status:** Draft — Prompt 8; awaiting programme-owner approval.  
 **Source catalogue:** `degree/course-catalogue.md`, SHA `af7adfa04f6825789bfefe5f3671942abb55922f` (read from `main`).  
 **Governing architecture:** `governance/01-curriculum-architecture.md`, SHA `be804b604a0f4f1500da6caa24f6bfc5fb82c258`.  
-**Scope:** Audit only. The catalogue has not been edited, and no proposed correction below has been applied.
+**Scope:** Audit of the Prompt 7 draft, followed by the limited corrections explicitly accepted by the programme owner: PC-02 (remove 32 transitive edges) and the MTH-302/MTH-301 corequisite reclassification. No other conditional correction has been applied.
 
-This graph is derived from the current **Prompt 7 draft**. It does not approve that catalogue. Consequently, this document remains provisional until the catalogue and this report have both passed their approval gates.
+This graph is derived from the current **Prompt 7 draft**. The accepted edits do not approve that catalogue. This document remains provisional until the remaining programme decisions are resolved and the catalogue and graph have both passed their approval gates.
 
 ---
 
