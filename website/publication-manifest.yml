@@ -23,7 +23,7 @@ withheld:
     reason: Contains learner-specific starting-level diagnostic information; do not publish directly.
 
   - path: degree/course-catalogue.md
-    reason: Prompt 7 academic approval is pending, followed by a separate publication review.
+    reason: Academic approval complete 2026-12-04; publication approval is pending a separate review.
 
   - path: sources/
     reason: Intake and clarification records are excluded from website publication.

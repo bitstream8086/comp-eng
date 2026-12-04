@@ -1,6 +1,6 @@
 # Website migration plan
 
-**Status:** Draft plan — awaiting programme-owner approval. No production deployment is authorised. This plan proposes work; it does not approve any page for publication and does not enable the release switch.
+**Status:** Approved 2026-12-04 after the five required amendments. No production deployment is authorised. This plan approves the approach and its gates; it does not approve any page for publication and does not enable the release switch.
 
 **Scope:** Migrate the canonical Markdown curriculum from repository-only reading to a curated GitHub Pages documentation site, while keeping the repository as the source of truth and preserving the existing academic and publication approval gates.
 
@@ -14,10 +14,10 @@
 |---|---|---|---|
 | Generator | Zensical `0.1.5`, pinned | `requirements-site.txt`, `zensical.toml` | Beta; no rendering QA record |
 | Staging | `scripts/prepare_site.py` | Enforces allowlist, safe paths, duplicate destinations, release hashes | No withheld-prefix enforcement, no nav consistency check, no hash helper |
-| Manifest | `website/publication-manifest.yml` | `default_decision: deny`, `release_enabled: false`, two preview pages | No published entries; `withheld` is descriptive only |
+| Manifest | `website/publication-manifest.yml` | `default_decision: deny`, `release_enabled: false`, three preview entries (overview, About, academic-framework edition) | No published entries; `withheld` is descriptive only |
 | Policy | `website/publication-policy.md` | Two approvals, excluded material, change control | Per-document publication decisions not yet made |
-| Content | Two authored pages | `website/pages/index.md`, `about.md` | No canonical-document editions |
-| Build | Preview workflow | `.github/workflows/website-build.yml` | Checks only two output files; no deployment |
+| Content | Two authored pages and one edition | `website/pages/index.md`, `about.md`, `website/editions/academic-framework.md` | First edition exists but has not completed publication review |
+| Build | Preview workflow | `.github/workflows/website-build.yml` | Checks three generated pages; no deployment |
 | Deployment | None | — | No Pages workflow, no Pages configuration |
 | Site output | Generated, ignored | `.gitignore` covers `site/` and `website/site-docs/` | Correct; do not commit output |
 
@@ -73,7 +73,7 @@ Authority chain: canonical document → academic approval (already held for seve
 ### 4.1 Two approvals
 
 1. **Academic approval** — the document is correct for its programme role. Held for the framework, architecture, generation standard, templates, streams, knowledge architecture, catalogue and prerequisite graph.
-2. **Publication approval** — this exact edition is suitable for unrestricted public release. Held for nothing except the two prototype pages (preview only).
+2. **Publication approval** — this exact edition is suitable for unrestricted public release. Held for no page; three pages are staged as preview only.
 
 Publication approval must not be inferred from academic approval, and it applies only to the reviewed content hash.
 
@@ -87,6 +87,8 @@ Therefore:
 - An edition preserves the academic content, removes or generalises personal and operational material, resolves repository-relative references to site paths or plain text, and adds a canonical-source link.
 - The manifest maps an edition to its destination. It never maps a canonical governance or degree file directly.
 - The edition states that it is a public edition and links to the canonical document in the repository.
+
+**Public-source limitation.** The repository is public. Excluding a canonical document from the website does not make the canonical file private, and every edition links back to its source. Sanitisation is therefore editorial curation for the public page, not confidentiality protection. Any genuinely private material must be removed from the public repository itself, not merely withheld from the manifest.
 
 ### 4.3 Allowlist mechanics
 
@@ -136,11 +138,11 @@ Tasks:
 Tasks:
 1. Build the current preview locally and in CI.
 2. Add a throwaway test page exercising inline and display mathematics, tables, fenced code, Mermaid diagrams, footnotes, long navigation labels and deep headings.
-3. Enable math rendering explicitly (MathJax or KaTeX via `extra_javascript`; Zensical's `pymdownx.arithmatex` is enabled by default but the rendering script is not).
+3. Configure mathematics rendering explicitly: add `pymdownx.arithmatex` to `markdown_extensions` and load a MathJax or KaTeX integration through `extra_javascript`. Zensical does not render mathematics from its defaults alone. Verify both the configuration and the actual rendered output.
 4. Test search, mobile layout, dark mode and 404 behaviour.
 5. Record the Zensical version and the test result.
 
-**Gate:** Rendering matrix passes; beta risk accepted in writing.
+**Gate:** The explicit configuration is present and the rendering matrix — including rendered mathematics, not just source — passes; beta risk accepted in writing.
 
 ### Phase 2 — Publication layer hardening (partly complete)
 
@@ -150,7 +152,7 @@ Tasks:
 1. Enforce `withheld` prefixes in `prepare_site.py`.
 2. Add manifest-to-navigation consistency checks.
 3. Add `scripts/publication_hash.py` that prints the SHA-256 of an edition. Recording the approval date and hash remains a manual owner action; the script must not mark anything approved.
-4. Extend the preview workflow to assert every staged destination produced an output file, instead of two hard-coded paths.
+4. Extend the preview workflow to assert every staged destination produced an output file, instead of three hard-coded paths.
 5. Add negative tests: withdrawn entry, path traversal, symlink, duplicate destination, unapproved release entry, hash mismatch, withheld source.
 6. Confirm `zensical build --clean` removes stale output.
 
@@ -161,8 +163,8 @@ Tasks:
 **Objective:** Publish one complete, reviewed canonical document.
 
 Tasks:
-1. Author `website/editions/academic-framework.md` from the approved framework.
-2. Remove or generalise learner-specific operating context, budget figures and personal study references.
+1. Complete and review the existing `website/editions/academic-framework.md`; do not author a replacement from scratch.
+2. Confirm that learner-specific operating context, budget figures and personal study references have been removed or generalised.
 3. Replace repository-relative references with public equivalents or plain text.
 4. Add a header identifying it as a public edition, its academic approval date, its publication review date and a canonical-source link.
 5. Review against the policy exclusion list.
@@ -230,11 +232,12 @@ Tasks:
    - triggers: push to `main`, `workflow_dispatch`;
    - permissions: `contents: read`, `pages: write`, `id-token: write`;
    - build job: checkout, pinned Python, install, `prepare_site.py --mode release`, `zensical build --clean`, upload artifact (`actions/upload-pages-artifact@v4`);
-   - deploy job: `needs: build`, `environment: github-pages`, `actions/deploy-pages@v4`, output URL.
+   - deploy job: `needs: build`, `environment: github-pages`, `actions/deploy-pages@v4`, output URL;
+   - include `actions/configure-pages@v5` in the build job, as in GitHub's documented deployment pattern.
    - no deployment from pull requests.
 2. Set the repository's Pages source to **GitHub Actions**.
 3. Restrict the `github-pages` environment to the `main` branch.
-4. Enable `release_enabled` only after the first edition passes Phase 3 and the release build passes locally.
+4. Enable `release_enabled` only after Phases 1, 2, 3 and 5 have passed for the pages being released, and the release build passes locally.
 5. Verify the live URL, search, navigation, canonical links and 404.
 6. Verify rollback by re-running the previous successful deployment workflow.
 
@@ -251,16 +254,18 @@ Tasks:
 
 ## 6. First milestone (thin vertical slice)
 
-Do not build the whole site first. The first milestone proves the entire chain with one document:
+Do not build the whole site first. The first milestone proves the entire chain with one document, and it may not skip a gate:
 
-1. Approve the publication policy correction, if any.
-2. Author and review the academic-framework edition.
-3. Record its hash and publication approval.
-4. Enable `release_enabled`.
-5. Add the Pages workflow and the `github-pages` environment restriction.
-6. Deploy and verify the URL, navigation, source link and 404.
-7. Re-run the previous deployment to prove rollback.
-8. Only then begin the second edition.
+1. Approve the publication policy and record the first-edition publication decision.
+2. Pass the Phase 1 rendering tests, including explicitly configured and visibly rendered mathematics.
+3. Complete and review the existing academic-framework edition.
+4. Pass the Phase 2 publication-layer negative tests: withheld paths, navigation consistency, duplicate destinations, path traversal, symlinks and hash mismatch.
+5. Complete pre-deployment QA for the pages that will be published: internal links, no personal or draft material, canonical-source links, mobile layout and the independence statement.
+6. Submit the exact edition for publication review and obtain programme-owner approval; record the hash.
+7. Only after all of the above, enable `release_enabled` and introduce the Pages deployment workflow.
+8. Deploy and verify the URL, navigation, source link and 404.
+9. Re-run the previous deployment to prove rollback.
+10. Only then begin the second edition.
 
 This satisfies the recommendation to prototype with one approved document, while using the publication layer that already exists.
 
@@ -307,7 +312,7 @@ The migration is complete only when all of the following hold:
 |---|---|
 | Zensical is beta | Pin `0.1.5`; test rendering before each upgrade; keep the last working artifact |
 | Approved document mistaken for publication approval | Two-approval policy; editions; explicit review block and hash |
-| Personal starting-level data leaks | Sanitised knowledge-architecture edition; exclusion review; negative test on withheld paths |
+| Personal starting-level data leaks | Sanitised knowledge-architecture edition; exclusion review; negative test on withheld paths; remove genuinely private material from the public repository itself |
 | Repository-relative links break on the site | Editions resolve links; QA link check |
 | Stale pages survive a removal | `--clean` builds; manifest is the only source; deploy fresh artifact |
 | Hash drift on every edit | Publication review is re-run deliberately; hash helper prints, never approves |

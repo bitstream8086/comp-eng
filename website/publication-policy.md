@@ -35,11 +35,11 @@ The following are not website content by default:
 - Archives, exported conversations, working notes, private correspondence, and planning trackers.
 - Drafts, superseded schedules, temporary prompts, and documents awaiting academic approval.
 - Learner-specific diagnostic information or individual starting-level records. These require a deliberately sanitised public edition; the original record is not eligible for direct publication.
-- Course catalogues and course materials until their academic gates and separate publication reviews are complete.
+- Course catalogues and course materials until their separate publication reviews are complete. Academic approval does not authorise publication.
 - Templates, internal generation standards, and governance documents until their public value, context, and publication rights have been reviewed.
 - Secrets, credentials, private contact details, or any information that should not be made permanently public.
 
-The current knowledge architecture contains a learner-specific starting-level baseline and must not be copied directly to the site. The current course catalogue remains an academic draft and is not eligible for publication.
+The current knowledge architecture contains a learner-specific starting-level baseline and must not be copied directly to the site. The current course catalogue holds academic approval (2026-12-04) but no publication approval; it is not eligible for publication until separately reviewed.
 
 ## 5. Manifest requirements
 
@@ -81,4 +81,4 @@ Remove a page from the manifest when its publication approval is withdrawn. A ge
 
 ## 8. Current scope
 
-The initial prototype contains only two newly authored, general-purpose pages: an overview and an explanation of the publication model. They are preview-only. No source curriculum document is currently approved for website publication.
+The prototype contains two newly authored pages (an overview and an explanation of the publication model) and one sanitised public edition of the academic framework. All three are preview-only. No source curriculum document currently holds publication approval. The course catalogue and prerequisite graph hold academic approval dated 2026-12-04; that does not authorise publication.
