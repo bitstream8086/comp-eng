@@ -1,9 +1,9 @@
 # Prerequisite graph and validation report
 
 **Status:** Draft — Prompt 8; awaiting programme-owner approval.  
-**Source catalogue:** `degree/course-catalogue.md`, SHA `1a93dcecb14fdab67338122164b44952e33029e9` (read from `main`).  
+**Source catalogue:** `degree/course-catalogue.md`, SHA `09bb49133b6e5f3c0e040d227cc5bf59965fd35a` (read from `main`).  
 **Governing architecture:** `governance/01-curriculum-architecture.md`, SHA `be804b604a0f4f1500da6caa24f6bfc5fb82c258`.  
-**Scope:** Audit of the Prompt 7 draft, followed by the programme-owner decisions applied so far: PC-01 (keep MTH-202, MTH-301 and PHY-202 independently designed, without adopting MIT course mappings); PC-02 (remove 32 transitive edges); and PC-03 (reclassify MTH-302's relationship and all five remaining corequisite declarations). PC-04 and PC-05 remain unresolved.
+**Scope:** Audit of the Prompt 7 draft, followed by the programme-owner decisions applied so far: PC-01 (keep MTH-202, MTH-301 and PHY-202 independently designed, without adopting MIT course mappings); PC-02 (remove 32 transitive edges); PC-03 (reclassify MTH-302's relationship and all five remaining corequisite declarations); and PC-04 (replace the CPE-402 integration-course gate with its foundational architecture prerequisite). PC-05 remains unresolved.
 
 This graph is derived from the current **Prompt 7 draft**. The accepted edits do not approve that catalogue. This document remains provisional until the remaining programme decisions are resolved and the catalogue and graph have both passed their approval gates.
 
@@ -19,12 +19,12 @@ This graph is derived from the current **Prompt 7 draft**. The accepted edits do
 | Unknown prerequisite/corequisite course codes | 0 |
 | Directed prerequisite cycles | 0 |
 | Courses with no hard prerequisite | 6 |
-| Longest prerequisite chain | 10 edges / 11 courses |
+| Longest prerequisite chain | 10 edges / 11 courses (terminates at DES-401) |
 | Current structurally transitive/redundant prerequisite edges | 0 |
 | Redundant edges removed by accepted PC-02 | 32 |
 | MIT course numbers explicitly cited in the catalogue | 0 |
 
-**Main finding:** the current prerequisite graph is a DAG with no dangling course-code references. PC-01 is resolved: MTH-202, MTH-301 and PHY-202 remain independently designed programme courses, with no MIT offering adopted as an equivalent. PC-02 removed the 32 transitive edges. PC-03 reclassified MTH-301 for MTH-302 and all five other former corequisites as non-mandatory recommended preparation; the live catalogue now has 68 prerequisite edges and no corequisites. No transitive prerequisite edges remain. PC-04 (CPE-402) and the scope-dependent prerequisite decisions in PC-05 remain unresolved.
+**Main finding:** the current prerequisite graph is a DAG with no dangling course-code references. PC-01 is resolved: MTH-202, MTH-301 and PHY-202 remain independently designed programme courses, with no MIT offering adopted as an equivalent. PC-02 removed the 32 transitive edges. PC-03 reclassified MTH-301 for MTH-302 and all five other former corequisites as non-mandatory recommended preparation; the live catalogue has 68 prerequisite edges and no corequisites. PC-04 is resolved: CPE-402 requires CPE-201 only; neither CPE-301 nor CPE-401 is required under the current computational modelling and performance-evaluation scope. No transitive prerequisite edges remain. The scope-dependent prerequisite decisions in PC-05 remain unresolved.
 
 The catalogue itself states that its relationships are programme dependencies, that MIT checks are deferred, and that no MIT course number or external formal prerequisite is asserted. That statement is consistent with the file: a search of all 812 catalogue lines found no MIT course number or named external formal prerequisite. The MIT references below are therefore **benchmark checks and conditional analogies**, not claims that the programme has adopted MIT's course requirements.
 
@@ -163,7 +163,7 @@ flowchart LR
   CPE302 --> CPE401
   SYS301 --> CPE401
   DES302 --> CPE401
-  CPE401 --> CPE402
+  CPE201 --> CPE402
   CPE201 --> SYS201
   SYS201 --> SYS301
   CSC202 --> SYS301
@@ -197,12 +197,12 @@ These are not missing graph nodes. They are intended entry points. `PHY-101` and
 
 ### Longest paths
 
-The current maximum depth is ten directed prerequisite edges (eleven courses). Two endpoints tie:
+The current maximum depth is ten directed prerequisite edges (eleven courses). The only endpoint at that depth is `DES-401`, reached through the capstone preparation route:
 
-1. `MTH-101 → MTH-103 → MTH-201 → PHY-201 → EEE-201 → EEE-301 → EEE-302 → DES-301 → DES-302 → CPE-401 → CPE-402`
-2. The same path through `CPE-401\), ending instead at `DES-401`.
+`MTH-101 → MTH-103 → MTH-201 → PHY-201 → EEE-201 → EEE-301 → EEE-302 → DES-301 → DES-302 → CPE-401 → DES-401`
 
-The second path leads to the capstone and may be academically intentional. The first is problematic: an advanced architecture course inherits a long instrumentation, verification, and project-management route because it requires `CPE-401`. That dependency needs a specific academic justification; the present `CPE-402` scope does not supply one.
+The former ten-edge route to CPE-402 no longer exists. CPE-402 now depends directly on CPE-201, removing the unrelated instrumentation, verification, embedded-systems and project-management chain from its entry requirements.
+
 
 ---
 
@@ -365,6 +365,8 @@ There are no hard prerequisite edges for `DES-101`, `HUM-101`, `HUM-102`, `HUM-1
 
 ## 6. Structural checks and diagnosis
 
+**Baseline/current distinction:** §§6.1–6.6 preserve the original Prompt 8 audit findings for the initial catalogue revision. The live state after accepted corrections is reported in §6.7 and the applied decisions in §7; do not read the historical FAIL findings as the current verdict.
+
 ### 6.1 Cycles
 
 **PASS.** A topological sort processes all 45 course nodes. No directed cycle exists among the 100 hard prerequisite edges.
@@ -464,7 +466,7 @@ The table in §6.6 is the accepted **baseline audit verdict** for the original P
 | Topological sort | All 45 nodes processed |
 | Cycles | 0 |
 | Remaining transitive/redundant edges | 0 |
-| Longest prerequisite path | 10 edges / 11 courses |
+| Longest prerequisite path | 10 edges / 11 courses, ending at DES-401 |
 
 **Current-state six-check result after PC-01, PC-02 and PC-03 decisions:**
 
@@ -474,8 +476,8 @@ The table in §6.6 is the accepted **baseline audit verdict** for the original P
 | 2. MIT prerequisite reconciliation | **PASS — no adopted MIT mappings** | No MIT course number or external formal prerequisite is claimed. The three reference cases remain accurately distinguished by offering. |
 | 3. Directed acyclic graph / cycle check | **PASS** | Topological sort processes all 45 nodes; no directed prerequisite cycles. |
 | 4. Foundation coverage / missing-node check | **PASS at graph level** | Six intended roots; no dangling dependencies. Detailed course-outcome evidence remains a later specification task. |
-| 5. Necessity and justification of hard prerequisites | **NEEDS REVIEW** | The 32 transitive edges and the PC-01/PC-03 relationship questions are resolved. The remaining scope-dependent hard gates are isolated in PC-04 and PC-05 and must be resolved against explicit learning and assessment criteria. |
-| 6. Chain length and duplication | **PASS, with one pending course-specific decision** | No redundant edges remain. A ten-edge chain is not inherently defective in a self-paced DAG. The route into CPE-402 still requires the PC-04 decision; path length alone is not grounds for deleting a prerequisite. |
+| 5. Necessity and justification of hard prerequisites | **NEEDS REVIEW** | PC-01, PC-02, PC-03 and PC-04 are resolved. The remaining scope-dependent hard gates are isolated in PC-05 and must be resolved against explicit learning and assessment criteria. |
+| 6. Chain length and duplication | **PASS** | No redundant edges remain. A ten-edge chain is not inherently defective in a self-paced DAG; the only ten-edge path terminates at the capstone, DES-401. CPE-402's unrelated long path has been removed by PC-04. |
 
 
 
@@ -512,13 +514,27 @@ All five remaining former corequisites have been reclassified as recommended pre
 
 The resulting current catalogue has zero corequisites. A future specification may propose reinstatement only by providing the exact observable evidence required by the corresponding PC-03 test; it must then receive programme-owner approval and a new graph audit. Corequisites are not inferred from convenience, subject overlap or a general claim that one course is useful to another.
 
-### PC-04 — Replace the CPE-402 integration gate with a testable implementation criterion
+### PC-04 — Finalise CPE-402 prerequisites from its required practical assessment
 
-The current CPE-402 prerequisite `CPE-401` is not justified by the catalogue's architecture/performance scope. Replace it with `CPE-201` as the foundational architecture prerequisite.
+<badge color="success">Applied — CPE-201 only</badge>
 
-Retain `CPE-301` as an additional hard prerequisite **if and only if** the CPE-402 assessment contains at least one required submission in which the learner writes synthesizable Verilog and demonstrates its operation on an FPGA target. If every practical task is simulation-only, analytical, or performance-model-based, CPE-301 is not a prerequisite; CPE-201 is the sole architecture prerequisite.
+The CPE-402 catalogue entry specifies:
 
-Do not retain CPE-401 as a prerequisite under either branch unless the CPE-402 outcomes are materially expanded to require prior integrated hardware/software co-design and the assessment explicitly tests that prior capability.
+- Instructional character: theory, analytical/problem-solving, computational and design/project.
+- Delivery: Scholar self-study, text-led and computational/virtual laboratory.
+- Scope: advanced processor microarchitecture, memory hierarchy, parallel execution and architecture-level performance trade-offs using quantitative models and reproducible evaluation.
+
+It does **not** specify a required submission in which the learner writes synthesizable Verilog and demonstrates it on an FPGA target. The required practical work recorded in the catalogue is computational/virtual-laboratory modelling, simulation and quantitative performance evaluation. No physical FPGA implementation is asserted.
+
+Therefore the catalogue now records:
+
+- **Prerequisite: `CPE-201` only.** It supplies the foundational computer organisation and architecture knowledge that CPE-402 extends.
+- **`CPE-301`: not a prerequisite.** Its HDL/verification/FPGA expertise is not required by the currently specified CPE-402 practical work.
+- **`CPE-401`: not a prerequisite.** Hardware/software co-design and embedded-system integration are outside the entry requirements of the stated advanced-architecture scope.
+
+The catalogue scope explicitly records that a synthesizable-Verilog submission or FPGA-target demonstration is not currently a required assessment component. This prevents the generator from quietly assuming an FPGA requirement that would change the prerequisite decision.
+
+If a future CPE-402 specification proposes a required FPGA implementation, that is a material change to the required assessment and scope. It must be reviewed and approved as a course change; CPE-301 may then be reconsidered using the observable criterion, followed by a fresh prerequisite-graph validation. It does not reinstate CPE-401 automatically.
 
 ### PC-05 — Apply observable criteria to the remaining scope-dependent prerequisites
 
@@ -535,12 +551,12 @@ A topic's appearance in a course is not, by itself, sufficient for a hard prereq
 
 ### 7.6 What-if DAG validation of the proposed correction set
 
-A what-if cycle check was run on the **current 68-edge graph** after PC-02, the PC-01 Option B decision, and the PC-03 corequisite reclassifications. The PC-03 changes do not add, remove or redirect a hard prerequisite edge; the final current graph was independently checked after the catalogue update. Corequisites are recorded separately and are not treated as prerequisite arrows. Option A remains only as a historical alternative scenario, not an adopted programme design.
+A what-if cycle check was run on the **current 68-edge graph** after PC-01, PC-02, PC-03 and the selected PC-04 decision. PC-03 changes do not add, remove or redirect a hard prerequisite edge. PC-04 replaces the single edge `CPE-401 → CPE-402` with `CPE-201 → CPE-402`, leaving the edge count unchanged. The exact updated graph was independently checked after the catalogue change. Option A remains only as a historical alternative scenario, not an adopted programme design.
 
 - **Option A (illustrative historical-OCW alignment bundle):** the tested graph models the candidate changes `MTH-202 ← MTH-201`, `MTH-301 ← MTH-103` with `MTH-201` corequisite, and `PHY-202 ← PHY-201, MTH-301`. This is one possible programme mapping based on the historical OCW requirements, not a model of every possible current-catalogue alignment. If the programme owner selects the current MIT catalogue rather than those archived offerings, rerun the exact graph test after mapping the current Calculus II / Physics II requirements to programme outcomes.
 - **Option B (independent courses):** the existing MTH-202, MTH-301 and PHY-202 relationships remain subject to the three observable tests in PC-05.
 - Each relevant conditional PC-05 edge is enumerated as either retained (criterion met) or removed (criterion not met).
-- CPE-402 is tested both without CPE-301 and with CPE-301 as an additional prerequisite under the FPGA assessment condition.
+- The selected PC-04 branch has `CPE-201 → CPE-402` only; CPE-301 is not required because no FPGA-target assessment is specified. The alternate FPGA branch remains a hypothetical change scenario, not the current course design.
 - PC-02 remains applied in all branches.
 
 **Results for the stated historical-OCW candidate bundle and independent-course alternative:**
@@ -553,7 +569,7 @@ A what-if cycle check was run on the **current 68-edge graph** after PC-02, the 
 
 All 144 variants processed all 45 course nodes in a topological sort. **Every tested correction combination remains a DAG.** Therefore the proposed changes do not introduce a prerequisite cycle under either PC-01 option or any combination of the checkable PC-04/PC-05 conditions.
 
-This is a structural what-if result, not approval of any conditional edge. PC-01 and PC-03 are now resolved. After PC-04 and PC-05 are decided against the relevant course specifications, regenerate and revalidate the exact final graph before Prompt 9.
+This is a structural what-if result, not approval of any conditional edge. PC-01, PC-03 and PC-04 are now resolved and applied. PC-05 remains to be decided against the relevant course scopes and assessment conditions; regenerate and revalidate the exact final graph after those decisions and before Prompt 9.
 
 ---
 
@@ -574,6 +590,6 @@ All sources below are MIT-owned official pages. The OCW syllabi are identified b
 
 ## 9. Approval gate
 
-Prompt 8 has produced the revised draft catalogue graph and validation report. PC-01, PC-02 and PC-03 have been resolved and applied: the three programme courses remain independently designed; the 32 transitive edges have been removed; and all six former corequisite declarations have been reclassified as recommended preparation, leaving zero corequisites. The catalogue remains **Draft — awaiting programme-owner approval**. This report also remains **Draft — awaiting programme-owner approval**.
+Prompt 8 has produced the revised draft catalogue graph and validation report. PC-01, PC-02, PC-03 and PC-04 have been resolved and applied: the three programme courses remain independently designed; the 32 transitive edges have been removed; all six former corequisite declarations have been reclassified as recommended preparation, leaving zero corequisites; and CPE-402 now requires CPE-201 only. The catalogue remains **Draft — awaiting programme-owner approval**. This report also remains **Draft — awaiting programme-owner approval**.
 
-The remaining decisions are PC-04 (the CPE-402 prerequisite and its checkable FPGA implementation condition) and PC-05 (the scope-dependent prerequisite gates). After those are resolved, update the catalogue only with the accepted decisions, regenerate the exact graph and repeat all six validation checks. Do not proceed to Prompt 9, degree-plan construction or course specification generation until both the catalogue and this graph have been explicitly approved.
+The remaining decisions are the scope-dependent prerequisite gates in PC-05. After those are resolved, update the catalogue only with the accepted decisions, regenerate the exact graph and repeat all six validation checks. Do not proceed to Prompt 9, degree-plan construction or course specification generation until both the catalogue and this graph have been explicitly approved.
