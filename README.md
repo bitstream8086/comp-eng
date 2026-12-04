@@ -3,10 +3,14 @@
 A Computer Engineering curriculum, written as a **curriculum-generation system**
 rather than as a timetable.
 
-The two files that define the job are `programme/prompt-latest.md` and
-`programme/prompt-recent.md`. They outrank every other file in this repository.
-Everything else either supplies content constraints or is an output that is still
-under audit.
+The two files that define the currently commissioned work are
+`programme/prompt-latest.md` and `programme/prompt-recent.md`. They govern task
+scope, deliverables, sequence and approval gates. They do **not** silently amend
+approved academic policy. Approved governance documents retain authority within
+their assigned scopes; the academic framework remains the highest academic
+authority. The Curriculum Bible's §11 defines the scoped document hierarchy and
+revision procedure. Other repository files are approved governing records, source
+constraints, or outputs under audit.
 
 ---
 
@@ -72,22 +76,38 @@ Nothing downstream of a gate is treated as approved before that gate is approved
 
 ## Precedence
 
-The prompts and the intake answers govern different things, so there are two axes.
+The repository separates three concerns: the task being commissioned, the
+learner-specific constraints the work must satisfy, and the academic documents
+that govern programme content.
 
-**What to build (structure and order):**
+**What work is being commissioned:**
 
-1. `programme/prompt-latest.md` — scope, presentation, depth, framework, generation
-   standards, repository layout.
-2. `programme/prompt-recent.md` — quality bar, defect list, approval gate, Month 1
-   start date.
+1. `programme/prompt-latest.md` — scope, presentation, depth, generation-system
+   requirements and repository layout.
+2. `programme/prompt-recent.md` — current quality bar, defect list, approval gate
+   and Month 1 start date.
 
-**What the content must satisfy (constraints and facts):**
+These prompts govern the work requested and its sequence. They do not by themselves
+change an approved academic rule.
 
-1. `sources/clarification.md` — latest answers; overrides earlier answers.
-2. `sources/programme-brief.md` — goals, honest starting level, budget, equipment.
-3. `sources/prompts-history.md` — the owner's own corrections.
-4. `sources/originality-rule.md` — do not reuse another AI's first draft.
-5. Verified primary sources — course catalogues, syllabi, current local prices.
+**What the work must accommodate (learner facts and constraints):**
+
+1. `sources/clarification.md` — latest answers; takes precedence over earlier
+   intake statements on the same question.
+2. `sources/programme-brief.md` — goals, starting level, budget and equipment.
+3. `sources/prompts-history.md` — the owner's recorded corrections.
+4. `sources/originality-rule.md` — originality requirements.
+5. Verified primary sources — external course requirements, standards and current
+   factual information.
+
+**What governs academic content and document authority:**
+
+The approved `governance/00-academic-framework.md` is the highest academic
+authority. The approved curriculum architecture, course-generation standard,
+stream architecture, templates, knowledge architecture, catalogue and prerequisite
+graph govern their respective delegated scopes and must conform to their governing
+documents. `governance/00-curriculum-bible.md` integrates this structure but does
+not override those owners. See its §11 for the full authority and revision rules.
 
 **Outputs under audit, never sources:**
 
