@@ -1,8 +1,8 @@
-# Provisional Four-Stage Curriculum Map
+# Four-Stage Curriculum Map
 
-**Status:** Provisional curriculum map draft — awaiting programme-owner review and approval. This is a planning allocation, not an approved degree plan.
+**Status:** Approved — programme-owner approval recorded 2026-12-04. This is the approved four-stage curriculum map, not a detailed degree plan.
 
-**Revision:** `0.1.1` (review-corrected draft).
+**Revision:** `0.1.1` (approved).
 
 **Authority:** Prepared under the approved Curriculum Bible. The academic framework remains the highest academic authority; the curriculum architecture, stream architecture, catalogue and prerequisite graph retain authority within their respective scopes.
 
@@ -394,20 +394,23 @@ No course is treated as Elective until the catalogue and degree plan have been a
 
 ---
 
-## 13. Approval gate
+## 13. Approval record and authority boundary
 
-This file is a provisional map for programme-owner review. It becomes the normative stage allocation only after explicit approval of this exact revision.
+**Programme-owner decision:** Approved on **2026-12-04**.
 
-Approval of this map will not:
+**Approved revision:** `0.1.1` — the exact review-corrected content identified by pre-approval blob SHA
+`21b6fead90b9f1e3e7a3b24aa38baa53fd5a4ccc`.
+
+This approval establishes the four-stage course allocation, stream-role presentation, requirement and prerequisite transcription, stage-integration evidence anchors, capstone structure and graduation-evidence mapping contained in that exact revision.
+
+Approval of this map does not:
 - amend or reapprove the academic framework, Curriculum Bible, curriculum architecture, stream architecture, knowledge architecture, catalogue or prerequisite graph;
 - add or remove a course, change a course's primary domain, level, requirement status or stream affiliation;
 - change any of the 66 hard prerequisite relationships;
-- resolve the Stage 4 elective group or set a programme credit total;
-- approve course specifications, learning materials, a semester plan, the degree plan or website publication.
+- resolve the Stage 4 elective group or set programme/course credit values;
+- approve individual course specifications, learning materials, detailed workload estimates, a semester plan or public website edition.
 
-**Decision requested:** approve or return for revision provisional map revision `0.1.0`, identified by its committed file content and blob SHA.
-
----
+**Next planning boundary:** The approved map is now the controlling stage-allocation basis. Detailed degree planning must follow the approved course-definition work and use verified course workload estimates. The Stage 4 advanced elective requirement remains unresolved until its choice group and amount are formally defined and approved.
 
 ## Source snapshot
 
@@ -425,4 +428,4 @@ This map was prepared against the following approved repository revisions:
 
 A source SHA identifies the exact file consulted. If an owner document changes before map approval, the affected allocations and claims must be rechecked. This map is subordinate to every listed owner within that owner's assigned scope.
 
-**Document status:** Provisional curriculum map draft; programme-owner approval required.
+**Document status:** Approved four-stage curriculum map revision `0.1.1`; detailed degree plan not yet created.
