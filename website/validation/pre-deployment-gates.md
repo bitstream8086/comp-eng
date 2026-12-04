@@ -191,6 +191,8 @@ focus ring on toggles                  2px solid accent
 heading permalink target               30×37 px
 ```
 
+The same checks passed against the live deployment of `73ed3e7`: `assets/a11y.js` served, no horizontal overflow at 500 px, drawer focus entered the navigation and returned on Escape, search focused its input, accepted typing and closed via Escape or its own close button with the header restored.
+
 Not verified: a true 390 px device viewport (Firefox clamps headless windows to 500 px), touch gestures, screen-reader announcement, and colour contrast measurement.
 
 ## Not covered
