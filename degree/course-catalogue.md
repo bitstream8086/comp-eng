@@ -444,7 +444,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Knowledge areas covered:** CPE-03.
 - **Prerequisites:** `CPE-101`, `CSC-202`.
 - **Corequisites:** None.
-- **Recommended preparation:** None. Computer-architecture knowledge from `CPE-201` may provide context for processor-oriented examples, but no processor-component implementation is required.
+- **Recommended preparation:** `CPE-201` — useful context for architecture-focused examples, but no CPE-201 ISA or processor-component knowledge is required for entry or assessment.
 - **Scope:** Uses synthesizable Verilog, testbenches, waveform analysis, synthesis and FPGA implementation to verify digital designs against specifications. Required projects implement general combinational or sequential digital designs; they do not require a processor datapath, control unit or instruction-decode stage.
 
 #### CPE-302 — Embedded Systems
