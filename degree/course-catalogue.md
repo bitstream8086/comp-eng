@@ -210,7 +210,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Prerequisites:** `PHY-201`.
 - **Corequisites:** None.
 - **Recommended preparation:** `MTH-202` and `MTH-203` — useful for broader linear-algebra, complex-method and probability fluency, but neither full course is a progression gate; PHY-202 teaches the narrower quantum-specific mathematical tools it needs before assessing their application.
-- **Scope:** Develops modern physical models from quantisation and atomic structure to wave-particle duality, qubits, measurement, decoherence and noise. Before assessing quantum-state and measurement work, the course introduces the required complex-vector and matrix formalism and the elementary probability used for measurement outcomes, decoherence and noise. This is a focused application-level bridge, not a substitute for the broader MTH-202 or MTH-203 courses.
+- **Scope:** Develops modern physical models from quantisation and atomic structure to wave-particle duality, qubits, measurement, decoherence and noise. Before assessing quantum-state and measurement work, the course introduces the focused complex-vector and matrix formalism needed for qubit states and operators, including inner products and the required basic matrix operations, together with elementary event and conditional probability for measurement outcomes and introductory noise analysis. This is a focused application-level bridge, not a substitute for the broader MTH-202 or MTH-203 courses.
 
 #### PHY-301 — Solid-State and Semiconductor Physics
 - **Primary domain:** PHY — Physics.
@@ -312,7 +312,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Prerequisites:** `CSC-101`, `MTH-102`.
 - **Corequisites:** None.
 - **Recommended preparation:** `CPE-201` — useful architectural context for machine-code translation, but its specific instruction set and ABI are not assumed.
-- **Scope:** Develops automata, grammars, computability limits, compiler stages and source-to-machine translation including assembly, object code and linking. The required compiler translation work uses an abstract teaching machine/target instruction set introduced within CSC-302; it does not require prior mastery of the specific ISA taught in CPE-201.
+- **Scope:** Develops automata, grammars, computability limits, compiler stages and source-to-machine translation including assembly, object code and linking. The course introduces a minimal abstract target machine, including registers, addressing modes, instruction formats/encoding and assembly syntax, before the assessed compiler translation work. Its target is not the specific ISA taught in CPE-201, and prior CPE-201 completion is not assumed.
 
 #### CSC-303 — Quantum Information, Algorithms and Simulation
 - **Primary domain:** CSC — Computer science.
@@ -358,7 +358,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Prerequisites:** `EEE-201`, `PHY-301`.
 - **Corequisites:** None.
 - **Recommended preparation:** `CPE-101` — useful context for digital signal conventions, but prior digital-logic design is not required; EEE-202 teaches the electrical logic-interface concepts it assesses.
-- **Scope:** Explains and applies diodes, BJTs, MOSFETs, amplifiers and transistor-level logic interfaces in safe low-voltage circuits with device and thermal constraints. The course teaches voltage levels, switching, pull-ups/pull-downs, compatibility and protection; it does not require learners to derive or implement Boolean, combinational or sequential logic designs using prior CPE-101 outcomes.
+- **Scope:** Explains and applies diodes, BJTs, MOSFETs, amplifiers and transistor-level logic interfaces in safe low-voltage circuits with device and thermal constraints. The course introduces the digital-signal and basic gate-level context required for electrical interfacing, then teaches voltage levels, switching, pull-ups/pull-downs, compatibility and protection. It does not assume prior CPE-101 completion or require learners to derive or implement Boolean, combinational or sequential logic designs as an assessed task.
 
 #### EEE-301 — Signals and Systems
 - **Primary domain:** EEE — Electrical and electronic engineering.
