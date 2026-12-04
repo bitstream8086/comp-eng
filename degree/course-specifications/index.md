@@ -9,11 +9,11 @@ This directory contains one course-specific planning baseline for every course i
 
 **Drafted:** curriculum justification, prerequisite record, draft measurable outcomes, scope and syllabus units/subtopics (workflow Stages 1–5).
 
-**Stage 6 complete for the first three courses:** MTH-101, DES-101 and HUM-101 now have seven unit records and eighteen fully specified sessions. DES-101 also has one bounded design brief. These three courses are `developing`; their Stage 7 assessments, independent audits and Stage 9 approval remain outstanding.
+**Stage 6 complete for the first five courses:** MTH-101, DES-101, HUM-101, HUM-102 and HUM-103 have ten unit records and twenty-seven fully specified sessions. DES-101 also has one bounded design brief. These five courses are `developing`; their Stage 7 assessments, independent audits and Stage 9 approval remain outstanding.
 
-**Not completed for the remaining 42 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
+**Not completed for the remaining 40 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
 
-All lifecycle states remain planned. No internal credit values or notional workload hours are assigned because actual activity/assessment inventories do not yet exist. No external resources, URLs, software versions, calculations, code outputs, measurements or reproducibility claims are represented as verified.
+The first five courses are developing; the remaining 40 course baselines remain planned. No course is approved or active. No internal credit values or notional workload hours are assigned because actual activity/assessment inventories do not yet exist. No external resources, URLs, software versions, calculations, code outputs, measurements or reproducibility claims are represented as verified.
 
 ## 2. Source authority snapshot
 
@@ -36,9 +36,9 @@ The approved catalogue and knowledge architecture govern identity and mapped con
 |---|---:|
 | Catalogue courses | 45 |
 | Course specification files | 45 |
-| Stage 6 instructional packages complete | 3 |
-| Learning unit records created | 7 |
-| Learning sessions created | 18 |
+| Stage 6 instructional packages complete | 5 |
+| Learning unit records created | 10 |
+| Learning sessions created | 27 |
 | Bounded design activity records | 1 |
 | Stage 7 assessment instruments completed | 0 |
 | Formal Stage 8 audits completed | 0 |
