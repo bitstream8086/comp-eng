@@ -24,7 +24,7 @@ CE remains the primary stream. Q remains a supporting specialisation, with its a
 
 ### 1.4 Prerequisite notation
 
-Prerequisites and corequisites below are intended programme course-code dependencies. They are not external institutional prerequisites. They have not been checked against MIT course offerings; that verification is explicitly deferred to Prompt 8. Where earlier learning has already been acquired, the curriculum architecture's self-study readiness-adaptation route may establish the required knowledge without requiring redundant repetition of a whole course. The final dependency graph and diagnostic evidence are deferred to Prompt 8.
+Prerequisites, corequisites and recommended preparation below are programme relationships, not external institutional requirements. MTH-202, MTH-301 and PHY-202 are independently designed programme courses; MIT 18.06, 18.03 and 8.04 are comparative references only, not adopted equivalents. No MIT formal prerequisite or corequisite is imported as a programme gate. Prompt 8 checked the specified MIT examples, but this catalogue asserts no MIT course mapping or external formal prerequisite. Where earlier learning has already been acquired, the curriculum architecture's self-study readiness-adaptation route may establish the required knowledge without requiring redundant repetition of a whole course. The final dependency graph and diagnostic evidence are recorded in Prompt 8.
 
 No calendar, semester, week, credit or workload allocation is made here.
 
@@ -178,8 +178,9 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Graduate capabilities served:** GC-02, GC-09 — Scientific reasoning; Experimentation and measurement.
 - **Knowledge areas covered:** PHY-01; PHY-04.
 - **Prerequisites:** `MTH-101`.
-- **Corequisites:** `MTH-103`.
-- **Scope:** Explains motion, forces, energy, momentum, rotation, oscillations, heat transfer and thermodynamic behaviour using quantitative models.
+- **Corequisites:** None.
+- **Recommended preparation:** `MTH-103` — useful for calculus-based extensions to mechanics and thermal modelling, but the required entry knowledge is algebra, functions and trigonometry from `MTH-101`; any calculus method needed for a required outcome must be taught within `PHY-101` before its assessed use.
+- **Scope:** Explains motion, forces, energy, momentum, rotation, oscillations, heat transfer and thermodynamic behaviour using quantitative models. Required baseline outcomes are achievable from algebraic and trigonometric foundations; calculus-based methods may enrich the treatment but are not assumed at entry.
 
 #### PHY-201 — Electricity, Magnetism, Waves and Optics
 - **Primary domain:** PHY — Physics.
@@ -250,7 +251,8 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Graduate capabilities served:** GC-03 — Programming and software construction.
 - **Knowledge areas covered:** CSC-01; CSC-06 (CSC-06.1, CSC-06.2).
 - **Prerequisites:** `MTH-101`.
-- **Corequisites:** `MTH-102`.
+- **Corequisites:** None.
+- **Recommended preparation:** `MTH-102` — useful for logic, sets and discrete reasoning, but not assumed for introductory C++ programming; `CSC-101` teaches the programming logic required by its own outcomes.
 - **Scope:** Develops computational thinking and C++17 program construction alongside binary, numeric and text representation, tracing and basic correctness.
 
 #### CSC-201 — Data Structures and Algorithmic Foundations
@@ -336,8 +338,9 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Graduate capabilities served:** GC-02, GC-04, GC-09 — Scientific reasoning; Digital systems design; Experimentation and measurement.
 - **Knowledge areas covered:** EEE-01; MTH-10 (MTH-10.2).
 - **Prerequisites:** `PHY-201`, `MTH-202`.
-- **Corequisites:** `MTH-301`.
-- **Scope:** Develops quantitative analysis of low-voltage networks, circuit laws, network theorems, transients, phasors, loading and circuit models.
+- **Corequisites:** None.
+- **Recommended preparation:** `MTH-301` — useful for deeper differential-equation treatment of circuit dynamics, but not required for entry or for the baseline transient outcomes in `EEE-201`.
+- **Scope:** Develops quantitative analysis of low-voltage networks, circuit laws, network theorems, first-order transients, phasors, loading and circuit models. The course specification must teach the methods required for its assessed first-order transient work; higher-order differential-equation, Laplace-transform and state-space analysis belongs in later courses whose prerequisites include `MTH-301`.
 
 #### EEE-202 — Electronic Devices and Circuits
 - **Primary domain:** EEE — Electrical and electronic engineering.
@@ -495,8 +498,9 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Graduate capabilities served:** GC-03, GC-05, GC-07, GC-08 — Programming and software construction; Computer architecture; Systems software and networks; Hardware–software integration.
 - **Knowledge areas covered:** SYS-01.
 - **Prerequisites:** `CPE-201`.
-- **Corequisites:** `CSC-202`.
-- **Scope:** Uses systems C and low-level interfaces to explain memory, machine representation, compilation, linking and hardware-facing software behaviour.
+- **Corequisites:** None.
+- **Recommended preparation:** `CSC-202` — useful for modular software construction, version control, build workflows, testing and maintenance, but not required for entry; `SYS-201` must teach or specify the minimum development practices needed for its own exercises.
+- **Scope:** Uses systems C and low-level interfaces to explain memory, machine representation, compilation, linking and hardware-facing software behaviour. The course specification must provide the minimum build, debugging and verification practices needed for its own assessed work rather than assume prior completion of `CSC-202`.
 
 #### SYS-301 — Operating Systems and Concurrency
 - **Primary domain:** SYS — Systems.
@@ -568,8 +572,9 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Graduate capabilities served:** GC-10, GC-11 — Engineering design; Technical communication.
 - **Knowledge areas covered:** DES-01; DES-02.
 - **Prerequisites:** None.
-- **Corequisites:** `HUM-101`.
-- **Scope:** Converts a need into a bounded problem, verifiable requirements, system architecture and justified design representations.
+- **Corequisites:** None.
+- **Recommended preparation:** `HUM-101` — useful for technical explanation, evidence-based argument and clear documentation, but not required for entry; `DES-101` teaches the requirements-writing and specification conventions needed for its own outcomes.
+- **Scope:** Converts a need into a bounded problem, verifiable requirements, system architecture and justified design representations. The course specification must teach and assess its own requirements-writing conventions rather than assume prior completion of `HUM-101`.
 
 #### DES-301 — Build, Test, Verification and Validation
 - **Primary domain:** DES — Engineering design.
