@@ -6,7 +6,7 @@
 
 **Identity:** This is the **Curriculum Bible**: the governing structure of the complete Computer Engineering programme. It is not the **Study Bible**. `programme/00-bible.md` is the learner's personal operating plan — streams, day types, sessions, school obligations and weekly queues. The Curriculum Bible governs the programme as an academic artefact. The two documents have different audiences, different authority and different file paths, and neither may be substituted for the other.
 
-**Purpose:** Establish the governing structure of the programme — what it is, what it must achieve, how it is organised, how competence is evidenced, and which document decides what — before detailed degree planning and course generation proceed. The approved catalogue and graph have already unblocked Prompt 9; preparing this outline neither reopens that decision nor retroactively gates work the programme owner has unblocked.
+**Purpose:** Establish the governing structure of the programme — what it is, what it must achieve, how it is organised, how competence is evidenced, and which document decides what — before detailed degree planning and course generation proceed. The approved catalogue and prerequisite graph remain approved; reviewing this outline does not reopen either decision or create a new approval condition for them.
 
 **Drafting rule:** The Bible **establishes structure and delegates detail**. It refers to the already-approved academic framework, curriculum architecture, course generation standard, knowledge architecture, stream architecture and canonical templates. It does not restate, re-derive or overwrite them. Where the Bible needs a rule that already exists in an approved document, it cites that document and does not repeat the rule.
 
@@ -381,9 +381,45 @@ For every substantive change, record the owning document, the exact revision bei
 
 If this Bible merely summarises a changed owner document, update the owner document first and then correct the summary. If a proposed rule falls outside the Bible's assigned integrative scope, amend the appropriate owner document instead of adding the rule here. Approval of this Bible does not approve any other document or waive the approval gates of dependent documents.
 
-### 11.7 Status register
+### 11.7 Current document status register
 
-The Bible must carry a current, honest status register showing which documents are approved, which are drafts, and which do not yet exist. It may not describe a draft as approved, and it may not imply that the programme is accredited.
+This register distinguishes approved academic authorities, working drafts, future outputs and the separate publication process. **Approved** means that the programme owner approved the identified document or revision; a file's presence, completeness or successful audit does not imply approval. Operational plans and trackers are not academic authorities.
+
+**Approved governing documents and records**
+
+| Document | Current status |
+|---|---|
+| `governance/00-academic-framework.md` | **Approved 2026-12-03**, including programme-owner corrections made that date. Highest academic authority. |
+| `governance/01-curriculum-architecture.md` | **Approved 2026-12-03**, including the approved lifecycle and versioning amendments. |
+| `governance/02-course-generation-standard.md` | **Assembled and approved 2026-12-03**, §§1–13. Its six retained part files are also individually approved records. |
+| `programme/02-streams.md` | **Approved 2026-12-03** — four-stream architecture. |
+| `degree/knowledge-architecture.md` | **Approved 2026-12-03** — eight-domain knowledge architecture and recorded starting-level baseline. |
+| `templates/course-template.md`, `unit-template.md`, `laboratory-template.md`, `project-template.md`, `assessment-template.md` | **All five approved 2026-12-03** — canonical Prompt 5 templates. |
+| `degree/course-catalogue.md` | **Approved 2026-12-04 — Prompt 7**; 45 courses, 44 Required and one Optional. |
+| `degree/prerequisite-graph.md` | **Approved 2026-12-04 — Prompt 8**; regenerated from the approved catalogue, 66 hard prerequisite edges, no corequisites and 12 recommended-preparation relationships; all six recorded checks pass. |
+
+**Drafts and operational working records**
+
+| Document | Current status |
+|---|---|
+| `governance/00-curriculum-bible.md` | **Draft outline, revision 0.1.0 — awaiting programme-owner approval.** The full normative Curriculum Bible has not yet been written. |
+| `programme/00-bible.md` (Study Bible) | **Corrected consistency edition; ready for approval audit, not approved.** Month 1 is not included in this document. |
+| `programme/01-first-month.md` | **Superseded draft; not an active schedule and not approved.** It must be rebuilt against the approved Study Bible before use. |
+| `programme/tracker.csv` | **Existing blank four-week tracker scaffold.** Progress fields are unfilled; it is an operational record, not an approved schedule or governing document. |
+
+**Not yet created**
+
+| Output | Current status |
+|---|---|
+| Degree plan, individual course specifications and learning materials | **Not yet created.** Their creation and approval are separate downstream work; this outline does not create or approve them. |
+
+**Separate publication status**
+
+| Document/process | Current status |
+|---|---|
+| `website/publication-policy.md` and website release process | **Phase 0 implementation draft; no production release authorised.** Academic approval of this outline would not authorise website publication. Any public edition requires separate review and approval under the publication policy. |
+
+Reconcile this register against the current repository whenever an approval, revision or lifecycle decision changes. Do not infer approval from a README entry alone: the relevant owner document and the programme owner's recorded decision control.
 
 **Authoritative references:** `governance/00-academic-framework.md` status and §§1–7; `governance/01-curriculum-architecture.md`; `governance/02-course-generation-standard.md`; `programme/02-streams.md`; `README.md` "Precedence", "Order of work" and "Status"; `website/publication-policy.md`.
 
@@ -391,20 +427,63 @@ The Bible must carry a current, honest status register showing which documents a
 
 ## 12. Approval gate and drafting plan
 
-**Purpose:** State what remains before the Bible is complete, and prevent downstream work from treating this outline as approval.
+**Purpose:** Separate approval of this outline from approval of the completed Curriculum Bible and from approval to publish any public edition.
 
-**Required content**
+### 12.1 What approval of this outline means
 
-12.1 **What the full Bible adds.** Each section above expands into normative prose: the governing rule stated once, the delegated document cited, the evidence requirement named, and the boundary preserved. The full Bible must remain shorter than the sum of the documents it governs and must contain no copied tables that would drift out of sync.
+The present decision is whether the **structure and drafting plan** are suitable for developing the full Curriculum Bible. Approval confirms only the outline's section coverage, delegation map, document-authority model, boundaries and drafting requirements.
 
-12.2 **Consistency checks before approval.** The full Bible must pass: capability coverage (all thirteen), domain coverage (all eight), stage coverage (all four), stream coverage (all four), assessment-form coverage, practical-evidence coverage, and a document-authority check in which every citation resolves and no approved document is contradicted.
+Approval of this outline does **not**:
+- approve the completed Curriculum Bible, which has not yet been written;
+- amend or reapprove the academic framework, curriculum architecture, generation standard, stream architecture, templates, knowledge architecture, catalogue or prerequisite graph;
+- approve the Study Bible, Month 1 schedule, degree plan, course specifications or learning materials;
+- authorise website publication or production deployment.
 
-12.3 **Open items for the programme owner.** Approval of this outline; confirmation that the Prompt 7 catalogue and Prompt 8 graph are recorded as approved on 2026-12-04 and that Prompt 9 proceeds under those approvals; and a decision on whether the Bible is published on the website (publication is separately reviewed and currently withheld by default).
+### 12.2 Checks required for outline approval
 
-12.4 **Approval statement.** This document is an **outline only**. It is not the approved Curriculum Bible and it approves no document. The catalogue and graph were approved separately on 2026-12-04, and Prompt 9 is unblocked by that approval; this outline neither repeats that approval nor adds a condition to it. Course generation remains governed by the approved generation standard and its own gates.
+Before the programme owner approves this exact outline revision, verify that:
 
-**Boundary:** This section creates no programme content and no approval. It records the gate.
+1. all eleven substantive sections cover the required governing questions;
+2. every delegated rule points to the correct current owner document;
+3. the scoped authority and revision rules in §11 do not contradict approved governing documents;
+4. every cited repository path exists and the cited section is relevant;
+5. the status register in §11.7 matches the current repository and recorded programme-owner decisions;
+6. the outline does not reopen an already-approved decision or create an unapproved policy change.
+
+A missing check is not a pass. Any contradiction or inaccurate status entry must be corrected before approval.
+
+### 12.3 Requirements for approval of the completed Curriculum Bible
+
+After the outline is approved, the full Curriculum Bible may be drafted against it. Its later approval is a separate decision and requires, at minimum:
+
+- explicit coverage of all thirteen graduate capabilities, all eight academic domains, all four stages and all four management streams;
+- coherent treatment of assessment, practical evidence, design, research and the capstone;
+- accurate delegation to the documents that own the relevant rules, without duplicating tables that can drift out of sync;
+- traceable references to existing documents and verified external sources where needed;
+- no contradiction with an approved governing document;
+- a current and accurate document status register;
+- programme-owner approval of the exact completed revision.
+
+The completed Bible must not be treated as approved merely because this outline was approved.
+
+### 12.4 Current programme-owner decision
+
+The only decision requested at this gate is:
+
+**Approve or return for revision the exact Curriculum Bible outline revision identified by its current commit and file content.**
+
+No further confirmation of the Prompt 7 catalogue or Prompt 8 prerequisite graph is requested; both approvals are already recorded. A decision about website publication is also not part of this academic approval gate.
+
+### 12.5 Separate publication approval
+
+The repository is public, but that does not make a document an approved website edition. If a public edition of the Curriculum Bible is proposed later, it must be prepared and reviewed separately under `website/publication-policy.md`. Academic approval is not publication approval.
+
+### 12.6 Approval statement
+
+This file is an **outline only** and remains a draft until the programme owner explicitly approves the exact revision. It approves no other document. The Prompt 7 catalogue and Prompt 8 prerequisite graph retain their separate approvals dated 2026-12-04. Approval of this outline will permit drafting the full Curriculum Bible against it; it will not approve that later document or waive any other approval gate.
+
+**Boundary:** This section defines the approval gates for the outline and the later completed Curriculum Bible. It creates no programme content, publication approval or approval of downstream outputs.
 
 ---
 
-**Approval gate:** This Curriculum Bible outline awaits programme-owner approval. The Prompt 7 catalogue and Prompt 8 prerequisite graph were approved by the programme owner on 2026-12-04; this outline records that approval and does not reopen it. Prompt 9 is unblocked by those approvals. This outline does not approve any document, and it adds no gate to work the programme owner has already authorised.
+**Current approval gate:** Curriculum Bible outline, revision `0.1.0`, awaits programme-owner approval. The current decision is limited to the exact outline revision; the catalogue and prerequisite graph remain approved, and website publication remains a separate process.
