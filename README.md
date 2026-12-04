@@ -123,13 +123,13 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 
 | Document | State |
 |---|---|
-| `programme/00-bible.md` | Draft under audit. Not approved. Must be regenerated against the generation rules. |
-| `programme/01-first-month.md` | Superseded draft. Must be rebuilt for Mon 2026-12-07 after the Bible is approved. |
-| `governance/00-curriculum-bible.md` | **Draft outline — awaiting approval.** Governing structure of the programme in eleven sections plus an approval gate. Delegates to the approved framework, architecture, generation standard, knowledge architecture, streams and templates rather than duplicating them. Distinct from `programme/00-bible.md` (the personal Study Bible). |
+| `programme/00-bible.md` | **Corrected consistency edition; ready for approval audit, not approved.** Month 1 is not included. |
+| `programme/01-first-month.md` | **Superseded draft; not an active schedule and not approved.** Rebuild against the approved Study Bible before use. |
+| `governance/00-curriculum-bible.md` | **Draft outline, revision 0.1.0 — awaiting approval.** Approval applies only to the outline; the completed Curriculum Bible requires a separate approval. Distinct from `programme/00-bible.md` (the personal Study Bible). |
 | `governance/00-academic-framework.md` | **Approved 2026-12-03**, with programme-owner corrections of the same date: thirteen graduate capabilities, eight domains, four-year progression, five principles, Q as a supporting specialisation. |
 | `governance/01-curriculum-architecture.md` | **Approved 2026-12-03**, including the §§2.4 and 10 amendment defining seven course lifecycle statuses, transition rules and semantic versioning. |
 | `programme/02-streams.md` | **Approved 2026-12-03 — Prompt 4.** Four-stream architecture with CE, Q, CP and LANG capabilities/outcomes, progression, evidence, review criteria and eight-domain mapping. |
-| `programme/tracker.csv` | Empty Month 1 tracker, one row per stream per week. |
+| `programme/tracker.csv` | **Blank four-week tracker scaffold.** Progress fields are unfilled; it is an operational record, not an approved schedule or governing document. |
 | `templates/course-template.md` | **Approved 2026-12-03 — Prompt 5.** Fourteen-section course specification and derived homepage view. |
 | `templates/unit-template.md` | **Approved 2026-12-03 — Prompt 5.** Nine-section learning-unit record with required ten-function session specification. |
 | `templates/laboratory-template.md` | **Approved 2026-12-03 — Prompt 5.** Laboratory/experimental activity, safety, procedure, data, uncertainty and self-check. |
@@ -145,11 +145,13 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/02-course-generation-standard.md.part4.md` | **Approved 2026-12-03 — Sub-prompt 3.4.** §7 mathematical standards, §8 programming standards and §9 laboratory/practical-work standards. |
 | `governance/02-course-generation-standard.md.part5.md` | **Approved 2026-12-03 — Sub-prompt 3.5.** §10 Generator Directive, aligned with the approved lifecycle and versioning architecture. |
 | `governance/02-course-generation-standard.md.part6.md` | **Approved 2026-12-03 — Sub-prompt 3.6.** §§11–13 CG rules, five QA audits, course readiness and semantic versioning. |
-| `degree/prerequisite-graph.md` | **Approved 2026-12-04 — Prompt 8.** PC-01 through PC-05 are applied. The regenerated graph has 66 prerequisite edges, zero corequisites, 12 recommended-preparation relationships; all six checks PASS. |
-| Degree plan and course specifications | **Do not exist yet.** Prompt 9 is now unblocked; no Prompt 9 work has started. |
 
-The Curriculum Bible outline now records the programme's governing structure and document authority; it is a draft and approves nothing it references. The academic framework, curriculum architecture, four-stream architecture and Prompt 6 knowledge architecture are approved. All six parts of the course-generation standard (§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`. All five canonical Prompt 5 templates were approved by the programme owner on 2026-12-03. Prompt 7's 45-course catalogue and Prompt 8's prerequisite graph were explicitly approved by the programme owner on 2026-12-04. The approved catalogue and regenerated graph contain 66 prerequisite edges, zero corequisites and 12 recommended-preparation relationships; all six graph checks pass, and no dangling references, cycles or redundant edges remain. PC-01 through PC-05 are resolved. Prompt 9 is now unblocked but has not started. Individual source-part files remain retained as reviewable records.
+| Degree plan, individual course specifications and learning materials | **Not yet created.** Their creation and approval are separate downstream work; the Curriculum Bible outline does not create or approve them. |
 
+The Curriculum Bible outline is a draft and approves nothing it references. Its §11 contains the scoped authority model and a reconciled status register; §12 separates outline approval, later full-Bible approval and website publication. The academic framework, curriculum architecture, four-stream architecture and Prompt 6 knowledge architecture are approved. All six parts of the course-generation standard (§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`. All five canonical Prompt 5 templates were approved by the programme owner on 2026-12-03. Prompt 7's 45-course catalogue and Prompt 8's prerequisite graph were explicitly approved by the programme owner on 2026-12-04. The approved catalogue and regenerated graph contain 66 prerequisite edges, zero corequisites and 12 recommended-preparation relationships; all six graph checks pass, and no dangling references, cycles or redundant edges remain. PC-01 through PC-05 are resolved. Individual course-generation source-part files remain retained as approved reviewable records.
+
+
+**Separate publication status:** `website/publication-policy.md` remains a Phase 0 implementation draft; no production release is authorised. Academic approval of a curriculum document does not approve a website edition.
 ---
 
 ## Repository map
