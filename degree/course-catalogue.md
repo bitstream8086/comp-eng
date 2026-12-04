@@ -809,4 +809,4 @@ The approved knowledge architecture records algebra/trigonometry as mastered; fu
 
 ---
 
-**Approval gate:** Prompt 7 catalogue draft submitted for programme-owner review. Do not proceed to Prompt 8 or generate full course specifications until this exact catalogue is approved.
+**Approval gate:** This Prompt 7 catalogue remains a draft awaiting programme-owner approval. Prompt 8's prerequisite audit was produced at the programme owner's explicit instruction against the draft and has led to the limited corrections recorded in the Prompt 8 report. Those corrections do not approve this catalogue. Do not proceed to Prompt 9, degree-plan construction or course specification generation until the programme owner explicitly approves the exact revised catalogue and its prerequisite graph.
