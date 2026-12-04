@@ -773,7 +773,7 @@ This draft was prepared against the approved outline and the following repositor
 | Approved curriculum architecture | `be804b604a0f4f1500da6caa24f6bfc5fb82c258` |
 | Approved course-generation standard | `21ffb2707e1baf31aab8c808001222db83c0b6d6` |
 | Approved four-stream architecture | `4233c5656b1e714333e52d5d87f58fdbea61ae8f` |
-| Approved knowledge architecture | `ee593490ab385a506670ef89e580eac03075841a` |
+| Approved knowledge architecture | `ee593490ab385a506670ef89c580eac03075841a` |
 | Approved course catalogue | `e50e7a7b17fd4275930a415803d69e4691aaa204` |
 | Approved prerequisite graph | `67eb033334110fb915fa198964394730aeea95ef` |
 | Approved course template | `4aa4442b37b062361071dbc8f44f1dba3d4a5db6` |
