@@ -148,9 +148,11 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/02-course-generation-standard.md.part5.md` | **Approved 2026-12-03 — Sub-prompt 3.5.** §10 Generator Directive, aligned with the approved lifecycle and versioning architecture. |
 | `governance/02-course-generation-standard.md.part6.md` | **Approved 2026-12-03 — Sub-prompt 3.6.** §§11–13 CG rules, five QA audits, course readiness and semantic versioning. |
 | `degree/curriculum-map.md` | **Approved 2026-12-04 — revision `0.1.1`.** All 45 catalogue courses are allocated once across four stages; the 66 approved prerequisite edges are preserved. The Stage 4 advanced elective group remains unresolved for the degree plan. |
-| Degree plan, individual course specifications and learning materials | **Not yet created.** Their creation and approval are separate downstream work; the Bible draft does not create or approve them. |
+| Individual course specification baselines | **Generated 2026-12-04:** 45 Stage 1–5 planning baselines are present under degree/course-specifications/; all remain planned. Stage 6–7 learning materials and assessments, formal Stage 8 audits and programme-owner approval are outstanding. |
+| Course learning materials and assessment records | **Not yet generated.** They must be produced under Stages 6–7 using the approved unit, laboratory, project and assessment templates. |
+| Degree plan | **Not yet created.** The Stage 4 elective group remains unresolved and is reserved for the degree-plan stage. |
 
-The Curriculum Bible outline and full normative text are approved; the full-text approval applies to revision `draft-2` and is recorded in `governance/00-curriculum-bible.md`. Its §11 defines scoped authority and revision dependencies; §12 records the approval gate. The academic framework, curriculum architecture, four-stream architecture and Prompt 6 knowledge architecture are approved. All six parts of the course-generation standard (§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`. All five canonical Prompt 5 templates were approved by the programme owner on 2026-12-03. Prompt 7's 45-course catalogue and Prompt 8's prerequisite graph were explicitly approved by the programme owner on 2026-12-04. The approved catalogue and regenerated graph contain 66 prerequisite edges, zero corequisites and 12 recommended-preparation relationships; all six graph checks pass, and no dangling references, cycles or redundant edges remain. PC-01 through PC-05 are resolved. The four-stage curriculum map was approved on 2026-12-04 as revision `0.1.1`. Individual course specifications and learning materials remain to be generated, validated and approved; the detailed degree plan follows sufficiently complete course-definition work.
+The Curriculum Bible outline and full normative text are approved; the full-text approval applies to revision `draft-2` and is recorded in `governance/00-curriculum-bible.md`. Its §11 defines scoped authority and revision dependencies; §12 records the approval gate. The academic framework, curriculum architecture, four-stream architecture and Prompt 6 knowledge architecture are approved. All six parts of the course-generation standard (§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`. All five canonical Prompt 5 templates were approved by the programme owner on 2026-12-03. Prompt 7's 45-course catalogue and Prompt 8's prerequisite graph were explicitly approved by the programme owner on 2026-12-04. The approved catalogue and regenerated graph contain 66 prerequisite edges, zero corequisites and 12 recommended-preparation relationships; all six graph checks pass, and no dangling references, cycles or redundant edges remain. PC-01 through PC-05 are resolved. The four-stage curriculum map was approved on 2026-12-04 as revision `0.1.1`. The 45 course-specific Stage 1–5 planning baselines are now present under degree/course-specifications/. They remain lifecycle planned; Stage 6–7 learning materials and assessments, formal Stage 8 audits and programme-owner approval are outstanding. The detailed degree plan follows sufficiently complete course-definition work.
 
 
 **Separate publication status:** `website/publication-policy.md` was approved on 2026-12-04. The three public pages hold publication approval of the same date; production deployment runs only from `main` through the Pages workflow. Academic approval of a curriculum document does not approve a website edition.
@@ -181,7 +183,11 @@ degree/                            knowledge architecture and later degree-level
   knowledge-architecture.md        eight-domain topic dependency graph — Prompt 6 approved
   course-catalogue.md               45-course catalogue — Prompt 7 approved 2026-12-04
   prerequisite-graph.md              45-course DAG and validation report — Prompt 8 approved 2026-12-04
-  curriculum-map.md                   provisional four-stage allocation — draft, awaiting programme-owner approval
+  curriculum-map.md                   four-stage allocation — approved 2026-12-04, revision 0.1.1
+  course-specifications/              45 Stage 1–5 course planning baselines — draft, lifecycle planned
+    index.md                           generation scope, order, source snapshot and status
+    generation-register.csv            one row per course and five audit-readiness states
+    COURSE-CODE.md                     individual course specification baseline
 programme/                         the operative instructions and current outputs
   prompt-latest.md                 what is being built: degree / Scholar / full
   prompt-recent.md                 quality bar, defect list, approval gate, dates
@@ -212,8 +218,7 @@ resources/        textbooks, software, reference courses
 quality-assurance/ curriculum audit, course review
 ```
 
-These directories are not created yet, because empty directories are not a
-curriculum. They get created with their documents.
+The course-specifications directory now contains the 45 course planning baselines. Other future directories will be created only when their documents are ready.
 
 ---
 
