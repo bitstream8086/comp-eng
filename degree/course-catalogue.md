@@ -132,9 +132,10 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-01, GC-02, GC-08 — Mathematical reasoning; Scientific reasoning; Hardware–software integration.
 - **Knowledge areas covered:** MTH-08; MTH-10 (MTH-10.4).
-- **Prerequisites:** `MTH-202`.
+- **Prerequisites:** `MTH-103`.
 - **Corequisites:** None.
-- **Scope:** Models continuous dynamic behaviour using ordinary differential equations, stability, state-space methods and Laplace-transform techniques.
+- **Recommended preparation:** `MTH-202` — useful for broader linear-algebra and complex-method fluency, but the course teaches the narrower matrix, eigenvalue and complex techniques required for its own state-space and Laplace-transform outcomes before assessing their use.
+- **Scope:** Models continuous dynamic behaviour using ordinary differential equations, stability, state-space methods and Laplace-transform techniques. It develops the specific matrix, eigenvalue and complex-number methods needed for these applications within the course; completion of the full linear-algebra course is not assumed.
 
 #### MTH-302 — Numerical Methods and Scientific Computing
 - **Primary domain:** MTH — Mathematics.
@@ -206,9 +207,10 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Research/investigation.
 - **Graduate capabilities served:** GC-02, GC-09, GC-12 — Scientific reasoning; Experimentation and measurement; Independent investigation.
 - **Knowledge areas covered:** PHY-05 (PHY-05.1, PHY-05.2, PHY-05.3, PHY-05.4, PHY-05.5).
-- **Prerequisites:** `PHY-201`, `MTH-202`, `MTH-203`.
+- **Prerequisites:** `PHY-201`.
 - **Corequisites:** None.
-- **Scope:** Develops modern physical models from quantisation and atomic structure to wave-particle duality, qubits, measurement, decoherence and noise.
+- **Recommended preparation:** `MTH-202` and `MTH-203` — useful for broader linear-algebra, complex-method and probability fluency, but neither full course is a progression gate; PHY-202 teaches the narrower quantum-specific mathematical tools it needs before assessing their application.
+- **Scope:** Develops modern physical models from quantisation and atomic structure to wave-particle duality, qubits, measurement, decoherence and noise. Before assessing quantum-state and measurement work, the course introduces the required complex-vector and matrix formalism and the elementary probability used for measurement outcomes, decoherence and noise. This is a focused application-level bridge, not a substitute for the broader MTH-202 or MTH-203 courses.
 
 #### PHY-301 — Solid-State and Semiconductor Physics
 - **Primary domain:** PHY — Physics.
@@ -307,9 +309,10 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-03, GC-12 — Programming and software construction; Independent investigation.
 - **Knowledge areas covered:** CSC-04; CSC-06 (CSC-06.3, CSC-06.4).
-- **Prerequisites:** `CPE-201`.
+- **Prerequisites:** `CSC-101`, `MTH-102`.
 - **Corequisites:** None.
-- **Scope:** Develops automata, grammars, computability limits, compiler stages and source-to-machine translation including assembly, object code and linking.
+- **Recommended preparation:** `CPE-201` — useful architectural context for machine-code translation, but its specific instruction set and ABI are not assumed.
+- **Scope:** Develops automata, grammars, computability limits, compiler stages and source-to-machine translation including assembly, object code and linking. The required compiler translation work uses an abstract teaching machine/target instruction set introduced within CSC-302; it does not require prior mastery of the specific ISA taught in CPE-201.
 
 #### CSC-303 — Quantum Information, Algorithms and Simulation
 - **Primary domain:** CSC — Computer science.
@@ -352,9 +355,10 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-04, GC-06, GC-08 — Digital systems design; Embedded and real-time systems; Hardware–software integration.
 - **Knowledge areas covered:** EEE-02.
-- **Prerequisites:** `EEE-201`, `PHY-301`, `CPE-101`.
+- **Prerequisites:** `EEE-201`, `PHY-301`.
 - **Corequisites:** None.
-- **Scope:** Explains and applies diodes, BJTs, MOSFETs, amplifiers and logic interfaces in safe low-voltage circuits with device and thermal constraints.
+- **Recommended preparation:** `CPE-101` — useful context for digital signal conventions, but prior digital-logic design is not required; EEE-202 teaches the electrical logic-interface concepts it assesses.
+- **Scope:** Explains and applies diodes, BJTs, MOSFETs, amplifiers and transistor-level logic interfaces in safe low-voltage circuits with device and thermal constraints. The course teaches voltage levels, switching, pull-ups/pull-downs, compatibility and protection; it does not require learners to derive or implement Boolean, combinational or sequential logic designs using prior CPE-101 outcomes.
 
 #### EEE-301 — Signals and Systems
 - **Primary domain:** EEE — Electrical and electronic engineering.
@@ -438,9 +442,10 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-04, GC-08 — Digital systems design; Hardware–software integration.
 - **Knowledge areas covered:** CPE-03.
-- **Prerequisites:** `CPE-201`, `CSC-202`.
+- **Prerequisites:** `CPE-101`, `CSC-202`.
 - **Corequisites:** None.
-- **Scope:** Uses synthesizable Verilog, testbenches, waveform analysis, synthesis and FPGA implementation to verify digital designs against specifications.
+- **Recommended preparation:** None. Computer-architecture knowledge from `CPE-201` may provide context for processor-oriented examples, but no processor-component implementation is required.
+- **Scope:** Uses synthesizable Verilog, testbenches, waveform analysis, synthesis and FPGA implementation to verify digital designs against specifications. Required projects implement general combinational or sequential digital designs; they do not require a processor datapath, control unit or instruction-decode stage.
 
 #### CPE-302 — Embedded Systems
 - **Primary domain:** CPE — Computer engineering.
