@@ -104,7 +104,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led.
 - **Graduate capabilities served:** GC-01, GC-05, GC-08 — Mathematical reasoning; Computer architecture; Hardware–software integration.
 - **Knowledge areas covered:** MTH-05; MTH-10 (MTH-10.1, MTH-10.5).
-- **Prerequisites:** `MTH-101`, `MTH-103`.
+- **Prerequisites:** `MTH-103`.
 - **Corequisites:** None.
 - **Scope:** Develops vector spaces, transformations, eigenstructure, inner products, complex arithmetic and the matrix methods required for signals and quantum information.
 
@@ -132,7 +132,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-01, GC-02, GC-08 — Mathematical reasoning; Scientific reasoning; Hardware–software integration.
 - **Knowledge areas covered:** MTH-08; MTH-10 (MTH-10.4).
-- **Prerequisites:** `MTH-103`, `MTH-202`.
+- **Prerequisites:** `MTH-202`.
 - **Corequisites:** None.
 - **Scope:** Models continuous dynamic behaviour using ordinary differential equations, stability, state-space methods and Laplace-transform techniques.
 
@@ -146,8 +146,9 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-01, GC-03, GC-09 — Mathematical reasoning; Programming and software construction; Experimentation and measurement.
 - **Knowledge areas covered:** MTH-09.
-- **Prerequisites:** `MTH-103`, `MTH-202`, `CSC-101`.
-- **Corequisites:** `MTH-301`.
+- **Prerequisites:** `MTH-202`, `CSC-101`.
+- **Corequisites:** None.
+- **Recommended preparation:** `MTH-301` — useful where the course includes numerical treatment of differential equations, but not a concurrent-entry requirement under the current catalogue scope.
 - **Scope:** Develops numerical accuracy, conditioning, root finding, numerical linear algebra, approximation, integration and reproducible scientific computation.
 
 #### MTH-303 — Mathematical Modelling and Optimisation
@@ -218,7 +219,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Physical laboratory.
 - **Graduate capabilities served:** GC-02, GC-04, GC-06 — Scientific reasoning; Digital systems design; Embedded and real-time systems.
 - **Knowledge areas covered:** PHY-06.
-- **Prerequisites:** `PHY-101`, `PHY-202`, `MTH-203`.
+- **Prerequisites:** `PHY-202`.
 - **Corequisites:** None.
 - **Scope:** Explains crystal and band structures, charge carriers, doping, junctions, transistor physics and semiconductor memory and device limits.
 
@@ -232,7 +233,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Research/investigation.
 - **Graduate capabilities served:** GC-02, GC-08, GC-09, GC-12 — Scientific reasoning; Hardware–software integration; Experimentation and measurement; Independent investigation.
 - **Knowledge areas covered:** PHY-05 (PHY-05.6); EEE-02 (EEE-02.4); EEE-03 (EEE-03.4, EEE-03.5, EEE-03.6); EEE-04 (EEE-04.3, EEE-04.4, EEE-04.5, EEE-04.6); EEE-05 (EEE-05.5).
-- **Prerequisites:** `PHY-202`, `PHY-301`, `EEE-202`, `EEE-301`, `EEE-302`, `EEE-401`, `CPE-302`.
+- **Prerequisites:** `EEE-302`, `EEE-401`, `CPE-302`.
 - **Corequisites:** None.
 - **Scope:** Compares real quantum-device platforms and analyses their control, readout, calibration, benchmarking and hardware/software constraints from documented evidence.
 
@@ -290,7 +291,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-01, GC-03 — Mathematical reasoning; Programming and software construction.
 - **Knowledge areas covered:** CSC-03 (CSC-03.3, CSC-03.4, CSC-03.5, CSC-03.6, CSC-03.7).
-- **Prerequisites:** `CSC-201`, `MTH-102`.
+- **Prerequisites:** `CSC-201`.
 - **Corequisites:** None.
 - **Scope:** Extends algorithmic methods to advanced contest problems through dynamic programming, graph and tree techniques, advanced structures, correctness arguments and stress testing.
 
@@ -304,7 +305,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-03, GC-12 — Programming and software construction; Independent investigation.
 - **Knowledge areas covered:** CSC-04; CSC-06 (CSC-06.3, CSC-06.4).
-- **Prerequisites:** `CSC-101`, `MTH-102`, `CPE-201`.
+- **Prerequisites:** `CPE-201`.
 - **Corequisites:** None.
 - **Scope:** Develops automata, grammars, computability limits, compiler stages and source-to-machine translation including assembly, object code and linking.
 
@@ -318,7 +319,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Research/investigation.
 - **Graduate capabilities served:** GC-01, GC-03, GC-09, GC-12 — Mathematical reasoning; Programming and software construction; Experimentation and measurement; Independent investigation.
 - **Knowledge areas covered:** CSC-03 (CSC-03.1, CSC-03.7 applied to quantum algorithms); MTH-05 (MTH-05.7); MTH-07 (MTH-07.1, MTH-07.3, MTH-07.4, MTH-07.7 applied to measurement and sampling); MTH-10 (MTH-10.5); PHY-05 (PHY-05.4, PHY-05.5).
-- **Prerequisites:** `CSC-201`, `MTH-202`, `MTH-203`, `PHY-202`.
+- **Prerequisites:** `CSC-201`, `PHY-202`.
 - **Corequisites:** None.
 - **Scope:** Applies quantum-state mathematics to circuits, algorithms, simulator and cloud execution, sampling and noise analysis, and introductory error-correction concepts.
 
@@ -334,7 +335,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-02, GC-04, GC-09 — Scientific reasoning; Digital systems design; Experimentation and measurement.
 - **Knowledge areas covered:** EEE-01; MTH-10 (MTH-10.2).
-- **Prerequisites:** `PHY-201`, `MTH-103`, `MTH-202`.
+- **Prerequisites:** `PHY-201`, `MTH-202`.
 - **Corequisites:** `MTH-301`.
 - **Scope:** Develops quantitative analysis of low-voltage networks, circuit laws, network theorems, transients, phasors, loading and circuit models.
 
@@ -362,7 +363,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-02, GC-07, GC-09 — Scientific reasoning; Systems software and networks; Experimentation and measurement.
 - **Knowledge areas covered:** EEE-03; MTH-10 (MTH-10.3).
-- **Prerequisites:** `EEE-201`, `MTH-202`, `MTH-203`, `MTH-301`.
+- **Prerequisites:** `EEE-201`, `MTH-203`, `MTH-301`.
 - **Corequisites:** None.
 - **Scope:** Analyses continuous and discrete signals, linear systems, convolution, Fourier spectra, sampling, filtering and stochastic noise.
 
@@ -376,7 +377,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-09, GC-10 — Experimentation and measurement; Engineering design.
 - **Knowledge areas covered:** EEE-04.
-- **Prerequisites:** `EEE-201`, `EEE-301`, `MTH-203`.
+- **Prerequisites:** `EEE-301`.
 - **Corequisites:** None.
 - **Scope:** Develops safe measurement practice using instruments, sensors, data acquisition, calibration, uncertainty and comparison with theoretical predictions.
 
@@ -390,7 +391,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-06, GC-08, GC-10 — Embedded and real-time systems; Hardware–software integration; Engineering design.
 - **Knowledge areas covered:** EEE-05.
-- **Prerequisites:** `EEE-301`, `MTH-301`, `MTH-202`.
+- **Prerequisites:** `EEE-301`.
 - **Corequisites:** None.
 - **Scope:** Develops dynamic system models, feedback, transfer functions, stability analysis, controller design and digital control-loop limitations.
 
@@ -434,7 +435,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-04, GC-08 — Digital systems design; Hardware–software integration.
 - **Knowledge areas covered:** CPE-03.
-- **Prerequisites:** `CPE-101`, `CPE-201`, `CSC-202`.
+- **Prerequisites:** `CPE-201`, `CSC-202`.
 - **Corequisites:** None.
 - **Scope:** Uses synthesizable Verilog, testbenches, waveform analysis, synthesis and FPGA implementation to verify digital designs against specifications.
 
@@ -448,7 +449,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-06, GC-08 — Embedded and real-time systems; Hardware–software integration.
 - **Knowledge areas covered:** CPE-04.
-- **Prerequisites:** `CPE-201`, `SYS-201`, `EEE-202`.
+- **Prerequisites:** `SYS-201`, `EEE-202`.
 - **Corequisites:** None.
 - **Scope:** Builds reproducible firmware using microcontroller peripherals, interrupts, timing, communication interfaces and hardware debugging.
 
@@ -462,7 +463,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Project-based; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-04, GC-05, GC-06, GC-08, GC-10, GC-11, GC-12 — Digital systems design; Computer architecture; Embedded and real-time systems; Hardware–software integration; Engineering design; Technical communication; Independent investigation.
 - **Knowledge areas covered:** CPE-05.
-- **Prerequisites:** `CPE-301`, `CPE-302`, `SYS-301`, `DES-301`, `DES-302`, `EEE-302`.
+- **Prerequisites:** `CPE-301`, `CPE-302`, `SYS-301`, `DES-302`.
 - **Corequisites:** None.
 - **Scope:** Integrates hardware and software into an evaluated system with documented interfaces, verification evidence, design trade-offs, faults and limitations.
 
@@ -476,7 +477,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-04, GC-05, GC-08, GC-09, GC-10 — Digital systems design; Computer architecture; Hardware–software integration; Experimentation and measurement; Engineering design.
 - **Knowledge areas covered:** CPE-02 (CPE-02.3 through CPE-02.7); CPE-05 (CPE-05.2); SYS-03 (SYS-03.4, SYS-03.5); SYS-05 (SYS-05.1, SYS-05.2, SYS-05.3).
-- **Prerequisites:** `CPE-201`, `CPE-401`.
+- **Prerequisites:** `CPE-401`.
 - **Corequisites:** None.
 - **Scope:** Analyses advanced processor microarchitecture, memory hierarchy, parallel execution and architecture-level performance trade-offs using quantitative models and reproducible evaluation.
 
@@ -493,7 +494,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-03, GC-05, GC-07, GC-08 — Programming and software construction; Computer architecture; Systems software and networks; Hardware–software integration.
 - **Knowledge areas covered:** SYS-01.
-- **Prerequisites:** `CSC-101`, `CPE-201`.
+- **Prerequisites:** `CPE-201`.
 - **Corequisites:** `CSC-202`.
 - **Scope:** Uses systems C and low-level interfaces to explain memory, machine representation, compilation, linking and hardware-facing software behaviour.
 
@@ -507,7 +508,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-07, GC-08 — Systems software and networks; Hardware–software integration.
 - **Knowledge areas covered:** SYS-02; SYS-03.
-- **Prerequisites:** `SYS-201`, `CSC-202`, `MTH-102`.
+- **Prerequisites:** `SYS-201`, `CSC-202`.
 - **Corequisites:** None.
 - **Scope:** Explains and implements operating-system mechanisms, processes, threads, scheduling, memory, synchronisation and concurrency control.
 
@@ -521,7 +522,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory.
 - **Graduate capabilities served:** GC-07, GC-08 — Systems software and networks; Hardware–software integration.
 - **Knowledge areas covered:** SYS-04.
-- **Prerequisites:** `SYS-201`, `MTH-102`.
+- **Prerequisites:** `SYS-201`.
 - **Corequisites:** None.
 - **Scope:** Explains and implements network-stack layers and protocols through addressing, routing, transport, application behaviour and evidence-based fault diagnosis.
 
@@ -535,7 +536,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Computational/virtual laboratory; Research/investigation.
 - **Graduate capabilities served:** GC-07, GC-08, GC-09, GC-12 — Systems software and networks; Hardware–software integration; Experimentation and measurement; Independent investigation.
 - **Knowledge areas covered:** SYS-05; SYS-06.
-- **Prerequisites:** `SYS-301`, `SYS-302`, `EEE-302`, `MTH-203`, `CSC-202`.
+- **Prerequisites:** `SYS-301`, `SYS-302`, `EEE-302`.
 - **Corequisites:** None.
 - **Scope:** Analyses system performance, resource behaviour, reliability, security and dependability through profiling, measurement, threat and failure analysis.
 
@@ -594,7 +595,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Text-led; Project-based; Research/investigation.
 - **Graduate capabilities served:** GC-10, GC-11, GC-12 — Engineering design; Technical communication; Independent investigation.
 - **Knowledge areas covered:** DES-04; DES-05.
-- **Prerequisites:** `DES-101`, `DES-301`.
+- **Prerequisites:** `DES-301`.
 - **Corequisites:** None.
 - **Scope:** Evaluates design trade-offs, risk and constraints while planning project execution and producing complete engineering documentation.
 
@@ -608,7 +609,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Delivery format:** Scholar self-study; Project-based; Research/investigation; Computational/virtual laboratory; Physical laboratory.
 - **Graduate capabilities served:** GC-01, GC-02, GC-03, GC-04, GC-05, GC-06, GC-07, GC-08, GC-09, GC-10, GC-11, GC-12 — all technical, scientific, computing, integration, design, communication and investigation capabilities.
 - **Knowledge areas covered:** DES-01; DES-02; DES-03; DES-04; DES-05; CPE-05; SYS-05; HUM-01; HUM-03.
-- **Prerequisites:** `CPE-401`, `DES-302`, `HUM-201`, `SYS-401`.
+- **Prerequisites:** `CPE-401`, `HUM-201`, `SYS-401`.
 - **Corequisites:** None.
 - **Scope:** Plans, executes and defends a substantial integrated hardware/software project and a distinct independent investigation, using the project artefact and a separate written research account to re-evidence the programme's core technical capabilities.
 
