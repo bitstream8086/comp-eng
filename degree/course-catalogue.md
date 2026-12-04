@@ -1,6 +1,6 @@
 # Course catalogue
 
-**Status:** Draft — Prompt 7; awaiting programme-owner approval.
+**Status:** Approved — Prompt 7; programme-owner approval recorded 2026-12-04.
 **Authority:** `governance/00-academic-framework.md`; `governance/01-curriculum-architecture.md`; approved `programme/02-streams.md`; approved `degree/knowledge-architecture.md`.
 **Scope:** The minimum coherent set of named programme courses that covers the approved 52-area knowledge architecture and serves the four streams. This is a catalogue, not a set of course specifications or a degree plan.
 
@@ -819,4 +819,4 @@ The approved knowledge architecture records algebra/trigonometry as mastered; fu
 
 ---
 
-**Approval gate:** This Prompt 7 catalogue remains a draft awaiting programme-owner approval. Prompt 8's prerequisite audit was produced at the programme owner's explicit instruction against the draft and has led to the limited corrections recorded in the Prompt 8 report. Those corrections do not approve this catalogue. Do not proceed to Prompt 9, degree-plan construction or course specification generation until the programme owner explicitly approves the exact revised catalogue and its prerequisite graph.
+**Approval record:** The programme owner explicitly approved the revised Prompt 7 catalogue on 2026-12-04, together with the Prompt 8 prerequisite graph. The approved catalogue is the 45-course version with the 66-edge prerequisite structure documented in `degree/prerequisite-graph.md`. Subsequent changes to course scope, prerequisite relationships or catalogue contents must follow the approved curriculum architecture's change-control and versioning rules.
