@@ -9,9 +9,9 @@ This directory contains one course-specific planning baseline for every course i
 
 **Drafted:** curriculum justification, prerequisite record, draft measurable outcomes, scope and syllabus units/subtopics (workflow Stages 1–5).
 
-**Stage 6 complete for the first course:** MTH-101 now has two unit records and seven fully specified sessions, plus a provider-checked free resource. MTH-101 is `developing`; its Stage 7 assessments, independent audits and Stage 9 approval remain outstanding.
+**Stage 6 complete for the first three courses:** MTH-101, DES-101 and HUM-101 now have seven unit records and eighteen fully specified sessions. DES-101 also has one bounded design brief. These three courses are `developing`; their Stage 7 assessments, independent audits and Stage 9 approval remain outstanding.
 
-**Not completed for the remaining 44 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
+**Not completed for the remaining 42 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
 
 All lifecycle states remain planned. No internal credit values or notional workload hours are assigned because actual activity/assessment inventories do not yet exist. No external resources, URLs, software versions, calculations, code outputs, measurements or reproducibility claims are represented as verified.
 
@@ -36,9 +36,10 @@ The approved catalogue and knowledge architecture govern identity and mapped con
 |---|---:|
 | Catalogue courses | 45 |
 | Course specification files | 45 |
-| Stage 6 instructional packages complete | 1 |
-| Learning unit records created | 2 |
-| Learning sessions created | 7 |
+| Stage 6 instructional packages complete | 3 |
+| Learning unit records created | 7 |
+| Learning sessions created | 18 |
+| Bounded design activity records | 1 |
 | Stage 7 assessment instruments completed | 0 |
 | Formal Stage 8 audits completed | 0 |
 | Courses approved | 0 |
@@ -96,7 +97,7 @@ The stage-aware topological sort placed every hard prerequisite before its depen
 
 ## 5. QA and approval state
 
-Every course file contains five preliminary audit-readiness entries. MTH-101 has Stage 6 materials but remains NEEDS REVIEW pending Stage 7 and independent validation; the other 44 courses remain at their earlier planning stage. These are not completed Stage 8 audits.
+Every course file contains five preliminary audit-readiness entries. MTH-101, DES-101 and HUM-101 have Stage 6 materials but remain NEEDS REVIEW pending Stage 7 and independent validation; the other 42 courses remain at their earlier planning stage. These are not completed Stage 8 audits.
 
 | State | Count |
 |---|---:|
