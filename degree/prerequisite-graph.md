@@ -1,7 +1,7 @@
 # Prerequisite graph and validation report
 
 **Status:** Draft — Prompt 8; awaiting programme-owner approval.  
-**Source catalogue:** `degree/course-catalogue.md`, SHA `07c65be2f27edc6b1605744a0e38ac25a4683c98` (read from `main`).  
+**Source catalogue:** `degree/course-catalogue.md`, SHA `7cfaea8ef0f1f28c2bc993af476b870f0f009534` (read from `main`).  
 **Governing architecture:** `governance/01-curriculum-architecture.md`, SHA `be804b604a0f4f1500da6caa24f6bfc5fb82c258`.  
 **Scope:** Audit of the Prompt 7 draft, followed by the programme-owner decisions applied so far: PC-01 (keep MTH-202, MTH-301 and PHY-202 independently designed, without adopting MIT course mappings); PC-02 (remove 32 transitive edges); PC-03 (reclassify MTH-302's relationship and all five remaining corequisite declarations); and PC-04 (replace the CPE-402 integration-course gate with its foundational architecture prerequisite); and PC-05 (resolve six scope-dependent prerequisite declarations and restore the minimal foundations no longer guaranteed by removed paths). All five correction groups are now applied.
 
@@ -375,7 +375,7 @@ Corequisites are not included in that DAG calculation. They describe concurrent 
 
 **PASS at catalogue-graph level.** Every referenced prerequisite code exists, the recommended-preparation references resolve, and no corequisites remain. There are six legitimate roots, and the graph has a coherent progression from foundational mathematics, programming, design and communication into later technical courses.
 
-This is a structural result, not proof that all eventual course outcomes are taught. Course specifications must still identify each required knowledge item and its readiness evidence. The remaining scope-dependent relationships are the PC-05 items listed in §7; PC-01 is resolved and no MIT course mapping is adopted.
+This is a structural result, not proof that all eventual course outcomes are taught. Course specifications must still identify each required knowledge item and its readiness evidence. PC-05 is resolved in §7. The remaining work is to preserve these internal teaching sequences and scope boundaries when the detailed course specifications are produced; PC-01 is resolved and no MIT course mapping is adopted.
 
 ### 6.3 Unjustified or over-strong prerequisites
 
@@ -460,8 +460,8 @@ The table in §6.6 is the accepted **baseline audit verdict** for the original P
 | Prerequisite edges | 66 (down from 100) |
 | Corequisites | 0 (down from 6) |
 | Recommended-preparation relationships from six former corequisites (PC-03) | 6 |
-| Additional recommended-preparation relationships added by PC-05 | 5 |
-| Total recommended-preparation relationships | 11 |
+| Additional recommended-preparation relationships added by PC-05 | 6 |
+| Total recommended-preparation relationships | 12 |
 | Unknown prerequisite/corequisite codes | 0 |
 | Topological sort | All 45 nodes processed |
 | Cycles | 0 |
@@ -540,16 +540,16 @@ If a future CPE-402 specification proposes a required FPGA implementation, that 
 
 <badge color="success">Applied — all six tests resolved</badge>
 
-The course specifications and detailed assessment instruments have not yet been generated. The PC-05 tests were therefore applied conservatively to the current catalogue scopes and the approved knowledge architecture: a hard prerequisite is retained only where the target's declared scope requires prior mastery that it does not teach itself. Where the stated criterion is absent, the edge is removed, and the necessary foundation is taught within the target course or restored through a different, justified prerequisite.
+The detailed course specifications and assessment instruments have not yet been generated. The PC-05 tests were therefore applied to the current catalogue scopes and approved knowledge architecture, without pretending that an uncreated assessment already exists. A hard prerequisite is retained only where the stated scope and knowledge dependencies establish prior mastery that the target course will not teach itself. Where the specified assessment criterion is absent, the edge is removed; the catalogue now binds the target course to teach the narrow required foundation before assessing its application or restores another justified prerequisite. The course specification must implement these commitments explicitly.
 
 | Conditional relationship | Test result | Final decision |
 |---|---|---|
-| `CPE-201 → CPE-301` | CPE-301's scope requires synthesizable Verilog, testbenches, synthesis and FPGA implementation, but does not require a processor/datapath/control-unit/instruction-decode project. The approved knowledge architecture identifies CPE-01 digital logic, not CPE-02 architecture, as the direct foundation for CPE-03. | **Remove CPE-201; restore CPE-101** as the prerequisite alongside CSC-202. CPE-101 supplies the combinational/sequential logic that generic HDL implementation needs. The catalogue explicitly excludes a required processor-component project. |
-| `CPE-201 → CSC-302` | The scope includes compiler translation, assembly, object files and linking, but does not require a compiler project targeting the specific CPE-201 ISA or assess prior mastery of its encoding/addressing/ABI. | **Remove CPE-201; restore CSC-101 and MTH-102** as prerequisites. These supply programming and formal/discrete foundations. CSC-302 introduces an abstract teaching target machine/ISA for its own code-generation work. CPE-201 is not a hard gate. |
-| `CPE-101 → EEE-202` | EEE-202 covers transistor-level logic interfaces, but its scope does not require a Boolean, combinational or sequential logic-design task based on prior CPE-101 outcomes. It teaches the electrical interface concepts it assesses. | **Remove CPE-101** as a prerequisite. Retain it as recommended preparation only, for familiarity with digital signal conventions. |
+| `CPE-201 → CPE-301` | CPE-301's scope requires synthesizable Verilog, testbenches, synthesis and FPGA implementation, but does not require a processor/datapath/control-unit/instruction-decode project. The approved knowledge architecture identifies CPE-01 digital logic, not CPE-02 architecture, as the direct foundation for CPE-03. | **Remove CPE-201; restore CPE-101** as the prerequisite alongside CSC-202. CPE-101 supplies the combinational/sequential logic that generic HDL implementation needs. CPE-201 remains recommended preparation only for optional architecture context. The catalogue explicitly excludes a required processor-component project. |
+| `CPE-201 → CSC-302` | The scope includes compiler translation, assembly, object files and linking, but does not require a compiler project targeting the specific CPE-201 ISA or assess prior mastery of its encoding/addressing/ABI. | **Remove CPE-201; restore CSC-101 and MTH-102** as prerequisites. These supply programming and formal/discrete foundations. CSC-302 introduces an abstract teaching target machine, including registers, addressing modes, instruction formats/encoding and assembly syntax, for its own code-generation work. CPE-201 is recommended preparation only; its specific ISA and ABI are not hard gates. |
+| `CPE-101 → EEE-202` | EEE-202 covers transistor-level logic interfaces. Its scope does not require a Boolean, combinational or sequential logic-design task based on prior CPE-101 outcomes; it introduces the basic gate-level and digital-signal context needed for electrical interfaces, then teaches the relevant voltage-level and transistor-interface concepts. | **Remove CPE-101** as a prerequisite. Retain it as recommended preparation only, for familiarity with digital signal conventions. |
 | `MTH-202 → MTH-301` | MTH-301 includes state-space methods but does not specify an entry assessment that assumes prior linear-algebra mastery before teaching or refreshing the narrower matrix/eigenvalue methods needed for those units. | **Replace MTH-202 with MTH-103** as the prerequisite. MTH-301 teaches its application-specific matrix, eigenvalue and complex methods before assessing state-space/Laplace applications. MTH-202 becomes recommended preparation. |
-| `MTH-202 → PHY-202` | PHY-202's scope includes qubits and measurement, but does not specify an entry assessment that assumes prior vector-space/inner-product/eigenvalue mastery before teaching or refreshing the quantum-specific formalism. | **Remove MTH-202** as a prerequisite. PHY-202 teaches the focused complex-vector and matrix formalism before assessing quantum-state work; MTH-202 becomes recommended preparation. |
-| `MTH-203 → PHY-202` | PHY-202 includes measurement, decoherence and noise, but does not specify an entry assessment that assumes prior probability/statistics mastery before teaching the elementary probability required for these topics. | **Remove MTH-203** as a prerequisite. PHY-202 introduces the needed measurement probability and elementary noise concepts before assessment; MTH-203 becomes recommended preparation. |
+| `MTH-202 → PHY-202` | PHY-202's scope includes qubits and measurement, but does not specify an entry assessment that assumes prior vector-space/inner-product/eigenvalue mastery before teaching or refreshing the quantum-specific formalism. | **Remove MTH-202** as a prerequisite. PHY-202 teaches the focused complex-vector and matrix formalism needed for qubit states and operators, including inner products and basic matrix operations, before assessing quantum-state work; MTH-202 becomes recommended preparation. |
+| `MTH-203 → PHY-202` | PHY-202 includes measurement, decoherence and noise, but does not specify an entry assessment that assumes prior probability/statistics mastery before teaching the elementary probability required for these topics. | **Remove MTH-203** as a prerequisite. PHY-202 introduces the elementary event and conditional probability needed for measurement outcomes and introductory noise analysis before assessment; MTH-203 becomes recommended preparation. |
 
 #### Restored foundations after removing transitively redundant edges
 
@@ -608,6 +608,6 @@ All sources below are MIT-owned official pages. The OCW syllabi are identified b
 
 ## 9. Approval gate
 
-Prompt 8 has produced the revised draft catalogue graph and validation report. PC-01 through PC-05 have been resolved and applied: the three programme courses remain independently designed; the 32 transitive edges have been removed; all six former corequisite declarations have been reclassified as recommended preparation, leaving zero corequisites; CPE-402 requires CPE-201 only; and the six scope-dependent PC-05 cases have been settled with their foundations restored where necessary. The final draft graph has 66 prerequisite edges, zero corequisites, 11 recommended-preparation relationships, no cycles and no redundant edges. The catalogue remains **Draft — awaiting programme-owner approval**. This report also remains **Draft — awaiting programme-owner approval**.
+Prompt 8 has produced the revised draft catalogue graph and validation report. PC-01 through PC-05 have been resolved and applied: the three programme courses remain independently designed; the 32 transitive edges have been removed; all six former corequisite declarations have been reclassified as recommended preparation, leaving zero corequisites; CPE-402 requires CPE-201 only; and the six scope-dependent PC-05 cases have been settled with their foundations restored where necessary. The final draft graph has 66 prerequisite edges, zero corequisites, 12 recommended-preparation relationships, no cycles and no redundant edges. The catalogue remains **Draft — awaiting programme-owner approval**. This report also remains **Draft — awaiting programme-owner approval**.
 
 Prompt 8 is ready for programme-owner review. Do not proceed to Prompt 9, degree-plan construction or course specification generation until both the catalogue and this graph have been explicitly approved.
