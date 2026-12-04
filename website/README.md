@@ -26,7 +26,7 @@ A release build currently fails intentionally: production release is disabled in
 ## Layout
 
 - pages/ contains newly authored public-facing source pages.
-- editions/ is reserved for sanitised, separately reviewed editions of canonical documents.
+- editions/ contains sanitised, separately reviewed editions of canonical documents.
 - site-docs/ is generated staging content and is ignored by Git.
 - publication-manifest.yml is the exact allowlist.
 - publication-policy.md defines the review and release rules.

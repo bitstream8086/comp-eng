@@ -13,6 +13,11 @@ entries:
     decision: preview
     note: Newly authored explanation of the project and publication controls. Prototype only.
 
+  - source: website/editions/academic-framework.md
+    destination: programme/academic-framework.md
+    decision: preview
+    note: First sanitised public edition of an approved canonical document. Learner-specific operating context removed; publication review pending.
+
 withheld:
   - path: degree/knowledge-architecture.md
     reason: Contains learner-specific starting-level diagnostic information; do not publish directly.

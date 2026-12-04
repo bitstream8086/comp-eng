@@ -48,3 +48,4 @@ jobs:
         run: |
           test -s site/index.html
           test -s site/about/index.html
+          test -s site/programme/academic-framework/index.html
