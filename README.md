@@ -66,7 +66,7 @@ degree.
 | 6 | Course specifications and learning materials | not started |
 | 7 | Degree plan and programme audit | later prompts |
 
-Nothing downstream of a gate is treated as approved before that gate is approved. At the programme owner's explicit instruction, Prompt 8 audited the still-unapproved Prompt 7 catalogue. The owner selected independent programme designs for MTH-202, MTH-301 and PHY-202; accepted removal of the 32 transitive edges; and approved reclassification of all six former corequisite declarations as recommended preparation. The catalogue and graph remain drafts. Prompt 9 remains blocked until both are approved. Month 1 is never written before the Bible it derives from.
+Nothing downstream of a gate is treated as approved before that gate is approved. At the programme owner's explicit instruction, Prompt 8 audited and revised the still-unapproved Prompt 7 catalogue. PC-01 through PC-05 are now applied: the three mathematics/physics courses remain independently designed; 32 redundant edges were removed; all former corequisites became recommended preparation; CPE-402 now requires CPE-201 only; and the six scope-dependent prerequisite tests were resolved with necessary foundations restored and in-course teaching boundaries recorded. The final draft has 66 prerequisite edges and remains acyclic. The catalogue and graph remain drafts. Prompt 9 remains blocked until both are approved. Month 1 is never written before the Bible it derives from.
 
 ---
 
