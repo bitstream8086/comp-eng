@@ -100,7 +100,15 @@ Revised edition hash:
 sha256: 8a7594597da55573946a7f63f766be8efaab0140dbbe656560853f332e0e4e2e
 ```
 
-This is a revised candidate for review, not a publication approval. `website/publication-manifest.yml` remains at `decision: preview`, `release_enabled` remains `false`, and production deployment remains unauthorised. `website/publication-policy.md` is still a Phase 0 implementation draft.
+The programme owner approved this revised edition on 2026-12-04. The manifest entry now records `decision: publish` with `publication_review.status: approved`, the approval date and the content hash.
+
+The reviewed text had hash `8a7594597da55573946a7f63f766be8efaab0140dbbe656560853f332e0e4e2e`. The only later change was the publication status line and matching footer sentence; the recorded hash of the final text is:
+
+```
+sha256: b1362e43cd26f06265a2707e16e95b9baf8b52210e54647df3a6f655bb782913
+```
+
+`release_enabled` remains `false`, and production deployment remains unauthorised. The overview and About pages remain preview-only, so the site as a whole has not been reviewed for release. `website/publication-policy.md` is still a Phase 0 implementation draft.
 
 ## Not covered
 

@@ -81,4 +81,4 @@ Remove a page from the manifest when its publication approval is withdrawn. A ge
 
 ## 8. Current scope
 
-The prototype contains two newly authored pages (an overview and an explanation of the publication model) and one sanitised public edition of the academic framework. All three are preview-only. No source curriculum document currently holds publication approval. The course catalogue and prerequisite graph hold academic approval dated 2026-12-04; that does not authorise publication.
+The prototype contains two newly authored pages (an overview and an explanation of the publication model) and one sanitised public edition of the academic framework. The academic framework edition holds publication approval dated 2026-12-04; the other two pages remain preview-only. Production release remains disabled, and no deployment is authorised. The course catalogue and prerequisite graph hold academic approval dated 2026-12-04; that does not authorise publication.

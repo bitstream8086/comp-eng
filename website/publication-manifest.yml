@@ -15,8 +15,12 @@ entries:
 
   - source: website/editions/academic-framework.md
     destination: programme/academic-framework.md
-    decision: preview
-    note: First sanitised public edition of an approved canonical document. Learner-specific operating context removed; publication review pending.
+    decision: publish
+    note: First sanitised public edition of an approved canonical document. Publication approved 2026-12-04; production deployment not authorised.
+    publication_review:
+      status: approved
+      approved_on: "2026-12-04"
+      sha256: b1362e43cd26f06265a2707e16e95b9baf8b52210e54647df3a6f655bb782913
 
 withheld:
   - path: degree/knowledge-architecture.md

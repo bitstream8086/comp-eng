@@ -2,7 +2,7 @@
 
 **Public edition.** Derived from the academic framework approved by the programme owner on 2026-12-03.
 
-**Publication status:** Preview — this edition has not been approved for publication. It is staged for review, not released.
+**Publication status:** Publication approved 2026-12-04. Production deployment is a separate decision and has not been authorised.
 
 **Canonical document:** [`governance/00-academic-framework.md`](https://github.com/bitstream8086/comp-eng/blob/main/governance/00-academic-framework.md). The canonical document is authoritative; this edition removes learner-specific operating context and internal cross-references, and generalises or condenses some programme-specific detail. It does not add academic content.
 
@@ -174,4 +174,4 @@ The framework assumes the programme's standing constraints: free and open-source
 
 ---
 
-**Canonical source and revision.** This public edition is derived from the approved academic framework in the project repository. If this page and the canonical document differ, the canonical document governs. Publication review of this edition is pending.
+**Canonical source and revision.** This public edition is derived from the approved academic framework in the project repository. If this page and the canonical document differ, the canonical document governs. Publication approved 2026-12-04.
