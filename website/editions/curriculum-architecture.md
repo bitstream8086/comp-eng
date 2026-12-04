@@ -2,7 +2,7 @@
 
 **Public edition.** Derived from the curriculum architecture approved by the programme owner on 2026-12-03 (amended 2026-12-03).
 
-**Publication status:** Publication approved 2026-12-04.
+**Publication status:** Draft for review — not yet publication-approved. This page is not yet published.
 
 **Canonical document:** [`governance/01-curriculum-architecture.md`](https://github.com/bitstream8086/comp-eng/blob/main/governance/01-curriculum-architecture.md). The canonical document is authoritative; this edition removes learner-specific operating context and internal cross-references, and generalises or condenses some programme-specific detail. It does not add academic content.
 
@@ -113,6 +113,8 @@ Use semantic versioning in the numeric form **`MAJOR.MINOR.PATCH`** (for example
 
 Increment only the component appropriate to the change. Every version change must have a revision-history entry recording the prior and new version, date, change class, summary, rationale and affected course dependencies. Do not overwrite an earlier version's approval or audit record. Keep the approved or active version identifiable while a revised version is in development or review.
 
+**Revision authority.** The programme owner approves every version change and every lifecycle-status transition, and records the transition date. No other role may approve a version change or a transition into `approved` or `active`. A status change alone does not change the course version.
+
 A course's code identifies its academic home; its metadata describes its full role.
 
 ## 3. Academic levels
@@ -136,7 +138,7 @@ The level indicates the intellectual demand, assumed preparation and independenc
 5. Level 500 is optional enrichment. It is not required to complete the programme and does not imply admission to, completion of, or accreditation as a postgraduate qualification.
 6. Academic levels are not calendar years. A learner may reach a higher-level course when its prerequisites are met; no course is assigned to a particular academic stage or calendar period by this document.
 
-The programme's four academic stages in the academic framework and the five course levels are related but not interchangeable.
+The programme's four academic stages in the academic framework and the five course levels are related but not interchangeable. The stages describe the breadth and progression of the programme as a whole; the levels describe the intellectual demand expected of an individual course. A single stage contains courses at several levels, and a course's level is determined by its highest sustained learning outcomes, not by the stage in which it is studied. Neither the stage nor the level is a calendar position, and neither substitutes for the other.
 
 ## 4. Course classification
 
@@ -322,16 +324,16 @@ This is an illustration, not a mandatory ratio. A theory-heavy course may alloca
 
 Notional hours describe the academic workload of a course. They are not daily time quotas. Study tasks are scheduled by bounded outputs, not fixed session durations.
 
-### 6.6 Four-stage workload caution
+### 6.6 Workload validation
 
-The SLQF describes a full-time academic study year as approximately 1,500 notional learning hours, or 30 credits at the taught-course rate. The learner's current self-study availability is materially below a conventional full-time workload.
+The SLQF describes a full-time academic study year as approximately 1,500 notional learning hours, or 30 credits at the taught-course rate. A self-directed programme may be studied at a capacity well below that full-time rate.
 
-Consequently:
+Principles of realistic workload validation:
 
-- Do not declare a total degree credit volume or promise completion of a four-stage programme within four calendar years at the current stated study capacity.
+- Do not declare a total degree credit volume or promise completion within an arbitrary calendar period.
 - The four-stage structure in the academic framework describes the intended breadth and progression of the education, not a fixed timetable or accreditation claim.
 - Determine the total programme workload only after the actual curriculum and course specifications exist.
-- If the resulting workload exceeds realistic capacity, extend the completion horizon rather than reduce academic standards or invent hours.
+- If the resulting workload exceeds a realistic study capacity, extend the completion horizon rather than reduce academic standards or invent hours.
 
 ## 7. Required, elective and optional course rules
 
@@ -490,6 +492,8 @@ It does not:
 
 Those decisions belong to later stages and must use this approved architecture.
 
+**Approval boundary.** Approval of this document is approval of the course-level architecture only. It is not approval of the actual degree plan, course catalogue, credit totals, prerequisite graph, elective rules or assessment instruments. Those records require their own programme-owner review and approval when they are constructed, and must conform to this architecture. Architectural approval and degree-plan approval are separate decisions and must not be conflated.
+
 ---
 
-**Canonical source and revision.** This public edition is derived from the approved curriculum architecture in the project repository. If this page and the canonical document differ, the canonical document governs. Publication approved 2026-12-04.
+**Canonical source and revision.** This public edition is derived from the approved curriculum architecture in the project repository. If this page and the canonical document differ, the canonical document governs. Publication review pending.

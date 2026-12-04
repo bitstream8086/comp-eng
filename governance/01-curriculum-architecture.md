@@ -117,6 +117,8 @@ Use semantic versioning in the numeric form **`MAJOR.MINOR.PATCH`**, for example
 
 Increment only the component appropriate to the change: a major increment resets both lower components; a minor increment resets PATCH; a patch increment changes PATCH only. Every version change must have a revision-history entry recording the prior and new version, date, change class, summary, rationale and affected course dependencies. Do not overwrite an earlier version's approval or audit record. Keep the approved or active version identifiable while a revised version is in development or review.
 
+**Revision authority.** The programme owner approves every version change and every lifecycle-status transition, and records the transition date. No other role may approve a version change or a transition into `approved` or `active`. A status change alone does not change the course version.
+
 A course's code identifies its academic home; its metadata describes its full role.
 
 ---
@@ -142,7 +144,7 @@ The level indicates the intellectual demand, assumed preparation and independenc
 5. Level 500 is optional enrichment. It is not required to complete the programme and does not imply admission to, completion of, or accreditation as a postgraduate qualification.
 6. Academic levels are not calendar years. A learner may reach a higher-level course when its prerequisites are met; no course is assigned to a particular academic stage or calendar year by this document.
 
-The programme's four academic stages in the academic framework and the five course levels are related but not interchangeable.
+The programme's four academic stages in the academic framework and the five course levels are related but not interchangeable. The stages describe the breadth and progression of the programme as a whole; the levels describe the intellectual demand expected of an individual course. A single stage contains courses at several levels, and a course's level is determined by its highest sustained learning outcomes, not by the stage in which it is studied. Neither the stage nor the level is a calendar position, and neither substitutes for the other.
 
 ---
 
@@ -520,5 +522,7 @@ It does not:
 - Generate course syllabi or learning materials.
 
 Those decisions belong to later stages and must use this approved architecture.
+
+**Approval boundary.** Approval of this document is approval of the course-level architecture only. It is not approval of the actual degree plan, course catalogue, credit totals, prerequisite graph, elective rules or assessment instruments. Those records require their own programme-owner review and approval when they are constructed, and must conform to this architecture. Architectural approval and degree-plan approval are separate decisions and must not be conflated.
 
 **Approval gate:** This document awaits programme-owner review. Do not proceed to Prompt 3 until it is explicitly approved.

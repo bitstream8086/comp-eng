@@ -43,7 +43,6 @@ nav = [
   { "Overview" = "index.md" },
   { "Programme" = [
     { "Academic framework" = "programme/academic-framework.md" },
-    { "Curriculum architecture" = "programme/curriculum-architecture.md" },
   ] },
   { "About" = "about.md" },
 ]
