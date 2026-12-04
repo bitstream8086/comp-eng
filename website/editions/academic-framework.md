@@ -4,7 +4,7 @@
 
 **Publication status:** Preview — this edition has not been approved for publication. It is staged for review, not released.
 
-**Canonical document:** [`governance/00-academic-framework.md`](https://github.com/bitstream8086/comp-eng/blob/main/governance/00-academic-framework.md). The canonical document is authoritative; this edition removes learner-specific operating context and internal cross-references only.
+**Canonical document:** [`governance/00-academic-framework.md`](https://github.com/bitstream8086/comp-eng/blob/main/governance/00-academic-framework.md). The canonical document is authoritative; this edition removes learner-specific operating context and internal cross-references, and generalises or condenses some programme-specific detail. It does not add academic content.
 
 ---
 
@@ -43,7 +43,7 @@ These are the thirteen capabilities the programme exists to produce. Courses, as
 | **GC-10** Engineering design | Turn a need into requirements, a design, a build and an evaluation under stated constraints — including cost and available equipment. |
 | **GC-11** Technical communication | Explain a technical system in writing and in speech to a stated audience, with evidence, precision and correct terminology. |
 | **GC-12** Independent investigation | Define a question, find and evaluate sources, and produce a defensible answer without being given the method. |
-| **GC-13** Multilingual and sustained reading | Hold a short unscripted conversation and write a coherent paragraph in German at A2, using present, perfect, modal and subordinate-clause structures and correct case; read an A2 graded reader and summarise it; sustain 15 minutes of nightly reading with demonstrated comprehension. French trial evidence is subordinate to this capability under the LANG stream rules. |
+| **GC-13** Multilingual and sustained reading | Hold a short unscripted conversation and write a coherent paragraph in a second language at CEFR A2, using present, perfect, modal and subordinate-clause structures and correct case; read an A2 graded reader and summarise it; sustain a regular daily reading period with demonstrated comprehension. Evidence from any additional-language trial is subordinate to this capability under the LANG stream rules. |
 
 **Coverage rule.** Every capability must be developed by at least one domain and evidenced somewhere in the programme. A capability that is named but never assessed is not part of the programme.
 
@@ -79,7 +79,7 @@ The stages are organisational buckets, not timetables. What orders the programme
 | Stage | Focus | Domains active | Capabilities consolidated |
 |---|---|---|---|
 | **Stage 1 — Scientific and mathematical foundations** | Mathematics and physics that everything else rests on; first programming; first technical writing and reading; first algorithmic practice | MTH, PHY, CSC, HUM | GC-01, GC-02, the start of GC-03, GC-11 and GC-13, and the start of competitive programming at introductory weight |
-| **Stage 2 — Engineering foundations** | Circuits and electronics; digital logic and computer organisation; systems programming; design method and documentation; algorithmic practice at intermediate weight | MTH, PHY, EEE, CPE, CSC, SYS, DES, HUM | GC-04, GC-05, GC-07, GC-09, GC-10, GC-13 (German A2 exit, Goethe A1 checkpoint), and competitive programming at intermediate weight |
+| **Stage 2 — Engineering foundations** | Circuits and electronics; digital logic and computer organisation; systems programming; design method and documentation; algorithmic practice at intermediate weight | MTH, PHY, EEE, CPE, CSC, SYS, DES, HUM | GC-04, GC-05, GC-07, GC-09, GC-10, GC-13 (second-language A2 exit and an earlier checkpoint), and competitive programming at intermediate weight |
 | **Stage 3 — Computer engineering systems** | Embedded systems; operating systems and networks; hardware description and FPGA; integration of hardware and software; deeper quantum computation and hardware study within Q's continuing supporting-specialisation role | CPE, SYS, EEE, CSC, MTH, PHY | GC-06, GC-08, the start of GC-12, and competitive programming at full weight |
 | **Stage 4 — Advanced engineering** | Advanced work in the domains; a substantial integrated project; independent investigation; advanced electives inside the domains | All eight | GC-12, with every earlier capability re-evidenced in one artefact |
 
@@ -100,9 +100,9 @@ The eight domains say **what knowledge is about**. The four streams — CE, Q, C
 | Stream | Domains it draws on | What it owns |
 |---|---|---|
 | **CE** Computer Engineering | CPE (lead), EEE, SYS, CSC, DES, MTH, PHY | The engineering progression: logic → architecture → systems C → electronics → embedded → HDL/FPGA → integration |
-| **Q** Quantum | PHY (lead), MTH, EEE, CSC | Quantum computation and the physics and engineering of quantum hardware, approximately 60/40 hardware to software; a supporting specialisation that remains subordinate to CE in overall priority |
+| **Q** Quantum | PHY (lead), MTH, EEE, CSC | Quantum computation and the physics and engineering of quantum hardware, with substantial hardware and software components; a supporting specialisation that remains subordinate to CE in overall priority |
 | **CP** Competitive Programming | CSC (lead), MTH | Algorithmic reasoning, correctness and contest performance under time |
-| **LANG** Languages | HUM (lead) | Produced language: German at A2, English at a technical register, the conditional French trial, and the daily reading habit |
+| **LANG** Languages | HUM (lead) | Produced language at CEFR A2, English at a technical register, an optional additional-language trial, and a sustained daily reading habit |
 
 Stream ownership overlaps the domains; it does not replace them. LANG owns GC-13 and the English register of GC-11. Q owns the quantum part of GC-02 and GC-09, with its hardware weighting. CP owns the algorithmic part of GC-03 and the complexity work in GC-01. CE owns the engineering capabilities GC-04 to GC-08 as they are developed, and supplies the electronics and embedded work that Q depends on.
 
@@ -120,7 +120,7 @@ Mathematics and physics are therefore scheduled **inside** the CE, Q or CP task 
 ### 5.2 What the streams are not
 
 - A domain is not a stream (CSC is a domain; CP is a stream).
-- A subject is not a stream (German is a branch of LANG).
+- A subject is not a stream (a language is a branch of LANG).
 - A textbook, a course or a project is not a stream.
 - External school or examination obligations are outside this system entirely.
 
@@ -163,7 +163,7 @@ The framework assumes the programme's standing constraints: free and open-source
 
 ### 8.1 Resolved decisions
 
-1. **Quantum's standing:** Q remains a supporting specialisation throughout the programme. Its mathematical, computational and physical depth may increase in Stages 3 and 4 as prerequisites permit, but it does not become equal in overall priority or standing to CE. The approximately 60/40 hardware-to-software emphasis remains an internal design target; it does not create a second major or a separate degree.
+1. **Quantum's standing:** Q remains a supporting specialisation throughout the programme. Its mathematical, computational and physical depth may increase in Stages 3 and 4 as prerequisites permit, but it does not become equal in overall priority or standing to CE. The balance of its hardware and software emphasis remains an internal design target; it does not create a second major or a separate degree.
 2. **Competition pathway:** the competitive-programming stream should make its first suitable contest attempt in the first annual cycle for which the learner is eligible and prepared, and continue in subsequent suitable cycles while eligible. This is a recurring aspiration, not a guaranteed qualification or a fixed Stage 2 milestone.
 3. **Eligibility verification:** current eligibility, age or grade conditions, registration and dates must be verified from the responsible official organiser before each cycle. Eligibility must not be assumed from the programme's four academic stages.
 

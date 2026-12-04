@@ -83,6 +83,25 @@ Static checks performed:
 
 **Manual checks not performed.** Mobile layout, colour contrast, keyboard navigation and in-browser MathJax typesetting were not inspected: no browser is available in this environment. They remain required before release and are not covered by the PASS above.
 
+## Publication review — 2026-12-04
+
+The programme owner reviewed the edition and returned it for one sanitisation pass before any publication decision. The canonical-source link and Preview status were accepted; the manifest was not changed.
+
+Applied revisions:
+
+- GC-13 now names a second language at CEFR A2, a regular daily reading period and an optional additional-language trial, rather than German, a fixed nightly duration and the French trial.
+- Stage 2 records a second-language A2 exit and an earlier checkpoint, rather than the named language and certificate.
+- The quantum stream and resolved-decision entries describe substantial hardware and software components, rather than the approximate 60/40 target. That target remains in the canonical document.
+- The preamble now states that the edition generalises and condenses programme-specific detail as well as removing operating context and internal references.
+
+Revised edition hash:
+
+```
+sha256: 8a7594597da55573946a7f63f766be8efaab0140dbbe656560853f332e0e4e2e
+```
+
+This is a revised candidate for review, not a publication approval. `website/publication-manifest.yml` remains at `decision: preview`, `release_enabled` remains `false`, and production deployment remains unauthorised. `website/publication-policy.md` is still a Phase 0 implementation draft.
+
 ## Not covered
 
 - Publication review of `website/editions/academic-framework.md` (programme-owner decision).
