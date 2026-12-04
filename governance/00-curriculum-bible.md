@@ -2,7 +2,7 @@
 
 **Status:** Draft full-text Curriculum Bible — awaiting programme-owner review and approval. This document is not approved. Its governing outline, revision 0.1.0, was explicitly approved by the programme owner on 2026-12-04. Approval of the outline authorised this drafting work; it did not approve this completed text.
 
-**Draft identifier:** `draft-1` (unapproved).
+**Draft identifier:** `draft-2` (unapproved; revised after programme-owner review).
 
 **Approved outline basis:** `governance/00-curriculum-bible.md`, outline revision `0.1.0`, approved at commit `fc1581b99957e7dc7846529544a6e0e42281ef5d`, with file blob `6ce3d2450e18cfc98e100117f68e91bee615e9ab`. Git history preserves that approved outline revision.
 
@@ -188,7 +188,14 @@ The relevant evidence includes engineering artefacts and technical accounts for 
 
 ### 3.4 Mathematics and physics are domains, not streams
 
-MTH and PHY are essential academic domains but are not independent management streams. Their knowledge is taught and assessed just in time inside CE, Q or CP work where the relevant task requires it. This preserves the distinction between a body of knowledge and a managed progression. Embedding the work does not make it optional or reduce its academic depth.
+MTH and PHY are essential academic domains but are not independent management streams. The approved framework gives four reasons for this distinction:
+
+1. **No independent scheduling.** Mathematics and physics are not separate weekly queues. Their study is scheduled within the CE, Q or CP work that requires the relevant knowledge, and their evidence is recorded in the context of that work.
+2. **No independent stream output.** MTH and PHY are bodies of foundational knowledge, not separate management progressions with their own parallel stream deliverables. Their mathematical and scientific learning is still taught, practised and assessed rigorously; it is not treated as optional.
+3. **Avoiding additional competing queues.** Making them separate streams would create more concurrent progressions competing for the same limited study capacity and fragment the programme's management structure.
+4. **Just-in-time delivery.** The relevant mathematics or physics is taught and assessed when the CE, Q or CP task needs it, connecting the foundation directly to the engineering, computational or scientific problem.
+
+Accordingly, MTH and PHY remain mandatory academic domains, but their knowledge is embedded in the relevant CE, Q or CP progression rather than managed as additional streams.
 
 ### 3.5 School-side separation and no stream inflation
 
@@ -431,6 +438,10 @@ The form of evidence depends on the outcome. Examples include derivations and pr
 
 At completion, the learner must be able to present an evidence record mapping each graduate capability to the courses, outcomes and retained evidence that demonstrate it. The record should identify the relevant version of the course/assessment, the evidence location, the criterion applied and any limitation. A capability is not complete merely because the catalogue maps a course to it.
 
+### 7.7 Assessment change control
+
+A change to a course's required assessment or completion requirements is a major revision under the approved curriculum architecture's semantic-versioning rules. It requires a curriculum-dependency review before the revised course can proceed to approval. The review must consider the affected outcomes, evidence claims, prerequisite relationships and downstream courses; the course version and its affected dependent records must then be updated and reviewed through their applicable approval gates.
+
 **Authority:** `governance/02-course-generation-standard.md` §§4–5 and 11–13; `templates/assessment-template.md`; `governance/00-academic-framework.md` §2.
 
 **Boundary:** This Bible does not create assessment instruments, mark schemes, course grades or a universal numerical pass threshold. Those are specified under the course-generation standard and course templates.
@@ -519,11 +530,15 @@ The current catalogue has 44 Required courses, no Elective courses and one Optio
 
 Course-specific satisfactory performance is determined by the published outcomes, assessments, rubrics and completion criteria in the approved course specifications. This Bible introduces no universal GPA, grade average or numerical programme-wide pass threshold. The degree plan may express the final audit and any approved credit structure, but it may not weaken the capability, domain, practical or capstone requirements established here and in the academic framework.
 
-### 9.5 External milestones are not graduation conditions
+### 9.5 Research integrity
+
+Research sources must be genuine, relevant, evaluated and cited. Claims and methods must be traceable to the sources and evidence on which they depend. Results must be reproducible where the method and available resources permit; otherwise, the limits to reproducibility must be stated. Simulation results must be identified as results from a model and must not be reported as physical measurements. Prior work, data, code, ideas and other contributions must be attributed accurately.
+
+### 9.6 External milestones are not graduation conditions
 
 NOI participation is a recurring objective when the learner is eligible and prepared; IOI remains an aspiration through the official selection pathway. Neither qualification nor selection is guaranteed, and neither is a condition for programme completion. Eligibility, registration rules and event dates must be checked with the responsible organiser for each cycle.
 
-### 9.6 Nature of the completion record
+### 9.7 Nature of the completion record
 
 The completion record may describe the programme's scope, the work completed, the capabilities evidenced and the limitations of the evidence. It must not describe the learner as holding an accredited degree, transferable credit or a qualification awarded by another institution. Internal completion is a programme-owner determination about the evidence; it is not an external academic credential.
 
@@ -572,6 +587,15 @@ The Bible does not add lifecycle states or alter the versioning rules. The curri
 ### 10.5 Revision classes and dependency effects
 
 Changes are made in the document that owns the affected rule. A change to programme identity, capabilities, domains, stages or governing principles begins in the academic framework. Course architecture, course generation, stream ownership, knowledge architecture, course records, prerequisite relationships and publication controls each have their own owner documents.
+
+Course revisions must follow the semantic-versioning rules in governance/01-curriculum-architecture.md §2.4:
+
+- **MAJOR** is required when a change makes the previous course version academically non-equivalent for progression or completion. Triggers include a material change to course purpose, level, learning outcomes, prerequisite set, required scope, required assessment or completion requirements, or credit/workload basis. A major revision requires a recorded curriculum-dependency review, including affected prerequisites and downstream-course dependencies.
+- **MINOR** is used only for backward-compatible additions or refinements that preserve course identity, level, outcomes, prerequisites, required assessment/completion expectations and credit/workload basis.
+- **PATCH** is used only for corrections that do not change academic meaning or required learning, such as typographical, formatting, reference or other non-substantive documentation corrections.
+- **A new course code** is required when a course is split into genuinely different courses or replaced by a substantially different course. A retired code is not reassigned to an unrelated course.
+
+Every version change must retain the revision history required by the curriculum architecture, including the prior and new versions, date, change class, summary, rationale and affected dependencies. The course package and its approval record must identify the exact version reviewed; a revised version does not inherit approval from an earlier version.
 
 Before a substantive revision is approved, its record must identify the document and revision being changed, the reason, the owning authority, affected dependent documents, the required update order and the approvals needed. Dependent records must not be described as current against an amended source until the required review or regeneration has occurred.
 
