@@ -1,7 +1,7 @@
 # Prerequisite graph and validation report
 
 **Status:** Draft — Prompt 8; awaiting programme-owner approval.  
-**Source catalogue:** \`degree/course-catalogue.md\`, SHA \`8383a0d66777a7966dd34253819d7ff28f134b7a\` (read from \`main\`).  
+**Source catalogue:** \`degree/course-catalogue.md\`, SHA \`e44198447b02773ca844a15ab644db03a32d1deb\` (read from \`main\`).  
 **Governing architecture:** \`governance/01-curriculum-architecture.md\`, SHA \`be804b604a0f4f1500da6caa24f6bfc5fb82c258\`.  
 **Scope:** Audit only. The catalogue has not been edited, and no proposed correction below has been applied.
 
@@ -14,17 +14,17 @@ This graph is derived from the current **Prompt 7 draft**. It does not approve t
 | Measure | Result |
 |---|---:|
 | Course nodes | 45 |
-| Directed programme-prerequisite edges | 100 |
-| Programme corequisite declarations | 6 |
+| Current directed programme-prerequisite edges | 68 |
+| Current programme corequisite declarations | 5 |
 | Unknown prerequisite/corequisite course codes | 0 |
 | Directed prerequisite cycles | 0 |
 | Courses with no hard prerequisite | 6 |
 | Longest prerequisite chain | 10 edges / 11 courses |
-| Structurally transitive/redundant prerequisite edges | 32 |
-| Non-redundant prerequisite edges before the additional scope review | 68 |
+| Current structurally transitive/redundant prerequisite edges | 0 |
+| Redundant edges removed by accepted PC-02 | 32 |
 | MIT course numbers explicitly cited in the catalogue | 0 |
 
-**Main finding:** the current prerequisite graph is a DAG and has no dangling course-code references. Its main defects are not cycles. They are a set of 32 prerequisite edges already guaranteed by another prerequisite path, several hard gates whose necessity is not established by the catalogue scope, a long path into CPE-402, and three likely MIT-content counterparts whose intended external course mappings have not been recorded.
+**Main finding:** the current graph is a DAG with no dangling course-code references. The programme owner accepted PC-02 and the MTH-302 part of PC-03 after reviewing the initial audit: the 32 transitive edges have been removed, and MTH-301 is now recommended preparation rather than a MTH-302 corequisite. The current graph therefore has 68 edges, five corequisites and no remaining transitive prerequisite edges. The unresolved issues are programme-only readiness decisions, the CPE-402 integration gate, five remaining corequisite declarations, and whether any of three possible MIT offerings are deliberately adopted as reference resources.
 
 The catalogue itself states that its relationships are programme dependencies, that MIT checks are deferred, and that no MIT course number or external formal prerequisite is asserted. That statement is consistent with the file: a search of all 812 catalogue lines found no MIT course number or named external formal prerequisite. The MIT references below are therefore **benchmark checks and conditional analogies**, not claims that the programme has adopted MIT's course requirements.
 
@@ -105,112 +105,80 @@ flowchart LR
     HUM201["HUM-201"]
   end
 
+
+
+
+
+
+
+
   MTH101 --> MTH102
   MTH101 --> MTH103
   MTH103 --> MTH201
-  MTH101 --> MTH202
   MTH103 --> MTH202
   MTH102 --> MTH203
   MTH103 --> MTH203
-  MTH103 --> MTH301
   MTH202 --> MTH301
-  MTH103 --> MTH302
   MTH202 --> MTH302
   CSC101 --> MTH302
   MTH201 --> MTH303
   MTH203 --> MTH303
   MTH302 --> MTH303
-
   MTH101 --> PHY101
   PHY101 --> PHY201
   MTH201 --> PHY201
   PHY201 --> PHY202
   MTH202 --> PHY202
   MTH203 --> PHY202
-  PHY101 --> PHY301
   PHY202 --> PHY301
-  MTH203 --> PHY301
-  PHY202 --> PHY401
-  PHY301 --> PHY401
-  EEE202 --> PHY401
-  EEE301 --> PHY401
   EEE302 --> PHY401
   EEE401 --> PHY401
   CPE302 --> PHY401
-
   MTH101 --> CSC101
   CSC101 --> CSC201
   MTH102 --> CSC201
   CSC101 --> CSC202
   CSC201 --> CSC301
-  MTH102 --> CSC301
-  CSC101 --> CSC302
-  MTH102 --> CSC302
   CPE201 --> CSC302
   CSC201 --> CSC303
-  MTH202 --> CSC303
-  MTH203 --> CSC303
   PHY202 --> CSC303
-
   PHY201 --> EEE201
-  MTH103 --> EEE201
   MTH202 --> EEE201
   EEE201 --> EEE202
   PHY301 --> EEE202
   CPE101 --> EEE202
   EEE201 --> EEE301
-  MTH202 --> EEE301
   MTH203 --> EEE301
   MTH301 --> EEE301
-  EEE201 --> EEE302
   EEE301 --> EEE302
-  MTH203 --> EEE302
   EEE301 --> EEE401
-  MTH301 --> EEE401
-  MTH202 --> EEE401
-
   CSC101 --> CPE101
   MTH102 --> CPE101
   CPE101 --> CPE201
-  CPE101 --> CPE301
   CPE201 --> CPE301
   CSC202 --> CPE301
-  CPE201 --> CPE302
   SYS201 --> CPE302
   EEE202 --> CPE302
   CPE301 --> CPE401
   CPE302 --> CPE401
   SYS301 --> CPE401
-  DES301 --> CPE401
   DES302 --> CPE401
-  EEE302 --> CPE401
-  CPE201 --> CPE402
   CPE401 --> CPE402
-
-  CSC101 --> SYS201
   CPE201 --> SYS201
   SYS201 --> SYS301
   CSC202 --> SYS301
-  MTH102 --> SYS301
   SYS201 --> SYS302
-  MTH102 --> SYS302
   SYS301 --> SYS401
   SYS302 --> SYS401
   EEE302 --> SYS401
-  MTH203 --> SYS401
-  CSC202 --> SYS401
   SYS401 --> SYS402
-
   DES101 --> DES301
   CSC202 --> DES301
   EEE302 --> DES301
-  DES101 --> DES302
   DES301 --> DES302
   CPE401 --> DES401
-  DES302 --> DES401
   HUM201 --> DES401
   SYS401 --> DES401
-
   HUM101 --> HUM201
 ```
 
@@ -285,22 +253,23 @@ This comparison exposes a potential three-course mismatch: \`MTH-301\` currently
 
 ## 4. Corequisite audit
 
-Corequisites are not prerequisite arrows. The catalogue currently declares six:
+Corequisites are not prerequisite arrows. The initial catalogue declared six. After the accepted PC-03 decision, MTH-302 no longer declares MTH-301 as a corequisite; MTH-301 is now non-mandatory recommended preparation. The current catalogue declares five corequisites:
 
 | Course | Declared corequisite | Audit | Finding |
 |---|---|---|---|
-| \`MTH-302\` | \`MTH-301\` | **REVIEW** | The stated numerical-methods scope covers conditioning, root finding, numerical linear algebra, approximation and integration. It does not explicitly make differential-equation methods a central learning outcome. Keep as a corequisite only if numerical ODE methods are a substantial, concurrently taught component; otherwise make it recommended preparation. |
 | \`PHY-101\` | \`MTH-103\` | **RETAIN** | Calculus is appropriately developed alongside mechanics and thermal modelling. The catalogue should specify which calculus outcomes are needed during which physics units. |
 | \`CSC-101\` | \`MTH-102\` | **REVIEW / RECLASSIFY** | Introductory C++ programming and computational thinking do not inherently depend on a simultaneous discrete-mathematics course. Logic and discrete structures are useful, but unless the two courses are intentionally integrated, make \`MTH-102\` recommended preparation or leave it as a later prerequisite for courses that need it. |
 | \`EEE-201\` | \`MTH-301\` | **RETAIN, WITH EVIDENCE** | Circuit transients and dynamic circuit models can use differential equations. Concurrent study is defensible if the course explicitly teaches those topics in coordination with \`MTH-301\`. |
 | \`SYS-201\` | \`CSC-202\` | **REVIEW** | Software construction, build, testing and maintenance support systems programming. The catalogue does not establish that they must be studied concurrently. Keep only if both courses share integrated work; otherwise decide whether \`CSC-202\` is prerequisite or recommended preparation. |
 | \`DES-101\` | \`HUM-101\` | **REVIEW** | Technical communication supports requirements and specification. A corequisite is defensible if the two courses deliberately co-develop requirements writing and technical explanation; otherwise it is recommended preparation. |
 
-The architecture requires every corequisite to have a genuine concurrent-dependence or integrated-learning rationale. The catalogue currently records the relationship but not that rationale. The three REVIEW rows therefore need explicit design evidence before the course specification stage.
+The architecture requires every corequisite to have a genuine concurrent-dependence or integrated-learning rationale. The remaining five declarations need the observable evidence specified under PC-03 before course specifications are finalised. The MTH-302 decision is already applied: its current scope does not establish a concurrent dependency on differential equations, so MTH-301 is recommended preparation only.
 
 ---
 
 ## 5. Edge-by-edge prerequisite audit
+
+**Audit snapshot:** The following tables preserve the edge-by-edge assessment of the original 100-edge catalogue revision (source SHA `8383a0d66777a7966dd34253819d7ff28f134b7a`). The 32 edges marked REMOVE — REDUNDANT were subsequently removed from the catalogue under accepted PC-02. This baseline record is retained so the reason for each deletion remains auditable. The live 68-edge graph is shown in §2.
 
 **Legend**
 
@@ -425,7 +394,7 @@ The graph is a prerequisite DAG, not a fixed semester plan. A ten-edge path does
 
 **FAIL pending correction.** There are 32 direct edges for which the target already has another prerequisite path containing the same course. Architecture §5.6 explicitly requires these to be removed unless a specific reason justifies retaining them.
 
-The 32 structurally redundant edges are:
+The 32 structurally redundant edges removed from the catalogue are:
 
 \`\`\`text
 MTH-101 -> MTH-202
@@ -475,47 +444,130 @@ The 32-edge count is based on prerequisite reachability, not a claim that the un
 | 5. Necessity and justification of hard prerequisites | **FAIL** | 32 transitive edges plus several scope-dependent gates require correction or explicit knowledge-dependency evidence. |
 | 6. Chain length and unnecessary duplication | **FAIL** | Maximum chain is 10 edges; CPE-402 inherits an unexplained long path through CPE-401; 32 redundant edges are present. |
 
+### 6.7 Current graph revalidation after accepted corrections
+
+The table in §6.6 is the accepted **baseline audit verdict** for the original Prompt 8 input. The catalogue was then changed only in the ways accepted by the programme owner: PC-02 was applied, and the MTH-302/MTH-301 corequisite was reclassified.
+
+| Current-state measure | Result |
+|---|---|
+| Course nodes | 45 |
+| Prerequisite edges | 68 (down from 100) |
+| Corequisites | 5 (down from 6) |
+| Unknown prerequisite/corequisite codes | 0 |
+| Topological sort | All 45 nodes processed |
+| Cycles | 0 |
+| Remaining transitive/redundant edges | 0 |
+| Longest prerequisite path | 10 edges / 11 courses |
+
+**Current-state six-check result:**
+
+| Check | Result | Evidence / reason |
+|---|---|---|
+| 1. Graph integrity | **PASS** | 45 nodes; 68 current prerequisite edges; five corequisites; all endpoints resolve. |
+| 2. MIT prerequisite reconciliation | **PASS — no adopted MIT mappings** | No MIT course number or external formal prerequisite is claimed. The three reference cases remain accurately distinguished by offering. |
+| 3. Directed acyclic graph / cycle check | **PASS** | Topological sort processes all 45 nodes; no directed prerequisite cycles. |
+| 4. Foundation coverage / missing-node check | **PASS at graph level** | Six intended roots; no dangling dependencies. Detailed course-outcome evidence remains a later specification task. |
+| 5. Necessity and justification of hard prerequisites | **NEEDS REVIEW** | The 32 transitive edges are resolved. Remaining programme-only questions are isolated in PC-01, PC-04 and PC-05 and must be resolved against explicit learning and assessment criteria. |
+| 6. Chain length and duplication | **PASS, with one pending course-specific decision** | No redundant edges remain. A ten-edge chain is not inherently defective in a self-paced DAG. The route into CPE-402 still requires the PC-04 decision; path length alone is not grounds for deleting a prerequisite. |
+
+
+
 ---
 
-## 7. Proposed corrections — approval required
+## 7. Remaining decisions and proposed corrections
 
-**No catalogue changes have been made.** These proposals are presented for programme-owner decision. The catalogue must not be silently regenerated as part of this audit.
+The programme owner has already accepted and applied:
+- **PC-02:** all 32 transitive prerequisite edges removed from the catalogue.
+- **PC-03 (MTH-302 only):** \`MTH-301\` changed from corequisite to recommended preparation for \`MTH-302\`.
 
-### PC-01 — Resolve the intended MIT course mappings for MTH-202, MTH-301 and PHY-202
+The catalogue remains a draft. The following items remain unresolved and are not applied.
 
-If the intended resources are MIT 18.06, 18.03 and 8.04 respectively, adopt the following programme relationships:
+### PC-01 — Decide whether to adopt three MIT offerings as explicit reference resources
 
-1. **MTH-202:** change its prerequisite to \`MTH-201\`. Remove \`MTH-101\` and \`MTH-103\` as direct edges because \`MTH-201\` already requires \`MTH-103\`, which requires \`MTH-101\`. This makes the programme gate match the multivariable / Calculus II-level preparation stated for 18.06.
-2. **MTH-301:** retain \`MTH-103\` as its prerequisite; remove \`MTH-202\` as a hard prerequisite; add \`MTH-201\` as a corequisite if the programme chooses to follow the older 18.03 OCW offering. Do not make MIT 18.06 a prerequisite of the 18.03 analogue.
-3. **PHY-202:** if it is intended to follow MIT 8.04, require \`PHY-201\` and \`MTH-301\`. Do not treat \`MTH-202\` (the possible 18.06 analogue) as a formal prerequisite. Reclassify \`MTH-203\` as recommended preparation unless the programme's own outcomes make a full probability/statistics course essential. Ensure that the \`PHY-201\` specification explicitly covers the wave and E&M foundations needed for this course.
+The catalogue currently does **not** adopt MIT course numbers. The programme's courses are independent courses unless the programme owner explicitly decides otherwise. MIT requirements must not be treated as a default standard or as proof of mathematical necessity.
 
-This is a conditional mapping proposal. The programme should record the exact MIT offering and academic year/version before calling any external requirement formal.
+For the present MTH-202 scope, \`MTH-103 → MTH-202\` is **KEEP**: algebra, functions and single-variable calculus do not imply a need for multivariable calculus in order to study vector spaces, transformations, eigenstructure, inner products and complex methods. MIT 18.06's prerequisite is a property of that selected MIT course offering, not a universal prerequisite for linear algebra.
 
-### PC-02 — Remove all 32 transitive prerequisite edges
+There are two legitimate choices:
 
-Apply the exact list in §6.5, unless a documented, distinct knowledge dependency justifies a particular edge. This directly implements the minimality rule in architecture §5.6.
+**Option A — Explicit MIT resource alignment**
 
-### PC-03 — Revisit corequisite declarations
+If the programme owner elects to use the specific MIT offerings 18.06, 18.03 and 8.04 as the principal reference resources for MTH-202, MTH-301 and PHY-202, adopt the following programme relationships:
 
-- Retain \`PHY-101 / MTH-103\` and \`EEE-201 / MTH-301\` if their units are explicitly coordinated.
-- Reclassify \`CSC-101 / MTH-102\` as recommended preparation unless the introductory programming course is deliberately integrated with discrete mathematics.
-- Reclassify \`MTH-302 / MTH-301\` as recommended preparation unless numerical ODE methods are a substantial concurrent component.
-- Retain \`SYS-201 / CSC-202\` only if both are designed around coordinated work.
-- Retain \`DES-101 / HUM-101\` only if communication and requirements design are deliberately taught together.
+1. **MTH-202 / MIT 18.06:** change the programme prerequisite from \`MTH-103\` to \`MTH-201\`. The latter provides the multivariable / Calculus II-level preparation stated by the selected 18.06 offering. This is a chosen programme alignment, not a universal mathematical requirement for linear algebra.
+2. **MTH-301 / MIT 18.03:** use \`MTH-103\` as programme prerequisite. Do not use \`MTH-202\` as a prerequisite merely because it is linear algebra; 18.06 is not a formal prerequisite for 18.03 in the sources checked. If adopting the Spring 2010 / Fall 2011 OCW structure, \`MTH-201\` may be a corequisite. If adopting the current MIT catalogue entry, record its Calculus II (GIR) corequisite separately and decide whether the programme's \`MTH-201\` is its appropriate internal equivalent.
+3. **PHY-202 / MIT 8.04:** require \`PHY-201\` and \`MTH-301\` as the programme gate if following the cited Spring 2013 OCW offering's subject preparation and 18.03 prerequisite. Reclassify \`MTH-203\` as recommended preparation unless programme outcomes independently require completed probability/statistics before entry. Verify that \`PHY-201\` covers the necessary waves and E&M outcomes.
 
-### PC-04 — Remove or justify the CPE-402 integration gate
+Record the exact MIT offering, term or catalogue year, official prerequisite, corequisite and recommended background separately. Do not use an archived OCW offering's rule as a statement about the current catalogue.
 
-Replace \`CPE-401\` as a hard prerequisite for \`CPE-402\` with \`CPE-201\` as the core architecture foundation. Consider \`CPE-301\` only if advanced architecture includes an assessed RTL/FPGA implementation component. The present scope does not justify requiring a prior integrated co-design course.
+**Option B — Keep all three as independently designed programme courses**
 
-### PC-05 — Confirm scope-dependent prerequisites
+Do not assign MIT course numbers as formal mappings. Keep \`MTH-103\` as the MTH-202 prerequisite. Retain any further programme prerequisite only when a stated entry-level outcome in the target course depends on knowledge not taught within that target course. For MTH-301 and PHY-202, apply the observable programme-only criteria in PC-05 below. MIT requirements remain comparative reference information only.
 
-Before accepting the catalogue, clarify these specific gates in the relevant course scopes:
+The choice is an explicit programme-owner decision. Neither option is assumed by this report.
 
-- \`CPE-201 → CPE-301\`: retain only if processor/datapath architecture is a material part of the HDL/FPGA course.
-- \`CPE-201 → CSC-302\`: retain only if machine-specific code generation requires prior architecture knowledge.
-- \`CPE-101 → EEE-202\`: retain if digital logic interfaces are assessed and require prior digital-system knowledge.
-- \`MTH-202 → MTH-301\`: remove under the conditional 18.03 alignment above, or provide a specific programme-only knowledge dependency if a stricter course is intended.
-- \`MTH-202 → PHY-202\` and \`MTH-203 → PHY-202\`: justify from programme outcomes, not from an assumed MIT 8.04 prerequisite.
+### PC-02 — Remove the 32 transitive edges
+
+<badge color="success">Applied</badge>
+
+All 32 edges enumerated in §6.5 have been removed from \`degree/course-catalogue.md\`. The current graph has 68 prerequisite edges and zero remaining transitive/redundant edges. No underlying knowledge was deleted; only duplicate course-completion declarations were removed. The edge-by-edge baseline audit remains in §5 for traceability.
+
+### PC-03 — Resolve the five remaining corequisites with observable criteria
+
+The MTH-302/MTH-301 relationship has already been reclassified as recommended preparation. Resolve the remaining five as follows:
+
+| Current relationship | Keep as a corequisite only if the course specification contains this observable evidence | Otherwise |
+|---|---|---|
+| \`PHY-101 / MTH-103\` | At least one assessed PHY-101 unit uses a calculus method (for example, differentiation or integration) before a learner could reasonably complete MTH-103, and the two courses explicitly coordinate instruction and a shared or cross-referenced exercise using that method. | If calculus is needed before the relevant PHY-101 unit begins, make it a prerequisite; if useful but not necessary, make it recommended preparation. |
+| \`CSC-101 / MTH-102\` | A CSC-101 outcome and at least one CSC-101 assessment explicitly assess a discrete-mathematics concept taught in a coordinated MTH-102 unit, with the same concept developed across both courses. | Make MTH-102 recommended preparation; CSC-101 must teach any logic or discrete concept it needs at entry. |
+| \`EEE-201 / MTH-301\` | An EEE-201 assessed transient-analysis task requires differential-equation methods, and the matching method is taught in MTH-301 concurrently before that EEE-201 task is attempted. | If the method is needed from the beginning, make MTH-301 a prerequisite; if the circuit course teaches the required method itself or does not need it, make MTH-301 recommended preparation or remove the relation. |
+| \`SYS-201 / CSC-202\` | At least one identified assignment is jointly mapped to an outcome in each course, and the learner must develop the two bodies of knowledge concurrently to complete that assignment. | If CSC-202 skills are required at SYS-201 entry, make CSC-202 a prerequisite; otherwise make it recommended preparation. |
+| \`DES-101 / HUM-101\` | A shared assessed deliverable requires the learner to apply HUM-101 technical communication/research outcomes while producing DES-101 requirements or specifications, with both courses explicitly coordinating feedback and instruction. | Make HUM-101 recommended preparation. |
+
+A timetable preference or convenient same-stage placement is not enough to justify a corequisite.
+
+### PC-04 — Replace the CPE-402 integration gate with a testable implementation criterion
+
+The current CPE-402 prerequisite \`CPE-401\` is not justified by the catalogue's architecture/performance scope. Replace it with \`CPE-201\` as the foundational architecture prerequisite.
+
+Retain \`CPE-301\` as an additional hard prerequisite **if and only if** the CPE-402 assessment contains at least one required submission in which the learner writes synthesizable Verilog and demonstrates its operation on an FPGA target. If every practical task is simulation-only, analytical, or performance-model-based, CPE-301 is not a prerequisite; CPE-201 is the sole architecture prerequisite.
+
+Do not retain CPE-401 as a prerequisite under either branch unless the CPE-402 outcomes are materially expanded to require prior integrated hardware/software co-design and the assessment explicitly tests that prior capability.
+
+### PC-05 — Apply observable criteria to the remaining scope-dependent prerequisites
+
+| Current edge | Retain as a hard prerequisite only if the course specification contains this observable criterion | If the criterion is absent |
+|---|---|---|
+| \`CPE-201 → CPE-301\` | At least one required CPE-301 project implements a processor component — a datapath, control unit, or instruction-decode stage — in HDL, and the assessment assumes the corresponding CPE-201 architecture knowledge rather than teaching it within CPE-301. | Remove CPE-201 as a prerequisite for CPE-301. CPE-101 and CSC-202 remain the relevant foundations for generic HDL/verification/FPGA work. |
+| \`CPE-201 → CSC-302\` | A required CSC-302 compiler project generates code for the specific ISA taught in CPE-201, and the assessment requires ISA-specific instruction encoding, addressing or ABI knowledge that CSC-302 does not teach. | Remove CPE-201 as a hard gate; teach an abstract target machine or the minimum required ISA concepts in CSC-302. |
+| \`CPE-101 → EEE-202\` | At least one assessed EEE-202 circuit/interface task requires the learner to derive or implement a Boolean, combinational or sequential digital interface using prior CPE-101 outcomes that EEE-202 does not teach. | Remove CPE-101 as a hard gate; teach the required interface concepts within EEE-202. |
+| \`MTH-202 → MTH-301\` (Option B only) | Before teaching the relevant method, MTH-301 has an entry-unit assessment that requires the learner to use linear-algebra outcomes from MTH-202 (for example, eigenstructure or matrix representations) without teaching or reviewing those methods in MTH-301. | Remove MTH-202 as a prerequisite and restore \`MTH-103\` as the prerequisite; teach the narrower matrix methods needed for state-space work inside MTH-301. |
+| \`MTH-202 → PHY-202\` (Option B only) | A required PHY-202 entry assessment uses vector-space, inner-product or eigenvalue methods from MTH-202 before PHY-202 teaches or refreshes those methods. | Remove MTH-202 as a prerequisite; teach the required quantum-state linear algebra inside PHY-202. |
+| \`MTH-203 → PHY-202\` (Option B only) | A required PHY-202 entry assessment uses probability/statistical methods at the level of MTH-203 before PHY-202 teaches or refreshes them. | Remove MTH-203 as a prerequisite; place it as recommended preparation if it still improves study. |
+
+A topic's appearance in a course is not, by itself, sufficient for a hard prerequisite. The target course must depend on prior mastery before it teaches the topic, and that dependence must be visible in an entry outcome or assessment.
+
+### 7.6 What-if DAG validation of the proposed correction set
+
+A what-if cycle check was run on the **current 68-edge graph** after the applied PC-02 and MTH-302 changes. The test exhaustively enumerated the alternative branches below. Corequisites are recorded separately and are not treated as prerequisite arrows.
+
+- **Option A (MIT alignment):** the three PC-01 relationship changes described above are applied.
+- **Option B (independent courses):** the existing MTH-202, MTH-301 and PHY-202 relationships remain subject to the three observable tests in PC-05.
+- Each relevant conditional PC-05 edge is enumerated as either retained (criterion met) or removed (criterion not met).
+- CPE-402 is tested both without CPE-301 and with CPE-301 as an additional prerequisite under the FPGA assessment condition.
+- PC-02 remains applied in all branches.
+
+**Results:**
+
+| Scenario family | Conditional edges varied | Variants tested | Prerequisite-edge count across variants | Cycles |
+|---|---:|---:|---:|---:|
+| Option A — MIT alignment | 3 | 16 | 64–68 | 0 |
+| Option B — independent courses | 6 | 128 | 62–69 | 0 |
+| **Total** | — | **144** | **62–69** | **0** |
+
+All 144 variants processed all 45 course nodes in a topological sort. **Every tested correction combination remains a DAG.** Therefore the proposed changes do not introduce a prerequisite cycle under either PC-01 option or any combination of the checkable PC-04/PC-05 conditions.
+
+This is a structural what-if result, not approval of any conditional edge. After the programme owner resolves PC-01 and the course specifications establish which observable criteria are met, regenerate and revalidate the exact final graph before Prompt 9.
 
 ---
 
@@ -536,6 +588,8 @@ All sources below are MIT-owned official pages. The OCW syllabi are identified b
 
 ## 9. Approval gate
 
-Prompt 8 has produced this draft graph and validation report. The Prompt 7 catalogue remains unchanged and remains **Draft — awaiting programme-owner approval**.
+Prompt 8 has produced this revised draft graph and validation report. PC-02 and the MTH-302 part of PC-03 have been applied to the Prompt 7 draft; no other conditional change has been applied. The catalogue remains **Draft — awaiting programme-owner approval**. This report also remains **Draft — awaiting programme-owner approval**.
 
-Review the proposed corrections in §7 and the six-check report in §6.6. No correction has been applied. Do not proceed to Prompt 9, degree-plan construction, or course specification generation until this document and the catalogue have been explicitly approved.
+The immediate unresolved programme-owner decision is whether MTH-202, MTH-301 and PHY-202 should explicitly adopt MIT 18.06, 18.03 and 8.04 as reference offerings (PC-01 Option A), or remain independently designed programme courses (Option B). The exact current MIT offering must be specified if Option A is selected.
+
+After that decision, resolve the observable PC-03, PC-04 and PC-05 criteria, apply only the accepted catalogue changes, and re-run the graph validation against the resulting exact catalogue revision. Do not proceed to Prompt 9, degree-plan construction or course specification generation until the catalogue and this graph have both been explicitly approved.
