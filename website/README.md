@@ -22,6 +22,7 @@ python scripts/check_rendering.py
 python scripts/prepare_site.py --mode preview
 zensical build --clean
 python scripts/verify_outputs.py preview
+python scripts/check_site_qa.py
 ~~~
 
 See `validation/pre-deployment-gates.md` for the recorded Phase 1 and Phase 2 results.

@@ -62,8 +62,29 @@ Nine positive and negative tests passed:
 - `scripts/verify_outputs.py preview` confirmed all three manifest destinations produced non-empty HTML.
 - `prepare_site.py --mode release` still fails closed while `release_enabled` is false.
 
+## Phase 5 — pre-deployment QA
+
+**Command and result.**
+
+```
+python scripts/check_site_qa.py
+```
+
+Result: **PASS** for the four generated pages (overview, About, edition and 404).
+
+Static checks performed:
+
+- every internal `href` and `src` resolves, including the project base path used by the 404 page;
+- every page has a non-empty title;
+- `search.json` and `404.html` exist;
+- no page contains the recorded sensitive markers (budget, learner-specific institutions, personal reading or tracker references);
+- the academic-framework edition carries its canonical-source link;
+- the overview and About pages carry the independence and non-accreditation statement.
+
+**Manual checks not performed.** Mobile layout, colour contrast, keyboard navigation and in-browser MathJax typesetting were not inspected: no browser is available in this environment. They remain required before release and are not covered by the PASS above.
+
 ## Not covered
 
 - Publication review of `website/editions/academic-framework.md` (programme-owner decision).
-- Pre-deployment link, mobile-layout and accessibility QA for a released site.
+- The manual visual and accessibility checks listed above.
 - The Pages deployment workflow and rollback; they remain unauthorised.

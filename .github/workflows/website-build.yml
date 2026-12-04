@@ -52,3 +52,6 @@ jobs:
 
       - name: Verify generated pages
         run: python scripts/verify_outputs.py preview
+
+      - name: Run pre-deployment QA
+        run: python scripts/check_site_qa.py
