@@ -303,45 +303,91 @@ The outline is deliberately structural. It fixes the shape and authority of the 
 
 ## 11. Document hierarchy and authority
 
-**Purpose:** Make authority explicit so that conflicts are resolved by rule rather than by whoever wrote last.
+**Purpose:** Make authority explicit so that conflicts are resolved by scope and ownership, not by document position, edit date or whoever wrote last.
 
-**Required content**
+### 11.1 Two distinct kinds of precedence
 
-11.1 **Two authority axes.** *What to build and in what order* is governed by `programme/prompt-latest.md` and `programme/prompt-recent.md`. *What the content must satisfy* is governed by `sources/clarification.md`, then `sources/programme-brief.md`, then `sources/prompts-history.md`, then `sources/originality-rule.md`, then verified primary sources. The prompts outrank every other file; intake answers outrank earlier answers.
+The repository has two different kinds of source precedence. They must not be collapsed into one ranking.
 
-11.2 **Hierarchy of programme documents.** Record the order below, with each document's scope and status. A document may add to a higher document only where the higher document explicitly delegates, and may never contradict it.
+**Commissioning instructions — what work is being done.** `programme/prompt-latest.md` and `programme/prompt-recent.md` govern the task, scope, deliverables, order of work and approval gates for the work they commission. They do not, merely by being prompts, amend approved academic policy. A prompt may explicitly commission a policy amendment; that amendment takes effect only when the document that owns the policy is revised and receives the approval required for that document.
 
-| Rank | Document | Governs | Status |
-|---|---|---|---|
-| 1 | `programme/prompt-latest.md`, `programme/prompt-recent.md` | Task, scope, order, quality bar | Governing instructions |
-| 2 | `sources/*` | Content constraints and recorded facts | Intake records |
-| 3 | **`governance/00-curriculum-bible.md`** (this document) | Programme structure, delegation and authority map | **Draft outline** |
-| 4 | `governance/00-academic-framework.md` | Academic identity, capabilities, domains, stages, principles | **Approved** |
-| 5 | `governance/01-curriculum-architecture.md` | Course identity, levels, credits, classification, lifecycle | **Approved** |
-| 6 | `governance/02-course-generation-standard.md` | Mandatory course construction, assessment, depth, QA | **Approved** |
-| 7 | `templates/*` | Required output structures | **Approved** |
-| 8 | `programme/02-streams.md` | Stream ownership, outcomes, evidence, review | **Approved** |
-| 9 | `degree/knowledge-architecture.md` | Knowledge areas, subtopics and dependencies | **Approved** |
-| 10 | `degree/course-catalogue.md` | Named courses and coverage | **Approved 2026-12-04** |
-| 11 | `degree/prerequisite-graph.md` | Course dependency validation | **Approved 2026-12-04** |
-| 12 | Degree plan, course specifications, materials | Allocation, specification, delivery | **Not yet created; Prompt 9 unblocked 2026-12-04** |
-| 13 | `programme/00-bible.md`, `programme/01-first-month.md` | Learner's personal operating plan | Drafts under audit; outputs, never sources |
+**Learner constraints and source records — what the programme must accommodate.** For learner-specific facts and constraints, use `sources/clarification.md`, then `sources/programme-brief.md`, then `sources/prompts-history.md`, then `sources/originality-rule.md`. Use verified primary sources for external factual claims and published external requirements. A later, explicit programme-owner decision resolves an earlier intake ambiguity only for the question that decision addresses. These records constrain programme design; they do not replace the approved academic-governance documents.
 
-11.3 **Scope split between the Bible and the framework.** The Bible governs **structure, delegation and process** — which document decides what, in what order work proceeds, and what must exist. The approved academic framework governs **academic content** — identity, capabilities, domains, stages and principles. The framework's statement that it is "the top of the document hierarchy" remains true for academic content. Where this Bible summarises framework content, the framework is authoritative and the Bible is corrected to match.
+### 11.2 Scoped authority of programme documents
 
-11.4 **Conflict resolution.** Apply the following in order: (a) the prompts decide what is being built; (b) intake records decide content constraints; (c) for academic content, the approved framework and architecture prevail over this Bible and over any draft; (d) for document structure and authority, this Bible prevails; (e) a draft never overrides an approved document; (f) where two approved documents conflict, work stops and the programme owner decides, and the decision is recorded.
+The programme documents do not form one simple total ranking. Each approved document owns a defined subject area. A specialised document governs the detail explicitly delegated to it, while remaining within the boundaries set by its higher-level governing documents.
 
-11.5 **Sources versus outputs.** `programme/00-bible.md`, `programme/01-first-month.md`, `programme/tracker.csv` and everything under `archive/` are outputs or history. They are never cited as authority for a programme decision.
+| Document | Authority it owns | Boundary and dependency |
+|---|---|---|
+| `governance/00-academic-framework.md` | **Highest academic authority.** Programme identity, graduate capabilities, academic domains, four-stage progression and the five governing principles. | No subordinate programme document may contradict or amend these matters. A change to them must be made and approved in this framework first. |
+| `governance/01-curriculum-architecture.md` | Course identity and representation, course codes, academic levels, classifications, credit and workload conventions, relationship types, laboratory/project expectations, and course lifecycle and versioning. | Must conform to the academic framework. It governs course-architecture detail within that boundary. |
+| `governance/02-course-generation-standard.md` | The course-generation workflow, course and unit specification requirements, Scholar structure, content depth, instruction, assessment, generation rules and quality audits. | Must conform to the academic framework and curriculum architecture. It governs how courses are specified and generated, not what the programme's graduate capabilities are. |
+| `programme/02-streams.md` | The ownership, progression, outcomes, evidence and review rules for CE, Q, CP and LANG. | Must conform to the academic framework. Course identity and metadata remain governed by the curriculum architecture. |
+| `templates/*` | The required document structures for courses, units, laboratories, projects and assessments. | Implement the approved generation standard and curriculum architecture; a template cannot weaken either. |
+| `degree/knowledge-architecture.md` | The programme's knowledge areas, subtopics and knowledge-dependency relationships. | Must cover the academic framework's domains and capabilities. It does not independently change graduate capabilities or course relationships. |
+| `degree/course-catalogue.md` | The named courses, their approved scope, course metadata, stream affiliation, capability mapping and course-level relationship declarations. | Must conform to the framework, architecture, generation standard, streams and knowledge architecture. It is authoritative for the actual course records it contains. |
+| `degree/prerequisite-graph.md` | The validated graph derived from the catalogue's course relationships, including graph integrity and dependency checks. | It validates and represents the catalogue; it does not independently amend course records. A changed course relationship must be corrected in the catalogue first, then the graph regenerated and revalidated. |
+| `governance/00-curriculum-bible.md` (this document) | The programme-wide structural map, delegation of subject ownership, cross-document relationships and revision procedure. | It integrates and explains the governing documents. It does not outrank them or independently change the academic, course-architecture, generation, stream or assessment rules they own. |
+| Future degree plans, course specifications and learning materials | Course allocation, detailed course definitions, delivery and learner-facing instruction within their assigned scope. | Must conform to all applicable approved governing documents, templates, catalogue records and prerequisite relationships. They cannot silently change those sources. |
+| `programme/00-bible.md`, `programme/01-first-month.md`, `programme/tracker.csv` | The learner's personal operating plan, schedule and progress record. | Operational outputs only. They do not establish or amend academic policy, course content or prerequisite relationships. |
+| `website/publication-policy.md` and the publication manifest | Website eligibility, public-edition review and release controls. | Govern publication only. Publication approval is separate from academic approval and does not change academic authority. |
 
-11.6 **Amendment of this Bible.** Amendments follow the same gate as any governing document: proposed in writing, checked against the framework and architecture, reviewed for contradiction, and approved by the programme owner. A change that alters academic content must amend the framework first, then this Bible, then dependent documents, in that order.
+Where several documents apply, read them together by scope: the higher-level document establishes the governing boundary; the specialised document supplies the detail delegated to it. For example, the framework owns the capability, the course-generation standard specifies how a course must express and assess its outcomes, the template supplies the required structure, and the catalogue identifies the courses assigned to that capability.
 
-11.7 **Status register.** The Bible must carry a current, honest status register showing which documents are approved, which are drafts, and which do not yet exist. It may not describe a draft as approved, and it may not imply that the programme is accredited.
+### 11.3 Authority and limits of this Bible
 
-**Authoritative references:** `README.md` "Precedence", "Order of work", "Status"; `governance/00-academic-framework.md` header; `governance/01-curriculum-architecture.md` header; `website/publication-policy.md`.
+Once the programme owner approves an exact revision, this Bible governs its assigned integrative role: the programme's document structure, delegation map, cross-document relationships and revision procedure. It may clarify how documents interact where the approved governing documents leave the process open, provided that clarification does not contradict or weaken an approved rule.
 
-**Boundary:** This section does not amend the approved framework or architecture. It records their authority and resolves document-level conflicts only.
+This Bible is **not** a new highest-level academic authority. The approved academic framework remains the top of the academic hierarchy, exactly as its own status statement provides. The curriculum architecture, course-generation standard, stream architecture, knowledge architecture, catalogue and prerequisite graph remain authoritative within their respective scopes.
 
----
+The Bible may summarise an owner document for orientation, but the owner document controls if the summary differs. The Bible must then be corrected. It may not add, remove or reinterpret a capability, domain, stage, course rule, assessment requirement, stream rule or prerequisite by presenting that change as an umbrella rule.
+
+### 11.4 Conflict-resolution procedure
+
+When two statements appear to conflict:
+
+1. **Identify the subject.** Determine whether the issue concerns the commissioned task, a learner constraint, academic policy, course architecture, course generation, stream management, a knowledge relationship, a course record, a degree-plan allocation, an operational study plan or publication.
+2. **Apply the relevant commissioning instruction to the work only.** The current prompt controls what is being requested and in what order. If fulfilling it would require changing approved policy, the owning policy document must be amended through its approval process; the prompt does not silently override that document.
+3. **Check the applicable source constraint.** Use the source precedence in §11.1 for learner-specific facts. Verify external factual claims and external course requirements against the relevant primary source.
+4. **Apply the document that owns the subject.** The academic framework controls academic identity, capabilities, domains, stages and principles. The other governing documents control only their delegated scopes and must remain consistent with the framework and their stated dependencies.
+5. **Prefer neither recency nor file position.** A later edit, a lower-level output or a higher row in a repository listing does not acquire authority merely by being newer or appearing first.
+6. **Stop on an unresolved conflict between approved owners.** If two approved documents genuinely conflict after their scopes and dependencies have been applied, do not choose one, blend them or edit around the conflict. Record the conflict and obtain an explicit programme-owner decision. Amend the relevant owner document or documents, then revise affected dependants.
+7. **Keep drafts and outputs subordinate.** A draft, generated course, schedule, tracker, archived conversation or unapproved summary never overrides an approved governing document.
+
+External sources establish facts about external offerings, standards or requirements. They do not silently create or amend this programme's internal academic policy.
+
+### 11.5 Sources versus outputs
+
+`programme/00-bible.md`, `programme/01-first-month.md`, `programme/tracker.csv` and everything under `archive/` are outputs or history. They are never cited as authority for an academic or programme-governance decision. They may be inspected to identify defects in an output, but their contents do not become source requirements merely because they appear in an existing draft.
+
+### 11.6 Revision authority and dependency order
+
+A rule must be changed in the document that owns it. Do not use this Bible, a course specification, the catalogue, a schedule or a prompt response as a side channel to change a rule owned elsewhere.
+
+| Subject of proposed change | Amend and approve first | Then review or regenerate |
+|---|---|---|
+| Programme identity, graduate capabilities, academic domains, stages or governing principles | `governance/00-academic-framework.md` | Every affected governing and dependent document, including the curriculum architecture, generation standard, streams, knowledge architecture, catalogue, prerequisite graph, degree plan, course specifications and this Bible. |
+| Course codes, course-record fields, levels, requirement classifications, credit/workload conventions, relationship definitions, lifecycle or versioning | `governance/01-curriculum-architecture.md` | The generation standard and templates where affected; then affected catalogue records, prerequisite graph, degree plan and course specifications. |
+| Course-generation workflow, course/unit structure, content-depth rules, teaching requirements, assessment rules or course QA | `governance/02-course-generation-standard.md` | Affected templates and course specifications; repeat any required audits. Revisit catalogue or graph records only if the approved change affects their fields, scope or relationships. |
+| Stream ownership, priority, outcomes, progression, evidence or review | `programme/02-streams.md` | Affected catalogue affiliations and mappings, knowledge/capability coverage records and operational plans. |
+| Knowledge areas, subtopics or knowledge-dependency relationships | `degree/knowledge-architecture.md` | Affected course mappings in the catalogue and any dependent curriculum analyses; update and revalidate course prerequisites only where the approved knowledge change exposes a genuine course-dependency change. |
+| Named course, course scope, course metadata, capability mapping or course prerequisite/corequisite/recommended-preparation declaration | `degree/course-catalogue.md` | Regenerate `degree/prerequisite-graph.md` from the exact revised catalogue; rerun the applicable graph and coverage checks; then revise affected degree-plan and course-specification records. |
+| A graph representation or validation defect where the catalogue's course records are already correct | `degree/prerequisite-graph.md` | Regenerate from the exact current catalogue revision and repeat the affected validation checks. Do not change catalogue relationships merely to make a graph rendering pass. |
+| This Bible's document map, delegation description or cross-document revision procedure | `governance/00-curriculum-bible.md` | Recheck every cited owner document and dependant affected by the change; obtain programme-owner approval of the exact Bible revision. |
+| Personal schedule, daily queue, study rhythm or progress-record presentation | The relevant `programme/` operational output | Review affected schedules and tracker entries. Do not use an operational edit to change academic policy or course requirements. |
+| Website eligibility or public release | `website/publication-policy.md` and the publication manifest | Review the exact public edition and release controls separately. This does not alter academic approval. |
+
+For every substantive change, record the owning document, the exact revision being changed, the reason, the affected dependants, the order in which they must be updated, and the required approvals. Preserve earlier approval and revision records. A dependent document must not be described as current or approved against a changed source until it has been reviewed and, where required, regenerated and reapproved under its own governing rules.
+
+If this Bible merely summarises a changed owner document, update the owner document first and then correct the summary. If a proposed rule falls outside the Bible's assigned integrative scope, amend the appropriate owner document instead of adding the rule here. Approval of this Bible does not approve any other document or waive the approval gates of dependent documents.
+
+### 11.7 Status register
+
+The Bible must carry a current, honest status register showing which documents are approved, which are drafts, and which do not yet exist. It may not describe a draft as approved, and it may not imply that the programme is accredited.
+
+**Authoritative references:** `governance/00-academic-framework.md` status and §§1–7; `governance/01-curriculum-architecture.md`; `governance/02-course-generation-standard.md`; `programme/02-streams.md`; `README.md` "Precedence", "Order of work" and "Status"; `website/publication-policy.md`.
+
+**Boundary:** This section defines document authority and revision procedure only. It does not amend the approved framework, architecture, generation standard or any other owner document.
 
 ## 12. Approval gate and drafting plan
 
@@ -353,7 +399,7 @@ The outline is deliberately structural. It fixes the shape and authority of the 
 
 12.2 **Consistency checks before approval.** The full Bible must pass: capability coverage (all thirteen), domain coverage (all eight), stage coverage (all four), stream coverage (all four), assessment-form coverage, practical-evidence coverage, and a document-authority check in which every citation resolves and no approved document is contradicted.
 
-12.3 **Open items for the programme owner.** Approval of this outline; confirmation of the Bible's rank relative to the approved framework; confirmation that the Prompt 7 catalogue and Prompt 8 graph are recorded as approved on 2026-12-04 and that Prompt 9 proceeds under those approvals; and a decision on whether the Bible is published on the website (publication is separately reviewed and currently withheld by default).
+12.3 **Open items for the programme owner.** Approval of this outline; confirmation that the Prompt 7 catalogue and Prompt 8 graph are recorded as approved on 2026-12-04 and that Prompt 9 proceeds under those approvals; and a decision on whether the Bible is published on the website (publication is separately reviewed and currently withheld by default).
 
 12.4 **Approval statement.** This document is an **outline only**. It is not the approved Curriculum Bible and it approves no document. The catalogue and graph were approved separately on 2026-12-04, and Prompt 9 is unblocked by that approval; this outline neither repeats that approval nor adds a condition to it. Course generation remains governed by the approved generation standard and its own gates.
 
