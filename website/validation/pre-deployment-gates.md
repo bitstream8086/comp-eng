@@ -108,7 +108,7 @@ The reviewed text had hash `8a7594597da55573946a7f63f766be8efaab0140dbbe65656085
 sha256: b1362e43cd26f06265a2707e16e95b9baf8b52210e54647df3a6f655bb782913
 ```
 
-`release_enabled` remains `false`, and production deployment remains unauthorised. The overview and About pages remain preview-only, so the site as a whole has not been reviewed for release. `website/publication-policy.md` is still a Phase 0 implementation draft.
+At the time of that edition approval, `release_enabled` was still `false`, the overview and About pages were preview-only, and `website/publication-policy.md` was still a Phase 0 implementation draft. Those points were resolved by the decisions recorded below.
 
 ## Page publication approvals — 2026-12-04
 
@@ -122,6 +122,31 @@ website/pages/about.md   5292920f3576f0ae795f7613813df8fae583de5c06c14c57299349f
 With all three entries publishable, the manifest and navigation now agree for a release build. `release_enabled` nevertheless remains `false` because site-wide release and deployment are separate decisions.
 
 The Overview page still describes the site as an early prototype. That wording was part of the approved content and was not changed; editing it would create a new revision requiring approval.
+
+## Policy approval and deployment authorisation — 2026-12-04
+
+The programme owner approved `website/publication-policy.md`, whose status is now **Approved 2026-12-04**, and separately authorised production deployment.
+
+Changes made:
+
+- `release_enabled` set to `true`;
+- `.github/workflows/pages.yml` added, restricted to pushes on `main` and manual dispatch, with `contents: read`, `pages: write` and `id-token: write`;
+- repository test, rendering, release preparation, build, output verification and QA steps run before upload;
+- the artifact is uploaded with `upload-pages-artifact` and deployed with `deploy-pages` in the `github-pages` environment.
+
+Local release verification before pushing:
+
+```
+publication-layer tests     9 PASS
+rendering fixture           PASS
+release preparation         3 pages
+output verification         PASS (3 pages)
+pre-deployment QA           PASS (4 pages)
+```
+
+The edition, About page, overview and 404 are present in the release output.
+
+A first workflow run and live URL check are required after the push. Until those are observed, the live deployment is unverified.
 
 ## Not covered
 

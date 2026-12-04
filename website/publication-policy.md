@@ -1,6 +1,6 @@
 # Website publication policy
 
-**Status:** Phase 0 implementation draft. No production release is authorised.
+**Status:** Approved 2026-12-04. This policy governs website publication and release.
 
 ## 1. Purpose
 
@@ -81,4 +81,4 @@ Remove a page from the manifest when its publication approval is withdrawn. A ge
 
 ## 8. Current scope
 
-The prototype contains two newly authored pages (an overview and an explanation of the publication model) and one sanitised public edition of the academic framework. All three hold publication approval dated 2026-12-04. Production release remains disabled, and no deployment is authorised; deployment requires a separate decision and a reviewed deployment workflow. The course catalogue and prerequisite graph hold academic approval dated 2026-12-04; that does not authorise publication.
+The prototype contains two newly authored pages (an overview and an explanation of the publication model) and one sanitised public edition of the academic framework. All three hold publication approval dated 2026-12-04. Production deployment is authorised through the Pages workflow, which runs only from `main` and deploys only entries recorded as `publish`. The course catalogue and prerequisite graph hold academic approval dated 2026-12-04; that does not authorise publication.

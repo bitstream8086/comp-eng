@@ -1,6 +1,6 @@
 schema_version: 1
 default_decision: deny
-release_enabled: false
+release_enabled: true
 
 entries:
   - source: website/pages/index.md

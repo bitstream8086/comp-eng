@@ -120,7 +120,7 @@ Publishing the catalogue or knowledge architecture does not publish the degree p
 
 ## 5. Migration phases and gates
 
-### Phase 0 — Publication policy (partly complete)
+### Phase 0 — Publication policy (complete)
 
 **Objective:** Make the publication boundary explicit and enforceable.
 
@@ -129,7 +129,7 @@ Tasks:
 2. Record a per-document publication decision for the first edition.
 3. Confirm the site's public statement of independence and non-accreditation.
 
-**Gate:** Policy approved and the first candidate edition named.
+**Gate:** Policy approved and the first candidate edition named. Both conditions were met on 2026-12-04: the policy was approved, and the academic-framework edition plus the overview and About pages were recorded in the manifest.
 
 ### Phase 1 — Technology validation (partly complete)
 
