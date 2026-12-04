@@ -3,9 +3,9 @@
 **Status:** Draft — Prompt 8; awaiting programme-owner approval.  
 **Source catalogue:** `degree/course-catalogue.md`, SHA `7cfaea8ef0f1f28c2bc993af476b870f0f009534` (read from `main`).  
 **Governing architecture:** `governance/01-curriculum-architecture.md`, SHA `be804b604a0f4f1500da6caa24f6bfc5fb82c258`.  
-**Scope:** Audit of the Prompt 7 draft, followed by the programme-owner decisions applied so far: PC-01 (keep MTH-202, MTH-301 and PHY-202 independently designed, without adopting MIT course mappings); PC-02 (remove 32 transitive edges); PC-03 (reclassify MTH-302's relationship and all five remaining corequisite declarations); and PC-04 (replace the CPE-402 integration-course gate with its foundational architecture prerequisite); and PC-05 (resolve six scope-dependent prerequisite declarations and restore the minimal foundations no longer guaranteed by removed paths). All five correction groups are now applied.
+**Scope:** Exact prerequisite-graph regeneration and six-check validation of the current Prompt 7 draft after programme-owner decisions PC-01 through PC-05. The catalogue remains unapproved; this audit does not approve it.
 
-This graph is derived from the current **Prompt 7 draft**. The accepted edits do not approve that catalogue. This document remains provisional until the remaining programme decisions are resolved and the catalogue and graph have both passed their approval gates.
+This graph is regenerated directly from the exact Prompt 7 catalogue revision identified above. PC-01 through PC-05 are applied; both catalogue and report remain drafts until their separate approval gates are passed.
 
 ---
 
@@ -104,13 +104,6 @@ flowchart LR
     HUM104["HUM-104"]
     HUM201["HUM-201"]
   end
-
-
-
-
-
-
-
 
   MTH101 --> MTH102
   MTH101 --> MTH103
@@ -271,95 +264,117 @@ A future course specification may propose reinstating a corequisite only if it s
 
 ---
 
-## 5. Edge-by-edge prerequisite audit
+## 5. Edge-by-edge prerequisite audit — regenerated from the current catalogue
 
-**Audit snapshot:** The following tables preserve the edge-by-edge assessment of the original 100-edge catalogue revision (source SHA `8383a0d66777a7966dd34253819d7ff28f134b7a`). The 32 edges marked REMOVE — REDUNDANT were subsequently removed from the catalogue under accepted PC-02. This baseline record is retained so the reason for each deletion remains auditable. The live 68-edge graph is shown in §2.
+**Source:** `degree/course-catalogue.md`, SHA `7cfaea8ef0f1f28c2bc993af476b870f0f009534`. This audit lists all 66 hard prerequisite edges in that exact catalogue revision. The Mermaid diagram in §2 was regenerated from the same extracted records; diagram and table must match the catalogue exactly.
 
-**Legend**
+**Legend:** **KEEP** means the prerequisite supplies knowledge needed by the target's stated scope. It does not mean MIT formally requires it. Recommended-preparation relationships are not hard gates and are not included here. Each rationale describes the knowledge contribution; the course specification must still show where it is taught, diagnosed or assessed.
 
-- **KEEP** — the declared prerequisite supplies relevant knowledge needed by the target course's stated scope.
-- **REMOVE — REDUNDANT** — another prerequisite path already guarantees completion of this course. This follows architecture §5.6's instruction to remove redundant prerequisites.
-- **REVIEW** — the catalogue scope does not establish that this must be a hard gate, or a likely external-course analogue suggests a different readiness structure. A review is not permission to alter the catalogue.
+### Mathematics
 
-The audit is against the programme course scopes actually recorded in the catalogue. There are no MIT course numbers in those entries, so “KEEP” does not mean MIT formally requires that prerequisite.
+| Dependent course | Prerequisite | Scope-based justification |
+|---|---|---|
+| `MTH-102` — Discrete Mathematics and Proof | `MTH-101` | **KEEP** — Algebraic notation, number structure and symbolic reasoning support formal logic, sets, counting and proof. |
+| `MTH-103` — Single-Variable Calculus and Series | `MTH-101` | **KEEP** — Algebra, functions and trigonometry are the precalculus foundation for limits, differentiation and integration. |
+| `MTH-201` — Multivariable and Vector Calculus | `MTH-103` | **KEEP** — Single-variable differentiation and integration are the direct foundation for multivariable and vector calculus. |
+| `MTH-202` — Linear Algebra and Complex Methods | `MTH-103` | **KEEP** — Completes the intended preceding mathematical sequence, including functions and series used in the course's complex and matrix-method context; no multivariable-calculus requirement is asserted. |
+| `MTH-203` — Probability and Statistics | `MTH-102` | **KEEP** — Discrete sets, counting and combinatorics support probability spaces and counting-based probability. |
+| `MTH-203` — Probability and Statistics | `MTH-103` | **KEEP** — Calculus and continuous-function fluency support continuous random variables and distribution calculations. |
+| `MTH-301` — Differential Equations and Dynamical Systems | `MTH-103` | **KEEP** — Differentiation, integration, functions and series are the mathematical foundation for ordinary differential-equation models and solutions. |
+| `MTH-302` — Numerical Methods and Scientific Computing | `MTH-202` | **KEEP** — Vector spaces and matrix operations are needed for numerical linear algebra, conditioning and scientific computation. |
+| `MTH-302` — Numerical Methods and Scientific Computing | `CSC-101` | **KEEP** — Programming foundations are required to implement, test and reproduce numerical algorithms. |
+| `MTH-303` — Mathematical Modelling and Optimisation | `MTH-201` | **KEEP** — Multivariable calculus supports constrained models, gradients and optimisation in several variables. |
+| `MTH-303` — Mathematical Modelling and Optimisation | `MTH-203` | **KEEP** — Probability and statistics support uncertainty, sensitivity and statistical model validation. |
+| `MTH-303` — Mathematical Modelling and Optimisation | `MTH-302` | **KEEP** — Numerical methods support computational optimisation and quantitative model validation. |
 
-### MTH — Mathematics
+### Physics
 
-| Target | Edge-by-edge result |
-|---|---|
-| `MTH-102` | `MTH-101 → MTH-102` — **KEEP**: establishes the algebraic and symbolic fluency expected in a first discrete-mathematics course. |
-| `MTH-103` | `MTH-101 → MTH-103` — **KEEP**: algebra, functions and trigonometry are the necessary precalculus foundation. |
-| `MTH-201` | `MTH-103 → MTH-201` — **KEEP**: single-variable calculus is the foundation for multivariable and vector calculus. |
-| `MTH-202` | `MTH-101 → MTH-202` — **REMOVE — REDUNDANT**: `MTH-103` already requires `MTH-101`; this edge was removed under PC-02. `MTH-103 → MTH-202` — **KEEP**: the present programme scope of linear algebra and complex methods does not require multivariable calculus. If the programme later chooses a particular MIT 18.06 offering as its reference, map that offering's exact formal preparation separately; the current catalogue and Spring 2010 OCW offering do not state the same requirement. |
-| `MTH-203` | `MTH-102 → MTH-203` — **KEEP**: sets, counting and logical reasoning support probability spaces and discrete probability. `MTH-103 → MTH-203` — **KEEP**: calculus supports continuous distributions and calculus-based probability/statistics. |
-| `MTH-301` | `MTH-103 → MTH-301` — **KEEP AS THE BASELINE KNOWLEDGE DEPENDENCY**: single-variable calculus is the mathematical basis for ordinary differential equations. This direct edge was removed as transitive under PC-02 because the baseline catalogue also required `MTH-202`; restore it if the MTH-202 gate is removed. `MTH-202 → MTH-301` — **REVIEW AS A PROGRAMME-ONLY GATE**: retain only if an MTH-301 entry-unit assessment requires the learner to use MTH-202 vector-space, matrix or eigenstructure outcomes before MTH-301 teaches or refreshes them. Otherwise remove this gate, restore `MTH-103` as the prerequisite, and teach the narrower matrix methods needed for state-space analysis within MTH-301. MIT 18.03 does not make 18.06 a formal prerequisite. |
-| `MTH-302` | `MTH-103 → MTH-302` — **REMOVE — REDUNDANT**: `MTH-202` already requires `MTH-103`. `MTH-202 → MTH-302` — **KEEP**: linear algebra and complex/matrix methods are central to numerical linear algebra and scientific computing. `CSC-101 → MTH-302` — **KEEP**: the course explicitly requires reproducible computational work. |
-| `MTH-303` | `MTH-201 → MTH-303` — **KEEP**: calculus-based modelling and optimisation. `MTH-203 → MTH-303` — **KEEP**: uncertainty and statistical reasoning. `MTH-302 → MTH-303` — **KEEP**: numerical methods support computational optimisation and model validation. |
+| Dependent course | Prerequisite | Scope-based justification |
+|---|---|---|
+| `PHY-101` — Mechanics and Thermal Physics | `MTH-101` | **KEEP** — Algebra, functions and trigonometry support quantitative mechanics and thermal-physics models. |
+| `PHY-201` — Electricity, Magnetism, Waves and Optics | `PHY-101` | **KEEP** — Mechanics, oscillations and introductory wave foundations prepare the learner for waves, optics and field-based physics. |
+| `PHY-201` — Electricity, Magnetism, Waves and Optics | `MTH-201` | **KEEP** — Vector calculus and multivariable methods support electric/magnetic fields and their integral relationships. |
+| `PHY-202` — Modern Physics and Quantum Foundations | `PHY-201` | **KEEP** — Electricity, magnetism, waves and optics provide the physical foundations for modern and quantum models. |
+| `PHY-301` — Solid-State and Semiconductor Physics | `PHY-202` | **KEEP** — Quantum and modern-physics foundations support band structure, carriers and semiconductor-device explanations. |
+| `PHY-401` — Quantum Device Platforms and Hardware Engineering | `EEE-302` | **KEEP** — Instrumentation, calibration, data acquisition and uncertainty support device readout and benchmarking. |
+| `PHY-401` — Quantum Device Platforms and Hardware Engineering | `EEE-401` | **KEEP** — Feedback and control systems support platform control, stabilisation and calibration. |
+| `PHY-401` — Quantum Device Platforms and Hardware Engineering | `CPE-302` | **KEEP** — Embedded systems and hardware interfaces support platform control, readout and integration. |
 
-### PHY — Physics
+### Computer science
 
-| Target | Edge-by-edge result |
-|---|---|
-| `PHY-101` | `MTH-101 → PHY-101` — **KEEP**: algebraic, functional and trigonometric fluency is necessary for introductory quantitative physics. |
-| `PHY-201` | `PHY-101 → PHY-201` — **KEEP**: prior mechanics and thermal-physics foundations. `MTH-201 → PHY-201` — **KEEP**: multivariable/vector calculus supports fields and integral theorems. |
-| `PHY-202` | `PHY-201 → PHY-202` — **KEEP**: E&M and wave foundations are relevant to modern and quantum physics. `MTH-202 → PHY-202` — **REVIEW AS A PROGRAMME-ONLY GATE**: retain only if a required PHY-202 entry assessment uses vector-space, inner-product or eigenvalue methods from MTH-202 before PHY-202 teaches or refreshes them; otherwise teach the necessary quantum-state linear algebra within PHY-202. `MTH-203 → PHY-202` — **REVIEW AS A PROGRAMME-ONLY GATE**: retain only if a required PHY-202 entry assessment depends on probability/statistical methods at MTH-203 level before PHY-202 teaches or refreshes them; otherwise make it recommended preparation or teach the necessary probability within PHY-202. Neither edge is implied by MIT 8.04's direct formal prerequisites. |
-| `PHY-301` | `PHY-101 → PHY-301` — **REMOVE — REDUNDANT**: `PHY-202` already requires `PHY-201`, which requires `PHY-101`. `PHY-202 → PHY-301` — **KEEP**: quantum and modern-physics foundations support band and semiconductor physics. `MTH-203 → PHY-301` — **REMOVE — REDUNDANT**: `PHY-202` already requires `MTH-203`. |
-| `PHY-401` | `PHY-202 → PHY-401` — **REMOVE — REDUNDANT**: `PHY-301` already requires `PHY-202`. `PHY-301 → PHY-401` — **REMOVE — REDUNDANT**: the direct `CPE-302` path already includes `EEE-202`, which requires `PHY-301`. `EEE-202 → PHY-401` — **REMOVE — REDUNDANT**: `CPE-302` already requires `EEE-202`. `EEE-301 → PHY-401` — **REMOVE — REDUNDANT**: both `EEE-302` and `EEE-401` already require `EEE-301`. `EEE-302 → PHY-401` — **KEEP**: instrumentation and measurement are directly relevant to calibration, readout and benchmarking. `EEE-401 → PHY-401` — **KEEP**: control systems are relevant to device control and calibration. `CPE-302 → PHY-401` — **KEEP**: embedded control and hardware/software interfaces support the platform-engineering scope. |
+| Dependent course | Prerequisite | Scope-based justification |
+|---|---|---|
+| `CSC-101` — Programming and Computational Thinking (C++17) | `MTH-101` | **KEEP** — Algebra, functions and numerical fluency support computational thinking and program reasoning. |
+| `CSC-201` — Data Structures and Algorithmic Foundations | `CSC-101` | **KEEP** — Programming and decomposition are needed to implement and analyse data structures and algorithms. |
+| `CSC-201` — Data Structures and Algorithmic Foundations | `MTH-102` | **KEEP** — Discrete mathematics and proof support correctness arguments, counting and complexity reasoning. |
+| `CSC-202` — Software Construction, Testing and Maintenance | `CSC-101` | **KEEP** — Programming fundamentals are required for modular construction, testing, debugging and maintenance. |
+| `CSC-301` — Advanced Algorithms and Competitive Problem Solving | `CSC-201` | **KEEP** — Advanced algorithms presuppose data structures, algorithm design and basic complexity analysis. |
+| `CSC-302` — Formal Languages, Computability and Compiler Translation | `CSC-101` | **KEEP** — Programming foundations support implementation of compiler stages and translation tools. |
+| `CSC-302` — Formal Languages, Computability and Compiler Translation | `MTH-102` | **KEEP** — Formal logic, sets, relations and proof support automata, grammars and computability. |
+| `CSC-303` — Quantum Information, Algorithms and Simulation | `CSC-201` | **KEEP** — Algorithmic and programming foundations support quantum-algorithm implementation and simulation. |
+| `CSC-303` — Quantum Information, Algorithms and Simulation | `PHY-202` | **KEEP** — Quantum physical models, states and measurement foundations are central to quantum information and simulation. |
 
-### CSC — Computer science
+### Electrical and electronic engineering
 
-| Target | Edge-by-edge result |
-|---|---|
-| `CSC-101` | `MTH-101 → CSC-101` — **KEEP**: algebra and functions support numerical representation and program reasoning. |
-| `CSC-201` | `CSC-101 → CSC-201` — **KEEP**: programming competence is required to implement data structures and algorithms. `MTH-102 → CSC-201` — **KEEP**: discrete structures and proof support complexity and correctness reasoning. |
-| `CSC-202` | `CSC-101 → CSC-202` — **KEEP**: software construction and testing build on programming fundamentals. |
-| `CSC-301` | `CSC-201 → CSC-301` — **KEEP**: advanced algorithms build on data structures and algorithmic foundations. `MTH-102 → CSC-301` — **REMOVE — REDUNDANT**: `CSC-201` already requires `MTH-102`. |
-| `CSC-302` | `CSC-101 → CSC-302` — **REMOVE — REDUNDANT**: `CPE-201` has a prerequisite path through `CPE-101` and `CSC-101`. `MTH-102 → CSC-302` — **REMOVE — REDUNDANT**: the `CPE-201` path includes `CPE-101`, which requires `MTH-102`. `CPE-201 → CSC-302` — **REVIEW**: processor and ISA knowledge is useful for a machine-code backend, but formal languages, automata and computability do not inherently require a prior architecture course. Keep it as a hard gate only if machine-specific translation is a substantial assessed part of the course; otherwise teach an abstract target machine or make architecture recommended preparation. |
-| `CSC-303` | `CSC-201 → CSC-303` — **KEEP**: data structures, algorithms and programming support quantum algorithm implementation and simulation. `MTH-202 → CSC-303` — **REMOVE — REDUNDANT**: `PHY-202` already requires `MTH-202`. `MTH-203 → CSC-303` — **REMOVE — REDUNDANT**: `PHY-202` already requires `MTH-203`. `PHY-202 → CSC-303` — **KEEP**: quantum physical and mathematical foundations are central to quantum information and simulation. |
+| Dependent course | Prerequisite | Scope-based justification |
+|---|---|---|
+| `EEE-201` — Circuit Theory and Analysis | `PHY-201` | **KEEP** — Electric and magnetic fields and electromagnetic foundations support circuit behaviour and network models. |
+| `EEE-201` — Circuit Theory and Analysis | `MTH-202` | **KEEP** — Complex arithmetic and matrix methods support phasors and quantitative circuit/network analysis. |
+| `EEE-202` — Electronic Devices and Circuits | `EEE-201` | **KEEP** — Circuit laws and network analysis are the foundation for electronic devices and circuit applications. |
+| `EEE-202` — Electronic Devices and Circuits | `PHY-301` | **KEEP** — Semiconductor physics supports physical explanations of diodes, BJTs, MOSFETs and device behaviour. |
+| `EEE-301` — Signals and Systems | `EEE-201` | **KEEP** — Circuit models and network analysis support continuous/discrete signal and system analysis. |
+| `EEE-301` — Signals and Systems | `MTH-203` | **KEEP** — Probability supports stochastic signals, noise and statistical signal interpretation. |
+| `EEE-301` — Signals and Systems | `MTH-301` | **KEEP** — Differential equations and dynamical-system methods support continuous-time systems and their response. |
+| `EEE-302` — Instrumentation, Measurement and Experimental Analysis | `EEE-301` | **KEEP** — Signal and system concepts support instrumentation, sensing and measured-response analysis. |
+| `EEE-401` — Control Systems | `EEE-301` | **KEEP** — Signals, systems and dynamic models are the foundation for feedback and control analysis. |
 
-### EEE — Electrical and electronic engineering
+### Computer engineering
 
-| Target | Edge-by-edge result |
-|---|---|
-| `EEE-201` | `PHY-201 → EEE-201` — **KEEP**: electric and magnetic fields provide physical context for circuit theory. `MTH-103 → EEE-201` — **REMOVE — REDUNDANT**: `PHY-201` already requires `MTH-201`, which requires `MTH-103`. `MTH-202 → EEE-201` — **KEEP**: complex arithmetic and matrix methods support circuit analysis. |
-| `EEE-202` | `EEE-201 → EEE-202` — **KEEP**: electronic circuits build on circuit laws and network analysis. `PHY-301 → EEE-202` — **KEEP**: semiconductor physics supports device-level explanation of diodes and transistors. `CPE-101 → EEE-202` — **KEEP, SUBJECT TO SCOPE**: digital logic is useful for the stated logic-interface content; the course specification should identify the interface outcomes that require it. |
-| `EEE-301` | `EEE-201 → EEE-301` — **KEEP**: signals and systems build on circuit and system models. `MTH-202 → EEE-301` — **REMOVE — REDUNDANT**: `EEE-201` already requires `MTH-202`. `MTH-203 → EEE-301` — **KEEP**: probability supports stochastic signals and noise. `MTH-301 → EEE-301` — **KEEP**: differential equations support continuous-time systems, dynamics and transform methods. |
-| `EEE-302` | `EEE-201 → EEE-302` — **REMOVE — REDUNDANT**: `EEE-301` already requires `EEE-201`. `EEE-301 → EEE-302` — **KEEP**: measurement and instrumentation build on signal and system concepts. `MTH-203 → EEE-302` — **REMOVE — REDUNDANT**: `EEE-301` already requires `MTH-203`. |
-| `EEE-401` | `EEE-301 → EEE-401` — **KEEP**: control systems build on signals and systems. `MTH-301 → EEE-401` — **REMOVE — REDUNDANT**: `EEE-301` already requires `MTH-301`. `MTH-202 → EEE-401` — **REMOVE — REDUNDANT**: `EEE-301` already requires `MTH-202`. |
+| Dependent course | Prerequisite | Scope-based justification |
+|---|---|---|
+| `CPE-101` — Digital Logic and Digital Systems | `CSC-101` | **KEEP** — Binary/numeric representation and computational representation support digital-system design and verification. |
+| `CPE-101` — Digital Logic and Digital Systems | `MTH-102` | **KEEP** — Logic, sets and discrete reasoning support Boolean algebra and formal digital-system reasoning. |
+| `CPE-201` — Computer Organisation and Architecture | `CPE-101` | **KEEP** — Combinational/sequential logic, registers and state machines support processor datapath and control architecture. |
+| `CPE-301` — Hardware Description, Verification and FPGA Design | `CPE-101` | **KEEP** — Digital logic and sequential-system design are the foundation for synthesizable Verilog and FPGA implementation. |
+| `CPE-301` — Hardware Description, Verification and FPGA Design | `CSC-202` | **KEEP** — Software construction, testing and debugging practices support testbenches and reproducible hardware verification. |
+| `CPE-302` — Embedded Systems | `SYS-201` | **KEEP** — Systems programming and machine interfaces support microcontroller firmware and hardware-facing software. |
+| `CPE-302` — Embedded Systems | `EEE-202` | **KEEP** — Electronic devices, circuits and safe low-voltage interfaces support embedded hardware peripherals. |
+| `CPE-401` — Hardware/Software Co-Design and Integration | `CPE-301` | **KEEP** — HDL, synthesis and verification knowledge is needed to integrate custom digital hardware. |
+| `CPE-401` — Hardware/Software Co-Design and Integration | `CPE-302` | **KEEP** — Embedded software, peripherals and hardware debugging are needed for hardware/software integration. |
+| `CPE-401` — Hardware/Software Co-Design and Integration | `SYS-301` | **KEEP** — Operating systems, concurrency and system behaviour support integrated software/hardware design. |
+| `CPE-401` — Hardware/Software Co-Design and Integration | `DES-302` | **KEEP** — Engineering trade-offs, risk and project execution support a substantial integrated design. |
+| `CPE-402` — Advanced Computer Architecture | `CPE-201` | **KEEP** — Computer organisation, ISA/datapath, memory hierarchy and processor execution are the foundation for advanced microarchitecture. |
 
-### CPE — Computer engineering
+### Systems
 
-| Target | Edge-by-edge result |
-|---|---|
-| `CPE-101` | `CSC-101 → CPE-101` — **KEEP**: programming and number representation support digital design and verification. `MTH-102 → CPE-101` — **KEEP**: Boolean logic and discrete reasoning support digital systems. |
-| `CPE-201` | `CPE-101 → CPE-201` — **KEEP**: computer organisation builds on digital logic and sequential systems. |
-| `CPE-301` | `CPE-101 → CPE-301` — **REMOVE — REDUNDANT**: `CPE-201` already requires `CPE-101`. `CPE-201 → CPE-301` — **REVIEW**: the declared scope is HDL, verification and FPGA implementation; it does not explicitly say that computer-architecture knowledge is required. Retain this edge only if the assessed FPGA work includes processor/datapath implementation. `CSC-202 → CPE-301` — **KEEP**: software construction and testing practice support testbenches and reproducible design verification. |
-| `CPE-302` | `CPE-201 → CPE-302` — **REMOVE — REDUNDANT**: `SYS-201` already requires `CPE-201`. `SYS-201 → CPE-302` — **KEEP**: systems programming and machine interfaces support firmware and hardware-facing software. `EEE-202 → CPE-302` — **KEEP**: electronic-device and circuit knowledge supports peripheral interfaces and low-voltage hardware. |
-| `CPE-401` | `CPE-301 → CPE-401` — **KEEP**: hardware-description and verification knowledge is needed for co-design. `CPE-302 → CPE-401` — **KEEP**: embedded-system knowledge is needed for hardware/software integration. `SYS-301 → CPE-401` — **KEEP**: operating systems and concurrency support system-level integration. `DES-301 → CPE-401` — **REMOVE — REDUNDANT**: `DES-302` already requires `DES-301`. `DES-302 → CPE-401` — **KEEP**: trade-offs, risk and project execution support integrated engineering design. `EEE-302 → CPE-401` — **REMOVE — REDUNDANT**: `DES-302` requires `DES-301`, which already requires `EEE-302`. |
-| `CPE-402` | `CPE-201 → CPE-402` — **REMOVE — REDUNDANT**: `CPE-401` inherits `CPE-201` through its `CPE-301` / `CPE-302` dependency paths. `CPE-401 → CPE-402` — **REVIEW / PROPOSE REMOVE**: advanced architecture does not obviously require a prior hardware/software co-design integration course. The current scope emphasises microarchitecture, memory hierarchy, parallel execution and performance modelling. `CPE-201` is the clear foundation; `CPE-301` may be useful or required only if the course includes an RTL/FPGA implementation component. |
+| Dependent course | Prerequisite | Scope-based justification |
+|---|---|---|
+| `SYS-201` — Systems Programming and the Machine Interface | `CPE-201` | **KEEP** — Instruction sets, registers, memory and processor execution underpin the machine interface. |
+| `SYS-301` — Operating Systems and Concurrency | `SYS-201` | **KEEP** — Systems programming and machine interfaces are needed to study OS mechanisms and resource control. |
+| `SYS-301` — Operating Systems and Concurrency | `CSC-202` | **KEEP** — Software construction and testing practices support implementation and verification of OS mechanisms. |
+| `SYS-302` — Computer Networks and Protocols | `SYS-201` | **KEEP** — Machine interfaces and systems programming support low-level network software and protocol implementation. |
+| `SYS-401` — Performance, Reliability and Secure Systems | `SYS-301` | **KEEP** — Operating-system mechanisms and concurrency support performance, reliability and security analysis. |
+| `SYS-401` — Performance, Reliability and Secure Systems | `SYS-302` | **KEEP** — Network protocols and stack behaviour support network-security and distributed reliability analysis. |
+| `SYS-401` — Performance, Reliability and Secure Systems | `EEE-302` | **KEEP** — Instrumentation and measurement support performance profiling and evidence-based system evaluation. |
+| `SYS-402` — Distributed Systems and Cloud Architecture | `SYS-401` | **KEEP** — Performance, reliability and security foundations support distributed-service architecture and evaluation. |
 
-### SYS — Systems
+### Engineering design
 
-| Target | Edge-by-edge result |
-|---|---|
-| `SYS-201` | `CSC-101 → SYS-201` — **REMOVE — REDUNDANT**: `CPE-201` inherits `CSC-101` through `CPE-101`. `CPE-201 → SYS-201` — **KEEP**: machine organisation and architecture are central to the machine interface. |
-| `SYS-301` | `SYS-201 → SYS-301` — **KEEP**: operating systems build on machine-interface and systems-programming concepts. `CSC-202 → SYS-301` — **KEEP**: software construction, testing and maintenance support systems implementation. `MTH-102 → SYS-301` — **REMOVE — REDUNDANT**: `SYS-201` inherits `MTH-102` through `CPE-201` and `CPE-101`. |
-| `SYS-302` | `SYS-201 → SYS-302` — **KEEP**: network software and protocol implementation build on systems programming. `MTH-102 → SYS-302` — **REMOVE — REDUNDANT**: the `SYS-201` prerequisite path already includes `MTH-102`. |
-| `SYS-401` | `SYS-301 → SYS-401` — **KEEP**: performance and secure-system analysis require operating-system knowledge. `SYS-302 → SYS-401` — **KEEP**: network and protocol knowledge is required for system-level security and reliability analysis. `EEE-302 → SYS-401` — **KEEP**: measurement and instrumentation support profiling and performance evidence. `MTH-203 → SYS-401` — **REMOVE — REDUNDANT**: `EEE-302` inherits `MTH-203` through `EEE-301`. `CSC-202 → SYS-401` — **REMOVE — REDUNDANT**: `SYS-301` already requires `CSC-202`. |
-| `SYS-402` | `SYS-401 → SYS-402` — **KEEP**: distributed architecture builds on systems performance, reliability and security. |
+| Dependent course | Prerequisite | Scope-based justification |
+|---|---|---|
+| `DES-301` — Build, Test, Verification and Validation | `DES-101` | **KEEP** — Requirements, specification and acceptance criteria are necessary to plan and verify implementation. |
+| `DES-301` — Build, Test, Verification and Validation | `CSC-202` | **KEEP** — Software construction and testing practices support repeatable build, test and verification work. |
+| `DES-301` — Build, Test, Verification and Validation | `EEE-302` | **KEEP** — Measurement, calibration and uncertainty support experimental verification and validation evidence. |
+| `DES-302` — Engineering Trade-offs, Risk, Project Execution and Documentation | `DES-301` | **KEEP** — Trade-off and project execution work builds on requirements-led implementation, test and verification evidence. |
+| `DES-401` — Engineering Capstone: Integrated Design and Investigation | `CPE-401` | **KEEP** — Prior hardware/software co-design is needed before a substantial integrated capstone project. |
+| `DES-401` — Engineering Capstone: Integrated Design and Investigation | `HUM-201` | **KEEP** — Engineering ethics and professional responsibility inform project choices and the independent investigation. |
+| `DES-401` — Engineering Capstone: Integrated Design and Investigation | `SYS-401` | **KEEP** — Systems performance, reliability and security knowledge supports capstone analysis and technical defence. |
 
-### DES and HUM — Design and humanities
+### Humanities
 
-| Target | Edge-by-edge result |
-|---|---|
-| `DES-301` | `DES-101 → DES-301` — **KEEP**: build/test/verification work needs requirements and specification. `CSC-202 → DES-301` — **KEEP**: software construction supports reproducible testing. `EEE-302 → DES-301` — **KEEP**: measurement and experimental analysis support verification evidence. |
-| `DES-302` | `DES-101 → DES-302` — **REMOVE — REDUNDANT**: `DES-301` already requires `DES-101`. `DES-301 → DES-302` — **KEEP**: trade-off and project execution work builds on requirements-led implementation and verification. |
-| `DES-401` | `CPE-401 → DES-401` — **KEEP**: the capstone requires prior hardware/software integration experience. `DES-302 → DES-401` — **REMOVE — REDUNDANT**: `CPE-401` already requires `DES-302`. `HUM-201 → DES-401` — **KEEP**: engineering ethics and professional responsibility are relevant to project decisions and defence. `SYS-401 → DES-401` — **KEEP**: systems performance, reliability and security support an integrated engineering capstone. |
-| `HUM-201` | `HUM-101 → HUM-201` — **KEEP**: ethical/professional analysis benefits from technical communication, evidence evaluation and critical reasoning. |
-
-There are no hard prerequisite edges for `DES-101`, `HUM-101`, `HUM-102`, `HUM-103`, or `HUM-104`; their entry-point status is intentional. `MTH-101` is the mathematical root.
-
----
+| Dependent course | Prerequisite | Scope-based justification |
+|---|---|---|
+| `HUM-201` — Engineering Ethics and Professional Responsibility | `HUM-101` | **KEEP** — Technical communication, critical reasoning and research support ethical argument and evidence-based professional analysis. |
 
 ## 6. Structural checks and diagnosis
 
@@ -367,7 +382,7 @@ There are no hard prerequisite edges for `DES-101`, `HUM-101`, `HUM-102`, `HUM-1
 
 ### 6.1 Cycles
 
-**PASS.** A topological sort processes all 45 course nodes. No directed cycle exists among the 100 hard prerequisite edges.
+**PASS.** A topological sort of the regenerated 66-edge prerequisite graph processes all 45 course nodes. No directed prerequisite cycle exists.
 
 Corequisites are not included in that DAG calculation. They describe concurrent relationships and require their own readiness rules; treating them as ordinary prerequisite arrows would misrepresent their meaning.
 
@@ -375,7 +390,7 @@ Corequisites are not included in that DAG calculation. They describe concurrent 
 
 **PASS at catalogue-graph level.** Every referenced prerequisite code exists, the recommended-preparation references resolve, and no corequisites remain. There are six legitimate roots, and the graph has a coherent progression from foundational mathematics, programming, design and communication into later technical courses.
 
-This is a structural result, not proof that all eventual course outcomes are taught. Course specifications must still identify each required knowledge item and its readiness evidence. PC-05 is resolved in §7. The remaining work is to preserve these internal teaching sequences and scope boundaries when the detailed course specifications are produced; PC-01 is resolved and no MIT course mapping is adopted.
+This is a structural result, not proof that all eventual course outcomes are taught. Course specifications must preserve the in-course teaching sequences and boundaries recorded in the catalogue. PC-01 through PC-05 are resolved; no MIT course mapping is adopted.
 
 ### 6.3 Unjustified or over-strong prerequisites
 
@@ -437,7 +452,7 @@ DES-101 -> DES-302
 DES-302 -> DES-401
 ```
 
-The 32-edge count is based on prerequisite reachability, not a claim that the underlying subject matter is unimportant. It means that the stated course-completion gate is already guaranteed by another required course path. If distinct knowledge not covered by that path is intended, the course scope or readiness diagnostic must say so.
+The 32-edge baseline count is based on prerequisite reachability, not a claim that the underlying subject matter is unimportant. PC-05 demonstrates why reachability must be recomputed after later edge changes: when a path that guaranteed knowledge is removed, a narrower direct foundation may need to be restored. The final 66-edge graph was tested from scratch and contains no transitively redundant edge.
 
 ### 6.6 Six-check validation report
 
@@ -450,34 +465,35 @@ The 32-edge count is based on prerequisite reachability, not a claim that the un
 | 5. Necessity and justification of hard prerequisites | **FAIL** | 32 transitive edges plus several scope-dependent gates require correction or explicit knowledge-dependency evidence. |
 | 6. Chain length and unnecessary duplication | **FAIL** | Maximum chain is 10 edges; CPE-402 inherits an unexplained long path through CPE-401; 32 redundant edges are present. |
 
-### 6.7 Current graph revalidation after accepted corrections
+### 6.7 Final six-check validation of the regenerated catalogue graph
 
-The table in §6.6 is the accepted **baseline audit verdict** for the original Prompt 8 input. The catalogue was then changed only in the ways accepted by the programme owner: PC-01 through PC-05 were applied as documented in §7. PC-05 restores the relevant foundations that were previously redundant only because they were guaranteed through prerequisite paths now removed.
+**Validation input:** `degree/course-catalogue.md`, SHA `7cfaea8ef0f1f28c2bc993af476b870f0f009534`. The validator extracted the 45 course records and every declared prerequisite, corequisite and recommended-preparation relationship. It regenerated the Mermaid graph, counted each relationship type, checked every endpoint, computed a topological order, tested transitive reachability for redundant hard edges, and compared the diagram edge set against the catalogue edge set.
 
 | Current-state measure | Result |
-|---|---|
+|---|---:|
 | Course nodes | 45 |
-| Prerequisite edges | 66 (down from 100) |
-| Corequisites | 0 (down from 6) |
-| Recommended-preparation relationships from six former corequisites (PC-03) | 6 |
-| Additional recommended-preparation relationships added by PC-05 | 6 |
-| Total recommended-preparation relationships | 12 |
-| Unknown prerequisite/corequisite codes | 0 |
-| Topological sort | All 45 nodes processed |
-| Cycles | 0 |
-| Remaining transitive/redundant edges | 0 |
-| Longest prerequisite path | 10 edges / 11 courses, ending at DES-401 |
+| Hard prerequisite edges | 66 |
+| Corequisite edges | 0 |
+| Recommended-preparation relationships | 12 |
+| Courses with no hard prerequisite | 6 |
+| Unknown course codes | 0 |
+| Topological-sort nodes processed | 45 |
+| Longest prerequisite chain | 10 edges / 11 courses |
+| Transitive/redundant prerequisite edges | 0 |
+| Mermaid edges | 66 |
 
-**Current-state six-check result after PC-01 through PC-05 decisions:**
+**Six-check validation report**
 
-| Check | Result | Evidence / reason |
+| Check | Result | Evidence |
 |---|---|---|
-| 1. Graph integrity | **PASS** | 45 nodes; 66 current prerequisite edges; no corequisites; all prerequisite and recommended-preparation references resolve. |
-| 2. MIT prerequisite reconciliation | **PASS — no adopted MIT mappings** | No MIT course number or external formal prerequisite is claimed. The three reference cases remain accurately distinguished by offering. |
-| 3. Directed acyclic graph / cycle check | **PASS** | Topological sort processes all 45 nodes; no directed prerequisite cycles. |
-| 4. Foundation coverage / missing-node check | **PASS at graph level** | Six intended roots; no dangling dependencies. Detailed course-outcome evidence remains a later specification task. |
-| 5. Necessity and justification of hard prerequisites | **PASS** | PC-01 through PC-05 are resolved. Every retained hard gate has a scope-based knowledge justification; no PC-05 conditional edge remains unresolved. Course specifications must preserve the in-course teaching boundaries recorded in the catalogue. |
-| 6. Chain length and duplication | **PASS** | No redundant edges remain. A ten-edge chain is not inherently defective in a self-paced DAG; the only ten-edge path terminates at the capstone, DES-401. CPE-402's unrelated long path has been removed by PC-04; the shorter/adjusted dependencies introduced by PC-05 remain acyclic. |
+| 1. Graph integrity | **PASS** | 45 course nodes; 66 hard edges; zero corequisites; 12 recommended-preparation relationships; every course code resolves. The regenerated Mermaid graph contains 66 unique edges and matches the catalogue exactly. |
+| 2. MIT prerequisite reconciliation | **PASS — no adopted MIT mappings** | No MIT course number or external formal prerequisite is asserted in the catalogue. Current MIT Course Catalogue entries and the named historical OCW offerings are recorded separately in §3; formal prerequisites, corequisites, stated background and programme gates are kept distinct. |
+| 3. Directed acyclic graph / cycle check | **PASS** | Topological sort processes all 45 nodes; no directed prerequisite cycle exists. |
+| 4. Foundation coverage / missing-node check | **PASS at graph level** | Six intended roots; every non-root course has at least one hard prerequisite; all dependency endpoints exist. The catalogue maps all 52 knowledge areas and 277 subtopic nodes. Outcome-level teaching and diagnostic evidence remains a course-specification task. |
+| 5. Necessity and justification of hard prerequisites | **PASS** | All 66 current edges have a scope-based rationale in §5. PC-01 through PC-05 are applied, including foundations restored after transitive paths were removed. Course specifications must preserve the in-course teaching boundaries recorded in the catalogue. |
+| 6. Chain length and unnecessary duplication | **PASS** | No hard prerequisite edge is transitively redundant. The longest path has ten edges and terminates at DES-401, the integrated capstone. This is a knowledge-progression path, not a semester sequence. The excessive CPE-402 path has been removed. |
+
+**Exact graph comparison:** catalogue prerequisite edges = 66; regenerated Mermaid edges = 66; missing Mermaid edges = 0; extra Mermaid edges = 0. The diagram and edge audit in this report are pinned to the exact catalogue SHA above.
 
 
 
@@ -504,7 +520,7 @@ The MIT statements in §3 remain factual records of the specific current-catalog
 
 <badge color="success">Applied</badge>
 
-All 32 edges enumerated in §6.5 have been removed from `degree/course-catalogue.md`. The current graph has 68 prerequisite edges and zero remaining transitive/redundant edges. No underlying knowledge was deleted; only duplicate course-completion declarations were removed. The edge-by-edge baseline audit remains in §5 for traceability.
+All 32 edges enumerated in the historical baseline list in §6.5 were removed under PC-02. PC-05 later restored or substituted direct foundations where a previously redundant path ceased to guarantee the knowledge. The regenerated current graph has 66 hard prerequisite edges and zero remaining transitive/redundant edges. No underlying knowledge was deleted; the live edge-by-edge audit is in §5.
 
 ### PC-03 — Reclassify all five remaining corequisites
 
@@ -567,27 +583,11 @@ The knowledge architecture identifies topic-level dependencies inside these area
 
 This decision does not authorise a future course generator to assume that a topic is known merely because it appears in the knowledge architecture. The target specification must either teach the required material before use or declare a justified prerequisite/readiness diagnostic. Any departure requires programme-owner review and a fresh graph audit.
 
-### 7.6 What-if DAG validation of the proposed correction set
+### 7.6 Historical what-if DAG validation notes
 
-A final cycle check was run on the **current 66-edge graph** after PC-01 through PC-05. PC-04 replaced `CPE-401 → CPE-402` with `CPE-201 → CPE-402`. PC-05 replaced or removed the six conditional gates and restored the direct foundations required after those path changes. The exact 45-node final draft graph was topologically sorted after updating the catalogue. The historical Option A what-if scenario remains only as an audit record and is not an adopted programme design.
+The earlier 144-variant exercise tested alternative prerequisite scenarios before PC-01 and PC-05 were finally selected. It remains a historical decision record only. Its Option A MIT-alignment variants were not adopted. The authoritative validation of the selected, exact catalogue graph is the fresh six-check result in §6.7, generated after PC-01 through PC-05 and not inferred from the hypothetical variants.
 
-- **Option A (illustrative historical-OCW alignment bundle):** the tested graph models the candidate changes `MTH-202 ← MTH-201`, `MTH-301 ← MTH-103` with `MTH-201` corequisite, and `PHY-202 ← PHY-201, MTH-301`. This is one possible programme mapping based on the historical OCW requirements, not a model of every possible current-catalogue alignment. If the programme owner selects the current MIT catalogue rather than those archived offerings, rerun the exact graph test after mapping the current Calculus II / Physics II requirements to programme outcomes.
-- **Option B (independent courses):** adopted. The PC-05 tests were applied as recorded in §7; MTH-301 and PHY-202 teach their application-specific mathematical methods internally before the dependent units.
-- The remaining PC-05 edges were either retained on explicit scope-based grounds or replaced with narrower foundational prerequisites where the approved knowledge architecture justified those foundations.
-- The selected PC-04 branch has `CPE-201 → CPE-402` only; CPE-301 is not required because no FPGA-target assessment is specified. The alternate FPGA branch remains a hypothetical change scenario, not the current course design.
-- PC-02 remains applied in all branches.
 
-**Historical what-if results for the stated OCW candidate bundle and the pre-PC-05 independent-course branch:**
-
-| Scenario family | Conditional edges varied | Variants tested | Prerequisite-edge count across variants | Cycles |
-|---|---:|---:|---:|---:|
-| Option A — MIT alignment | 3 | 16 | 64–68 | 0 |
-| Option B — independent courses | 6 | 128 | 62–69 | 0 |
-| **Total** | — | **144** | **62–69** | **0** |
-
-All 144 variants processed all 45 course nodes in a topological sort. **Every tested correction combination remains a DAG.** Therefore the proposed changes do not introduce a prerequisite cycle under either PC-01 option or any combination of the checkable PC-04/PC-05 conditions.
-
-This is a structural validation result, not programme approval. PC-01 through PC-05 have been resolved and applied to the Prompt 7 draft. The current graph is validated against the exact catalogue revision recorded at the top of this report. The catalogue and report remain drafts awaiting explicit programme-owner approval; do not proceed to Prompt 9 before both are approved.
 
 ---
 
