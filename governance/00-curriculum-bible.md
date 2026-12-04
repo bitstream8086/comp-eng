@@ -10,7 +10,7 @@
 
 **Drafting rule:** The Bible **establishes structure and delegates detail**. It refers to the already-approved academic framework, curriculum architecture, course generation standard, knowledge architecture, stream architecture and canonical templates. It does not restate, re-derive or overwrite them. Where the Bible needs a rule that already exists in an approved document, it cites that document and does not repeat the rule.
 
-**Governing sources (in order):** `programme/prompt-latest.md` and `programme/prompt-recent.md` (what to build and in what order); `sources/clarification.md`, `sources/programme-brief.md`, `sources/prompts-history.md` and `sources/originality-rule.md` (content constraints). Outputs under audit are never sources.
+**Commissioning instructions:** `programme/prompt-latest.md` and `programme/prompt-recent.md` define the work being commissioned and its order. **Learner-constraint sources (in precedence order):** `sources/clarification.md`, `sources/programme-brief.md`, `sources/prompts-history.md` and `sources/originality-rule.md`. **Academic document authority:** defined by the scoped ownership rules in §11, with the approved academic framework at the top. Outputs under audit are never sources.
 
 ---
 
