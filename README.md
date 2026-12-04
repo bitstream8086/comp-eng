@@ -66,7 +66,7 @@ degree.
 | 6 | Course specifications and learning materials | not started |
 | 7 | Degree plan and programme audit | later prompts |
 
-Nothing downstream of a gate is treated as approved before that gate is approved. At the programme owner's explicit instruction, the Prompt 8 graph was drafted to audit the still-unapproved Prompt 7 catalogue. This does not approve Prompt 7; Prompt 9 remains blocked until both the catalogue and graph are approved. Month 1 is never written before the Bible it derives from.
+Nothing downstream of a gate is treated as approved before that gate is approved. At the programme owner's explicit instruction, Prompt 8 audited the still-unapproved Prompt 7 catalogue. The owner then accepted removal of the 32 transitive edges and reclassification of the MTH-302/MTH-301 relationship; those limited edits do not approve Prompt 7. Prompt 9 remains blocked until both the catalogue and graph are approved. Month 1 is never written before the Bible it derives from.
 
 ---
 
@@ -115,8 +115,8 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `templates/project-template.md` | **Approved 2026-12-03 — Prompt 5.** Requirements-led design/project brief, verification, deliverables and performance-band rubric. |
 | `templates/assessment-template.md` | **Approved 2026-12-03 — Prompt 5.** Outcome-mapped task, marks, answer/self-check, reproducibility and coverage. |
 | `degree/knowledge-architecture.md` | **Approved 2026-12-03 — Prompt 6.** Eight-domain knowledge graph: 52 areas, 277 subtopic nodes and 678 direct dependency edges; includes the recorded starting-level baseline. |
-| `degree/course-catalogue.md` | **Revised draft — Prompt 7**, awaiting approval. 45 uniquely coded courses (44 required, one optional); all 52 knowledge areas and 277 subtopic nodes mapped; seven Level 400 courses; instructional character and delivery metadata included. No semesters, credits or MIT prerequisite checks assigned. |
-| `degree/prerequisite-graph.md` | **Draft — Prompt 8**, awaiting approval. Audits the 45-course Prompt 7 draft: 100 prerequisite edges, six corequisites, no cycles, 32 transitive prerequisite edges flagged for removal, and conditional MIT-course analogues documented. The catalogue remains unchanged and unapproved. |
+| `degree/course-catalogue.md` | **Revised draft — Prompt 7**, awaiting approval. 45 courses (44 required, one optional); all 52 knowledge areas and 277 subtopic nodes mapped; seven Level 400 courses. After accepted Prompt 8 corrections, it has 68 prerequisite edges and five corequisites. No MIT course mapping is adopted. |
+| `degree/prerequisite-graph.md` | **Draft — Prompt 8**, awaiting approval. The baseline audit found 100 edges and six corequisites; accepted corrections removed 32 transitive edges and reclassified MTH-302's MTH-301 corequisite. The current graph has 68 edges, five corequisites, no cycles and no remaining transitive edges. MIT alignment and other scope decisions remain open. |
 | `governance/02-course-generation-standard.md` | **Assembled and approved 2026-12-03.** Complete course-generation standard, §§1–13, concatenating approved Parts 1–6. | 
 | `governance/02-course-generation-standard.md.part1.md` | **Approved 2026-12-03 — Sub-prompt 3.1.** Nine-stage workflow and fourteen-section course specification structure, with Appendix 1A consistency mapping. |
 | `governance/02-course-generation-standard.md.part2.md` | **Approved 2026-12-03 — Sub-prompt 3.2.** §3 Scholar course structure and §4 unit assessment structure. |
@@ -124,10 +124,10 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `governance/02-course-generation-standard.md.part4.md` | **Approved 2026-12-03 — Sub-prompt 3.4.** §7 mathematical standards, §8 programming standards and §9 laboratory/practical-work standards. |
 | `governance/02-course-generation-standard.md.part5.md` | **Approved 2026-12-03 — Sub-prompt 3.5.** §10 Generator Directive, aligned with the approved lifecycle and versioning architecture. |
 | `governance/02-course-generation-standard.md.part6.md` | **Approved 2026-12-03 — Sub-prompt 3.6.** §§11–13 CG rules, five QA audits, course readiness and semantic versioning. |
-| `degree/prerequisite-graph.md` | **Prompt 8 draft — awaiting programme-owner approval.** It is a validation report against the Prompt 7 draft, not an approval of that catalogue. No proposed corrections have been applied. |
+| `degree/prerequisite-graph.md` | **Prompt 8 draft — awaiting programme-owner approval.** PC-02 and the MTH-302 part of PC-03 have been applied to the Prompt 7 draft. MIT alignment, remaining corequisites and scope-dependent prerequisites are unresolved. The graph and catalogue are not approved. |
 | Degree plan and course specifications | **Do not exist yet.** Prompt 9 and later work remain gated on approval of the Prompt 7 catalogue and Prompt 8 graph. |
 
-The academic framework, curriculum architecture, four-stream architecture and Prompt 6 knowledge architecture are approved. All six parts of the course-generation standard (§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`. All five canonical Prompt 5 templates were approved by the programme owner on 2026-12-03. Prompt 7's revised 45-course catalogue remains drafted and awaiting programme-owner approval. At the owner's explicit instruction, Prompt 8's graph and validation report were drafted against that catalogue without modifying it or waiving its approval gate. Both Prompt 7 and Prompt 8 remain awaiting approval. Individual source-part files remain retained as reviewable records.
+The academic framework, curriculum architecture, four-stream architecture and Prompt 6 knowledge architecture are approved. All six parts of the course-generation standard (§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`. All five canonical Prompt 5 templates were approved by the programme owner on 2026-12-03. Prompt 7's 45-course catalogue remains a draft awaiting programme-owner approval. At the owner's explicit instruction, Prompt 8 audited that draft; the owner accepted removal of its 32 transitive prerequisite edges and reclassification of MTH-302's MTH-301 corequisite as recommended preparation. Those edits do not approve the catalogue. The revised prerequisite graph and the catalogue both remain awaiting approval. Individual source-part files remain retained as reviewable records.
 
 ---
 
