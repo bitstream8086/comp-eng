@@ -30,6 +30,15 @@ entries:
       approved_on: "2026-12-04"
       sha256: b1362e43cd26f06265a2707e16e95b9baf8b52210e54647df3a6f655bb782913
 
+  - source: website/editions/curriculum-architecture.md
+    destination: programme/curriculum-architecture.md
+    decision: publish
+    note: Second sanitised public edition of an approved canonical document. Publication approved 2026-12-04.
+    publication_review:
+      status: approved
+      approved_on: "2026-12-04"
+      sha256: 1d89e57488bd15d51259d8481cab6db2de09fb275d50a25fff3ec4da3d4d64f8
+
 withheld:
   - path: degree/knowledge-architecture.md
     reason: Contains learner-specific starting-level diagnostic information; do not publish directly.

@@ -2,7 +2,7 @@
 
 **Public edition.** Derived from the curriculum architecture approved by the programme owner on 2026-12-03 (amended 2026-12-03).
 
-**Publication status:** Draft for review — not yet publication-approved. This page is not yet published.
+**Publication status:** Publication approved 2026-12-04.
 
 **Canonical document:** [`governance/01-curriculum-architecture.md`](https://github.com/bitstream8086/comp-eng/blob/main/governance/01-curriculum-architecture.md). The canonical document is authoritative; this edition removes learner-specific operating context and internal cross-references, and generalises or condenses some programme-specific detail. It does not add academic content.
 
@@ -492,4 +492,4 @@ Those decisions belong to later stages and must use this approved architecture.
 
 ---
 
-**Canonical source and revision.** This public edition is derived from the approved curriculum architecture in the project repository. If this page and the canonical document differ, the canonical document governs. Publication review pending.
+**Canonical source and revision.** This public edition is derived from the approved curriculum architecture in the project repository. If this page and the canonical document differ, the canonical document governs. Publication approved 2026-12-04.
