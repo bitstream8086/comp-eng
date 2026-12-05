@@ -1,0 +1,13 @@
+# Generated CMake build output
+/build/
+/cmake-build-*/
+
+# Generated compilation database when placed at repository root
+/compile_commands.json
+
+# Common generated binaries and object files
+*.o
+*.a
+*.so
+*.dylib
+*.exe
