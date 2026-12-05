@@ -13,7 +13,7 @@ This directory contains one course-specific planning baseline for every course i
 
 **Not completed for the remaining 32 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
 
-Five courses are `developing`; seven courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The remaining 33 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
+Five courses are `developing`; eight courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The remaining 32 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
 
 ## 2. Source authority snapshot
 
