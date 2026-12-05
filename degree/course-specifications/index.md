@@ -9,11 +9,11 @@ This directory contains one course-specific planning baseline for every course i
 
 **Drafted:** curriculum justification, prerequisite record, draft measurable outcomes, scope and syllabus units/subtopics (workflow Stages 1–5).
 
-**Stage 6 complete for thirteen courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202 and MTH-203 have twenty-one unit records and one hundred and twenty-two fully specified sessions. DES-101 also has one bounded design brief. Five courses remain `developing`; MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202 and MTH-203 remain `planned` pending explicit owner approval of a lifecycle transition.
+**Stage 6 complete for fourteen courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203 and PHY-201 have twenty-three unit records and one hundred and thirty-seven fully specified sessions. Six simulation-only laboratory records and one bounded DES-101 design brief are present. Five courses remain `developing`; MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203 and PHY-201 remain `planned` pending explicit owner approval of a lifecycle transition.
 
-**Not completed for the remaining 32 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
+**Not completed for the remaining 31 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
 
-Five courses are `developing`; eight courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The remaining 32 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
+Five courses are `developing`; nine courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The remaining 31 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
 
 ## 2. Source authority snapshot
 
@@ -36,9 +36,9 @@ The approved catalogue and knowledge architecture govern identity and mapped con
 |---|---:|
 | Catalogue courses | 45 |
 | Course specification files | 45 |
-| Stage 6 instructional packages complete | 12 |
-| Learning unit records created | 20 |
-| Learning sessions created | 105 |
+| Stage 6 instructional packages complete | 14 |
+| Learning unit records created | 23 |
+| Learning sessions created | 137 |
 | Bounded design activity records | 1 |
 | Stage 7 assessment instruments completed | 0 |
 | Formal Stage 8 audits completed | 0 |
@@ -97,7 +97,7 @@ The stage-aware topological sort placed every hard prerequisite before its depen
 
 ## 5. QA and approval state
 
-Every course file contains five preliminary audit-readiness entries. Thirteen courses have Stage 6 materials; all preliminary audit entries remain NEEDS REVIEW pending Stage 7 and independent validation. These are not completed Stage 8 audits.
+Every course file contains five preliminary audit-readiness entries. Fourteen courses have Stage 6 materials; all preliminary audit entries remain NEEDS REVIEW pending Stage 7 and independent validation. These are not completed Stage 8 audits.
 
 | State | Count |
 |---|---:|
