@@ -1,7 +1,7 @@
 # Course specification planning baselines
 
-**Generation date:** 2026-12-04  
-**Status:** Draft course packages under generation; no course is approved or active.
+**Generation date:** 2026-12-05  
+**Status:** Draft course packages under generation; 45 catalogue course baselines exist. Stage 6 is complete for 21 courses; Stage 7 is confirmed complete for ten courses. No course is approved or active.
 
 ## 1. Scope and generation boundary
 
@@ -11,9 +11,9 @@ This directory contains one course-specific planning baseline for every course i
 
 **Stage 6 complete for twenty courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201, CSC-202, EEE-201, CPE-201 and SYS-201 have thirty-one unit records and two hundred and fifty-one fully specified sessions. Six simulation-only laboratory records, thirteen additional virtual/computational laboratory records and two bounded design activity records are present. Five courses remain `developing`; MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201, CSC-202, EEE-201, CPE-201 and SYS-201 remain `planned` pending explicit owner approval of a lifecycle transition.
 
-**Stage 7 complete for MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102 and MTH-103:** twenty-eight assessment instruments have been created across the first seven courses in prerequisite order. Stage 7 remains outstanding for the other 38 courses; Stage 6 remains outstanding for 25 courses. No course is approved or active.
+**Stage 7 complete for MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, CPE-201 and SYS-201:** thirty-two assessment instruments are registered as complete across nine courses. HUM-104 is now the tenth Stage 7-complete course, with three additional instruments; the confirmed total is 35 instruments across ten courses. Stage 7 remains outstanding for 35 courses. No course is approved or active.
 
-Seven courses are `developing`; thirteen courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102 and MTH-103 have completed Stage 7 and remain `developing` pending submission and programme-owner status transition to review. The remaining 25 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
+Ten courses are `developing`; eleven courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The Stage 7-complete courses are MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, CPE-201, SYS-201 and HUM-104. The remaining 25 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
 
 ## 2. Source authority snapshot
 
@@ -42,7 +42,7 @@ The approved catalogue and knowledge architecture govern identity and mapped con
 | Simulation-only laboratory records | 6 |
 | Additional virtual/computational laboratory records | 13 |
 | Bounded design activity records | 2 |
-| Stage 7 assessment instruments completed | 28 (MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103) |
+| Stage 7 assessment instruments completed | 35 (MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, CPE-201, SYS-201, HUM-104) |
 | Formal Stage 8 audits completed | 0 |
 | Courses approved | 0 |
 | Courses active | 0 |
@@ -111,7 +111,7 @@ Every course file contains five preliminary audit-readiness entries. Twenty cour
 ## 6. Next production stages
 
 1. Continue Stage 6 for the remaining 25 courses in prerequisite order, using the approved unit, laboratory and project templates where applicable.
-2. Continue Stage 7 in the same prerequisite order. MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102 and MTH-103 are the first seven courses with Stage 7 complete (28 instruments total); continue the remaining course instruments using templates/assessment-template.md, with answers/criteria, two-way outcome mapping and learner self-marking.
+2. Continue Stage 6/7 in prerequisite order. Ten courses are confirmed Stage 7-complete (35 instruments). Draft assessment files in other course folders are not counted until course §10, unit §7 and assessment-template records are reconciled. Generate missing Stage 6 packages before attempting Stage 7 for courses without instruction.
 3. Reconstruct workload from actual activities; only then decide whether internal whole-number credit is defensible.
 4. Submit complete packages for five independent Stage 8 audits, recording evidence, findings, corrections and re-audits.
 5. Stage 9 remains a separate programme-owner decision for the exact reviewed version.
