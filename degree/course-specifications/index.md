@@ -9,11 +9,11 @@ This directory contains one course-specific planning baseline for every course i
 
 **Drafted:** curriculum justification, prerequisite record, draft measurable outcomes, scope and syllabus units/subtopics (workflow Stages 1–5).
 
-**Stage 6 complete for seventeen courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201 and CSC-202 have twenty-seven unit records and one hundred and eighty-five fully specified sessions. Six simulation-only laboratory records, five additional virtual/computational laboratory records and two bounded design activity records are present. Five courses remain `developing`; MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201 and CSC-202 remain `planned` pending explicit owner approval of a lifecycle transition.
+**Stage 6 complete for eighteen courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201, CSC-202 and EEE-201 have twenty-nine unit records and two hundred and six fully specified sessions. Six simulation-only laboratory records, seven additional virtual/computational laboratory records and two bounded design activity records are present. Five courses remain `developing`; MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201, CSC-202 and EEE-201 remain `planned` pending explicit owner approval of a lifecycle transition.
 
 **Not completed for the remaining 31 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
 
-Five courses are `developing`; twelve courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The remaining 28 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
+Five courses are `developing`; thirteen courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The remaining 27 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
 
 ## 2. Source authority snapshot
 
@@ -36,11 +36,11 @@ The approved catalogue and knowledge architecture govern identity and mapped con
 |---|---:|
 | Catalogue courses | 45 |
 | Course specification files | 45 |
-| Stage 6 instructional packages complete | 17 |
-| Learning unit records created | 27 |
-| Learning sessions created | 185 |
+| Stage 6 instructional packages complete | 18 |
+| Learning unit records created | 29 |
+| Learning sessions created | 206 |
 | Simulation-only laboratory records | 6 |
-| Additional virtual/computational laboratory records | 5 |
+| Additional virtual/computational laboratory records | 7 |
 | Bounded design activity records | 2 |
 | Stage 7 assessment instruments completed | 0 |
 | Formal Stage 8 audits completed | 0 |
@@ -99,7 +99,7 @@ The stage-aware topological sort placed every hard prerequisite before its depen
 
 ## 5. QA and approval state
 
-Every course file contains five preliminary audit-readiness entries. Seventeen courses have Stage 6 materials; all preliminary audit entries remain NEEDS REVIEW pending Stage 7 and independent validation. These are not completed Stage 8 audits.
+Every course file contains five preliminary audit-readiness entries. Eighteen courses have Stage 6 materials; all preliminary audit entries remain NEEDS REVIEW pending Stage 7 and independent validation. These are not completed Stage 8 audits.
 
 | State | Count |
 |---|---:|
@@ -110,7 +110,7 @@ Every course file contains five preliminary audit-readiness entries. Seventeen c
 
 ## 6. Next production stages
 
-1. Complete Stage 6 for the remaining 28 courses: author course instruction; create unit/session records using templates/unit-template.md; select and verify free resources; create laboratory/project records where required.
+1. Complete Stage 6 for the remaining 27 courses: author course instruction; create unit/session records using templates/unit-template.md; select and verify free resources; create laboratory/project records where required.
 2. Complete Stage 7: create assessment instruments using templates/assessment-template.md; provide verified answers/rubrics; map outcomes and assessments in both directions; verify reproducibility and self-marking.
 3. Reconstruct workload from actual activities; only then decide whether internal whole-number credit is defensible.
 4. Submit complete packages for five independent Stage 8 audits, recording evidence, findings, corrections and re-audits.

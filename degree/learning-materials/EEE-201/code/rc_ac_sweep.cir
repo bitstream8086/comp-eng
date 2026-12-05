@@ -1,0 +1,12 @@
+* EEE-201 LAB-02: first-order RC low-pass AC sweep
+* Simulation-only small-signal model; no physical circuit assembly.
+VIN in 0 AC 1
+R1 in out 1k
+C1 out 0 100n
+
+.control
+ac dec 20 10 100k
+wrdata rc_ac_sweep.dat v(in) v(out)
+quit
+.endc
+.end

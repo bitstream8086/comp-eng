@@ -1,0 +1,12 @@
+* EEE-201 LAB-02: first-order RC step response
+* Simulation-only ideal model; no physical circuit assembly.
+VSTEP in 0 PULSE(0 5 0 1u 1u 50m 100m)
+R1 in out 1k
+C1 out 0 10u
+
+.control
+tran 100u 50m
+wrdata rc_step.dat v(in) v(out)
+quit
+.endc
+.end

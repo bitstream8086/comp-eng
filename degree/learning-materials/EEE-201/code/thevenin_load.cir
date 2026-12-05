@@ -1,0 +1,15 @@
+* EEE-201 LAB-01: loaded divider and Thevenin-equivalent comparison
+* Simulation only. Do not translate this netlist into physical wiring.
+* Original network: 12 V source, R1=2k, R2=2k, load=2k.
+VMAIN in 0 DC 12
+R1 in out 2k
+R2 out 0 2k
+RL out 0 2k
+
+.control
+op
+print v(out)
+print i(rl)
+quit
+.endc
+.end

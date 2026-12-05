@@ -1,0 +1,17 @@
+* EEE-201 LAB-01: simple DC parallel network
+* Simulation only. This file is not a physical construction plan.
+VMAIN in 0 DC 12
+R1 in out 2k
+R2 out 0 3k
+R3 out 0 6k
+
+.control
+op
+print v(out)
+print i(vmain)
+print @r1[i]
+print @r2[i]
+print @r3[i]
+quit
+.endc
+.end
