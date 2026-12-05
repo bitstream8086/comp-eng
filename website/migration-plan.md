@@ -12,13 +12,13 @@
 
 | Component | State | Evidence | Gap |
 |---|---|---|---|
-| Generator | Zensical `0.1.5`, pinned | `requirements-site.txt`, `zensical.toml` | Beta; no rendering QA record |
-| Staging | `scripts/prepare_site.py` | Enforces allowlist, safe paths, duplicate destinations, release hashes | No withheld-prefix enforcement, no nav consistency check, no hash helper |
-| Manifest | `website/publication-manifest.yml` | `default_decision: deny`, `release_enabled: false`, three preview entries (overview, About, academic-framework edition) | No published entries; `withheld` is descriptive only |
-| Policy | `website/publication-policy.md` | Two approvals, excluded material, change control | Per-document publication decisions not yet made |
-| Content | Two authored pages and one edition | `website/pages/index.md`, `about.md`, `website/editions/academic-framework.md` | First edition exists but has not completed publication review |
-| Build | Preview workflow | `.github/workflows/website-build.yml` | Checks three generated pages; no deployment |
-| Deployment | None | — | No Pages workflow, no Pages configuration |
+| Generator | Zensical `0.1.5`, pinned | `requirements-site.txt`, `zensical.toml` | Pinned beta; rendering checked by `scripts/check_rendering.py` |
+| Staging | `scripts/prepare_site.py` | Enforces allowlist, safe paths, duplicate destinations, withheld prefixes, navigation consistency and release hashes | Hash helper is manual owner action; it does not approve content |
+| Manifest | `website/publication-manifest.yml` | `default_decision: deny`, `release_enabled: true`, six publish entries (overview, About, academic-framework, curriculum-architecture, course-catalogue, knowledge-architecture) | Published entries carry approval dates and hashes; `withheld` is descriptive only |
+| Policy | `website/publication-policy.md` | Two approvals, excluded material, change control | Six pages recorded as published; further editions still require separate review |
+| Content | Two authored pages and four editions | `website/pages/index.md`, `about.md`, `website/editions/academic-framework.md`, `curriculum-architecture.md`, `course-catalogue.md`, `knowledge-architecture.md` | All four editions completed publication review and are live |
+| Build | Preview and release workflows | `.github/workflows/website-build.yml`; `.github/workflows/pages.yml` | Preview checks generated pages; release builds, hashes and deploys from `main` |
+| Deployment | GitHub Pages | `.github/workflows/pages.yml`; `https://bitstream8086.github.io/comp-eng/` | Live; rollback uses a previous successful workflow run |
 | Site output | Generated, ignored | `.gitignore` covers `site/` and `website/site-docs/` | Correct; do not commit output |
 
 The pasted proposal's technology, allowlist, manifest, preparation script and preview workflow are already implemented. Its statement that the catalogue should be excluded "until Prompt 7 is approved" is now stale: the catalogue and prerequisite graph were approved on 2026-12-04. Academic approval still does not authorise publication.
@@ -62,7 +62,7 @@ Authority chain: canonical document → academic approval (already held for seve
 | Public content | Explicit allowlist of reviewed editions, never directory copies |
 | Page model | `website/editions/` for derived canonical documents; `website/pages/` for authored pages |
 | Deployment | GitHub Actions, `main` only, `github-pages` environment |
-| Release gating | `release_enabled: false` until the first edition is publication-approved |
+| Release gating | `release_enabled: true` after publication review of the first approved pages |
 | Custom domain | Deferred; use the GitHub URL |
 | Repository layout | Unchanged; no academic file is moved into `website/` |
 
@@ -73,7 +73,7 @@ Authority chain: canonical document → academic approval (already held for seve
 ### 4.1 Two approvals
 
 1. **Academic approval** — the document is correct for its programme role. Held for the framework, architecture, generation standard, templates, streams, knowledge architecture, catalogue and prerequisite graph.
-2. **Publication approval** — this exact edition is suitable for unrestricted public release. Held for no page; three pages are staged as preview only.
+2. **Publication approval** — this exact edition is suitable for unrestricted public release. Held for all six published pages, including the course-catalogue and knowledge-architecture editions approved on 2026-12-05.
 
 Publication approval must not be inferred from academic approval, and it applies only to the reviewed content hash.
 
@@ -97,7 +97,7 @@ Therefore:
 - Preview entries may omit the review block; release builds reject them.
 - A release build must fail when `release_enabled` is false, a hash does not match, a source lies outside `website/pages/` or `website/editions/`, or a destination duplicates another.
 - Add a check that no manifest entry's source resolves under a `withheld` path or its prefix.
-- Add a check that every manifest destination appears in the Zensical navigation, and that every navigation path has a staged file. This prevents silent orphan pages and empty nav entries.
+- Add a check that every `publish` destination appears in the Zensical navigation, and that every navigation path has a publishable file. Preview entries may be staged without navigation. This prevents silent orphan pages and empty release navigation while keeping unpublished editions reviewable.
 
 ### 4.4 Candidate publications, in order
 
@@ -144,13 +144,13 @@ Tasks:
 
 **Gate:** The explicit configuration is present and the rendering matrix — including rendered mathematics, not just source — passes; beta risk accepted in writing.
 
-### Phase 2 — Publication layer hardening (complete)
+### Phase 2 — Publication layer hardening (complete; preview/navigation rule revised 2026-12-05)
 
 **Objective:** Make accidental publication and stale output impossible.
 
 Tasks:
 1. Enforce `withheld` prefixes in `prepare_site.py`.
-2. Add manifest-to-navigation consistency checks.
+2. Add publish-manifest-to-navigation consistency checks; preview entries may be staged without navigation.
 3. Add `scripts/publication_hash.py` that prints the SHA-256 of an edition. Recording the approval date and hash remains a manual owner action; the script must not mark anything approved.
 4. Extend the preview workflow to assert every staged destination produced an output file, instead of three hard-coded paths.
 5. Add negative tests: withdrawn entry, path traversal, symlink, duplicate destination, unapproved release entry, hash mismatch, withheld source.

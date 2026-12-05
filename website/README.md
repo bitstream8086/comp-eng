@@ -1,4 +1,4 @@
-# Website prototype
+# Website publication layer
 
 The website is built with Zensical. Its content is staged through an explicit publication manifest before Zensical sees it.
 

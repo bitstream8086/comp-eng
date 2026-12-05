@@ -39,13 +39,31 @@ entries:
       approved_on: "2026-12-04"
       sha256: 2c41d9193be12868f8488d02184f5b8763496555698e46c6f3c6573787939905
 
+  - source: website/editions/course-catalogue.md
+    destination: programme/course-catalogue.md
+    decision: publish
+    note: Public catalogue edition, with the 2026-12-05 sanitisation amendments applied. Publication approved 2026-12-05.
+    publication_review:
+      status: approved
+      approved_on: "2026-12-05"
+      sha256: 7625997e39fb8d7af60d2b4cc8ff0371c72e633d54542eec1f5327ca93b9cdcf
+
+  - source: website/editions/knowledge-architecture.md
+    destination: programme/knowledge-architecture.md
+    decision: publish
+    note: Public knowledge-architecture edition, with the 2026-12-05 sanitisation amendments applied. Publication approved 2026-12-05.
+    publication_review:
+      status: approved
+      approved_on: "2026-12-05"
+      sha256: 100a2a798e56a481d5aa3d4fa0ee905b43bb6728257169e8ebcf290b5e05d855
+
 
 withheld:
   - path: degree/knowledge-architecture.md
-    reason: Contains learner-specific starting-level diagnostic information; do not publish directly.
+    reason: Authoritative canonical academic document in the public repository; withheld from website publication while its public edition is under separate publication review. Learner-specific operating detail is maintained in a local, untracked operating record and is not part of this canonical document. Website exclusion does not make the repository file private.
 
   - path: degree/course-catalogue.md
-    reason: Academic approval complete 2026-12-04; publication approval is pending a separate review.
+    reason: Authoritative canonical academic document in the public repository; withheld from website publication while its public edition is under separate publication review. Learner-specific operating detail is maintained in a local, untracked operating record and is not part of this canonical document. Website exclusion does not make the repository file private.
 
   - path: sources/
     reason: Intake and clarification records are excluded from website publication.

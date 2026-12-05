@@ -62,6 +62,8 @@ Nine positive and negative tests passed:
 - `scripts/verify_outputs.py preview` confirmed all three manifest destinations produced non-empty HTML.
 - `prepare_site.py --mode release` still fails closed while `release_enabled` is false.
 
+The 2026-12-05 revision below supersedes the navigation case and adds the two-mode matrix.
+
 ## Phase 5 — pre-deployment QA
 
 **Command and result.**
@@ -112,7 +114,7 @@ At the time of that edition approval, `release_enabled` was still `false`, the o
 
 ## Page publication approvals — 2026-12-04
 
-The programme owner approved the Overview and About pages as written. The manifest now marks all three pages `publish` with an approval date and content hash:
+The programme owner approved the Overview and About pages as written. The manifest then marked all three then-current pages `publish` with an approval date and content hash:
 
 ```
 website/pages/index.md   0fc7f240e9eae32d7f149bc78b94c0af07e78ac8fe31434c5cec9d76a3c7bf39
@@ -213,7 +215,7 @@ Automated checks run against the local preview build (index, academic-framework 
 - A true 390 px viewport (Firefox clamps headless windows to 500 px).
 - In-browser MathJax typesetting on the live site: no published page currently contains mathematics; build-time rendering is verified by `scripts/check_rendering.py`.
 - Rollback of a previous successful deployment: **exercised 2026-12-04** (see §Rollback verification below).
-- Publication review of any further editions beyond the three approved pages.
+- Publication review of any further editions beyond the six published pages.
 
 ## Rollback verification — 2026-12-04
 
@@ -227,3 +229,119 @@ Observed:
 - Live site returned to the 4-page state: `programme/curriculum-architecture/` returned `200`.
 
 Result: **PASS**. Re-running a prior successful workflow run restores the earlier published site; re-running the latest restores the current one. Rollback via the GitHub Actions interface works as documented.
+
+## Publication-layer revision — 2026-12-05
+
+The preview/navigation rule was corrected and edition QA was generalised while preparing the next publication review. Nothing was published or deployed by this change; the live site then remained the four-page deployment.
+
+**Publication-layer tests.**
+
+```
+python scripts/test_prepare_site.py -v
+```
+
+Twelve tests passed. The new and changed cases are:
+
+| Case | Expected result |
+|---|---|
+| Preview stages every allowlisted page | Pages written |
+| Preview entry without a navigation entry | Pages written |
+| Publish entry without a navigation entry | Rejected |
+| Navigation entry without a publishable page | Rejected |
+| Release skips a preview entry without navigation | Publish pages written |
+| Duplicate destination | Rejected |
+| Withheld path prefix | Rejected |
+| Path traversal in source | Rejected |
+| Symlinked source | Rejected |
+| Release disabled | Rejected |
+| Release with wrong hash | Rejected |
+| Release with matching hash | Pages written |
+
+**Two-mode matrix.** With the course catalogue and knowledge architecture staged as `preview` entries and no navigation entries:
+
+```
+prepare_site.py --mode preview   6 pages
+zensical build --clean           No issues found
+verify_outputs.py preview        6 pages
+check_site_qa.py                 7 HTML pages
+prepare_site.py --mode release   4 pages
+verify_outputs.py release        4 pages
+check_site_qa.py                 5 HTML pages
+```
+
+The release build then staged only the four published pages; the drafts remained unpublished and absent from navigation. This removes the previous inability to hold an unpublished page in the manifest once `release_enabled` is true.
+
+**Edition QA.** `scripts/check_site_qa.py` now iterates the manifest instead of checking one hard-coded edition. Every staged edition must carry a canonical-source link; every `publish` edition must say “Publication approved” and must not say “Draft for review” or “Publication review pending”; and editions must not claim “not publicly accessible” or an “internal repository” or use internal “Prompt N” wording. The four existing published pages still pass.
+
+**Manual checks still required.** Mobile layout, colour contrast and keyboard use; rendering of the two drafts was inspected locally but neither page is published.
+
+## Publication review amendments — 2026-12-05
+
+The programme owner reviewed the two draft public editions and approved the sanitisation direction with amendments. This pass applies those amendments to the two editions and their canonical academic documents. Nothing was published or deployed.
+
+**Canonical exposure.** The canonical knowledge architecture and course catalogue no longer carry an individual learner's starting-level labels, readiness evidence, resource budget, self-marking rules, school-obligation constraint or competition-readiness planning. That material now lives in `degree/operating-notes.local.md`, which is excluded from version control and is not part of either public academic document. The manifest's withheld reasons now say the canonical files are public academic documents and that website exclusion does not make them private.
+
+**Catalogue amendments.** The catalogue's standing-constraints section is replaced with public delivery and safety requirements. The personal readiness note is replaced with a general readiness policy. The `HUM-104` scope no longer contains a continuation decision, displacement rule or workload/resource gate; the approved course title is retained. `NOI`/`IOI` attempts, daily problem quotas and the internal `Prompt N` references are removed from the canonical catalogue.
+
+**Knowledge-architecture amendments.** The current-level table and mathematical baseline are removed. The public edition now states only that readiness is established against the subtopics and prerequisites, and that learner-specific evidence is maintained locally. The language sections no longer contain O/L examination-preparation wording, a displacement rule, a daily reading duration or a trial-evaluation node. `HUM-06.1` now states a general A1 entry level rather than a diagnostic of an individual's prior knowledge.
+
+**Preserved academic content.** The eight mandatory domains, four management streams, Q's supporting status and approximate 60/40 hardware/software target, all 45 course codes and entries, all 52 knowledge areas and 277 subtopic nodes, the prerequisite relationships and the coverage/consistency audit remain in place. The amendment removes learner-specific operating detail, not academic architecture.
+
+**Publication-policy corrections.** Policy §4 now distinguishes the public academic documents from the local operating record. Policy §8 records the actual four published pages, `release_enabled: true` and the `main`-only Pages workflow; the stale “three pages / release disabled / no deployment workflow” statements are removed. Root `README.md` and the migration-plan status table are corrected to the same state.
+
+**Checks.**
+
+```
+python scripts/test_prepare_site.py -v
+python scripts/check_rendering.py
+prepare_site.py --mode preview
+zensical build --clean
+verify_outputs.py preview
+check_site_qa.py
+prepare_site.py --mode release
+verify_outputs.py release
+check_site_qa.py
+git diff --check
+```
+
+Results: 12/12 tests passed; rendering passed; preview staged 4 pages and QA passed for 5 generated pages; release staged 4 pages and QA passed for 5 generated pages; `git diff --check` clean.
+
+**Still outstanding.** The already-published Overview still says “early prototype”; the already-published academic-framework edition still contains the A2/daily-reading/optional-trial wording and the statement that production deployment has not been authorised. Changing either page changes its approved hash, so both need a fresh publication approval. The published About page also says personal starting-level diagnostic records are not reproduced; that remains true for the two amended editions, but the course specifications and learning materials were outside this targeted pass and may still contain learner-specific readiness language. Their hash references to the catalogue and knowledge architecture identify the pre-sanitisation academic revisions; the canonical documents now carry an editorial note that no course code, scope, knowledge node or prerequisite edge changed.
+
+**Manual checks.** Mobile layout, colour contrast, keyboard use and screen-reader output were not re-inspected for the two drafts.
+
+## Publication approval — 2026-12-05
+
+The programme owner approved publication of the two amended editions. The manifest now records both as `publish`, and both appear in the Programme navigation.
+
+Approved edition hashes:
+
+```
+website/editions/course-catalogue.md
+sha256: 7625997e39fb8d7af60d2b4cc8ff0371c72e633d54542eec1f5327ca93b9cdcf
+
+website/editions/knowledge-architecture.md
+sha256: 100a2a798e56a481d5aa3d4fa0ee905b43bb6728257169e8ebcf290b5e05d855
+```
+
+**Checks.**
+
+```
+python scripts/test_prepare_site.py -v
+python scripts/check_rendering.py
+prepare_site.py --mode preview
+zensical build --clean
+verify_outputs.py preview
+check_site_qa.py
+prepare_site.py --mode release
+zensical build --clean
+verify_outputs.py release
+check_site_qa.py
+git diff --check
+```
+
+Results: 12/12 tests passed; rendering passed; preview staged 6 pages and QA passed for 7 generated pages; release staged 6 pages and QA passed for 7 generated pages; `git diff --check` clean. The release hash check passed for all six manifest entries.
+
+**Not performed.** No commit, push, or GitHub Pages deployment was performed. The repository working tree contains the publication changes; deployment still requires committing and pushing to `main`.
+
+**Still outstanding.** The already-published Overview still says “early prototype,” and the already-published academic-framework edition still contains the A2/daily-reading/optional-trial wording and the stale deployment statement. Changing either page changes its approved hash, so both need a fresh publication approval. Mobile layout, colour contrast, keyboard use and screen-reader output were not re-inspected for the newly published editions.

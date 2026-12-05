@@ -137,7 +137,7 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 | `templates/laboratory-template.md` | **Approved 2026-12-03 — Prompt 5.** Laboratory/experimental activity, safety, procedure, data, uncertainty and self-check. |
 | `templates/project-template.md` | **Approved 2026-12-03 — Prompt 5.** Requirements-led design/project brief, verification, deliverables and performance-band rubric. |
 | `templates/assessment-template.md` | **Approved 2026-12-03 — Prompt 5.** Outcome-mapped task, marks, answer/self-check, reproducibility and coverage. |
-| `degree/knowledge-architecture.md` | **Approved 2026-12-03 — Prompt 6.** Eight-domain knowledge graph: 52 areas, 277 subtopic nodes and 678 direct dependency edges; includes the recorded starting-level baseline. |
+| `degree/knowledge-architecture.md` | **Approved 2026-12-03 — Prompt 6.** Eight-domain knowledge graph: 52 areas, 277 subtopic nodes and 678 direct dependency edges. Learner-specific readiness evidence is maintained separately in a local, untracked operating record. |
 | `degree/course-catalogue.md` | **Approved 2026-12-04 — Prompt 7.** 45 courses (44 required, one optional); all 52 knowledge areas and 277 subtopic nodes mapped; seven Level 400 courses. It has 66 prerequisite edges, zero corequisites and 12 recommended-preparation relationships. CPE-402 requires CPE-201 only. PC-05 resolved the scope-dependent gates and restored necessary foundations. No MIT course mapping is adopted. |
 | `degree/prerequisite-graph.md` | **Approved 2026-12-04 — Prompt 8.** The exact graph was regenerated from the approved catalogue revision; the edge-by-edge audit and Mermaid diagram match all 66 prerequisite edges. All six checks PASS. There are zero corequisites, 12 recommended-preparation relationships, no dangling references, cycles or redundant edges. PC-01 through PC-05 are resolved. The only 10-edge path ends at DES-401. |
 | `governance/02-course-generation-standard.md` | **Assembled and approved 2026-12-03.** Complete course-generation standard, §§1–13, concatenating approved Parts 1–6. | 
@@ -155,7 +155,7 @@ excluded as a source by `sources/prompts-history.md`; it is reference reading on
 The Curriculum Bible outline and full normative text are approved; the full-text approval applies to revision `draft-2` and is recorded in `governance/00-curriculum-bible.md`. Its §11 defines scoped authority and revision dependencies; §12 records the approval gate. The academic framework, curriculum architecture, four-stream architecture and Prompt 6 knowledge architecture are approved. All six parts of the course-generation standard (§§1–13) are approved and assembled in `governance/02-course-generation-standard.md`. All five canonical Prompt 5 templates were approved by the programme owner on 2026-12-03. Prompt 7's 45-course catalogue and Prompt 8's prerequisite graph were explicitly approved by the programme owner on 2026-12-04. The approved catalogue and regenerated graph contain 66 prerequisite edges, zero corequisites and 12 recommended-preparation relationships; all six graph checks pass, and no dangling references, cycles or redundant edges remain. PC-01 through PC-05 are resolved. The four-stage curriculum map was approved on 2026-12-04 as revision `0.1.1`. The 45 course-specific Stage 1–5 baselines are present under degree/course-specifications/. Five have lifecycle status developing; MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203 and PHY-201 have Stage 6 packages but remain planned pending owner approval of a transition; 31 remain planned. Stage 7 assessments, formal Stage 8 audits and programme-owner approval are outstanding. The detailed degree plan follows sufficiently complete course-definition work.
 
 
-**Separate publication status:** `website/publication-policy.md` was approved on 2026-12-04. The three public pages hold publication approval of the same date; production deployment runs only from `main` through the Pages workflow. Academic approval of a curriculum document does not approve a website edition.
+**Separate publication status:** `website/publication-policy.md` was approved on 2026-12-04. Six published pages hold publication approval; production deployment runs only from `main` through the Pages workflow. Academic approval of a curriculum document does not approve a website edition.
 ---
 
 ## Repository map
@@ -277,16 +277,16 @@ forward:
 
 ---
 
-## Website prototype
+## Website publication layer
 
-A Zensical-based website prototype is being developed separately from the canonical curriculum records.
+The Zensical-based website is a curated public edition, separate from the canonical curriculum records. It is live at `https://bitstream8086.github.io/comp-eng/`.
 
 - `website/publication-policy.md` defines the default-deny publication rules and the two separate academic/publication approvals.
-- `website/migration-plan.md` sets out the approved phased path to a deployed GitHub Pages site; it authorises no deployment until its gates pass.
-- `website/publication-manifest.yml` is the explicit page allowlist. It currently contains three publication-approved entries (the overview, About page and academic-framework edition, all approved 2026-12-04); production release is disabled.
-- `website/pages/` contains the prototype overview and about pages.
+- `website/migration-plan.md` records the phased path and gates used for the live deployment.
+- `website/publication-manifest.yml` is the explicit page allowlist. It currently contains six publication-approved entries: the overview, About page, academic-framework edition and curriculum-architecture edition, approved 2026-12-04; and the course-catalogue and knowledge-architecture editions, approved 2026-12-05. Production release is enabled.
+- `website/pages/` contains the authored public pages.
 - `scripts/prepare_site.py` stages only allowlisted Markdown pages into the generated documentation directory.
 - `zensical.toml` and `requirements-site.txt` configure the pinned Zensical build.
-- `.github/workflows/website-build.yml` validates preview builds only. It has no GitHub Pages deployment permissions and does not publish a live site.
+- `.github/workflows/website-build.yml` validates preview builds. `.github/workflows/pages.yml` builds and deploys release output from `main` only.
 
-The website is not live. Publication of canonical curriculum documents and production deployment require separate review and approval.
+Publication of canonical curriculum documents and production deployment require separate review and approval. All six published pages are live; the canonical documents remain separate from the website editions.

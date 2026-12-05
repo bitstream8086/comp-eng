@@ -1,23 +1,25 @@
 #!/usr/bin/env python3
 """Static pre-deployment QA for the generated site.
 
-Checks internal links, page metadata, the search index, publication-safety
-markers and the required independence statement. It cannot verify visual
-layout, contrast or keyboard behaviour; those remain manual checks.
+Checks internal links, page metadata, the search index, edition canonical and
+status markers, publication-safety markers and the required independence
+statement. It cannot verify visual layout, contrast or keyboard behaviour; those
+remain manual checks.
 """
 
 from __future__ import annotations
 
+import re
 import tomllib
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 
+import prepare_site as ps
 
-ROOT = Path(__file__).resolve().parents[1]
+
+ROOT = ps.ROOT
 SITE = ROOT / "site"
-EDITION = SITE / "programme" / "academic-framework" / "index.html"
-CANONICAL = "github.com/bitstream8086/comp-eng/blob/main/governance/00-academic-framework.md"
 SENSITIVE = (
     "LKR",
     "Rs.",
@@ -28,6 +30,19 @@ SENSITIVE = (
     "tracker.csv",
     "00-bible",
 )
+MISLEADING = (
+    "not publicly accessible",
+    "internal repository",
+)
+PROMPT = re.compile(r"\bPrompt \d+\b")
+CANONICAL_LINK = re.compile(
+    r"\((https://github\.com/bitstream8086/comp-eng/blob/main/[^)]+\.md)\)"
+)
+DRAFT_MARKERS = (
+    "Draft for review",
+    "Publication review pending",
+)
+APPROVED_MARKER = "Publication approved"
 
 
 class Page(HTMLParser):
@@ -87,6 +102,56 @@ def resolve(page_path: Path, link: str) -> Path | None:
     return resolved.with_suffix(".html")
 
 
+def output_path(destination: str) -> Path:
+    path = ps.destination_path(destination)
+    if path.name == "index.md":
+        return SITE.joinpath(*path.parent.parts, "index.html")
+    return SITE.joinpath(*path.parent.parts, path.stem, "index.html")
+
+
+def check_edition(
+    entry: dict, page_path: Path, page: "Page", failures: list[str]
+) -> None:
+    """Check publication metadata for a staged edition."""
+    source = entry.get("source")
+    if not isinstance(source, str) or not source.startswith("website/editions/"):
+        return
+
+    text = " ".join(page.text)
+    try:
+        source_text = (ROOT / source).read_text(encoding="utf-8")
+    except OSError:
+        failures.append(f"{source} could not be read for edition QA")
+        return
+
+    match = CANONICAL_LINK.search(source_text)
+    if not match:
+        failures.append(f"{source} has no canonical-source link")
+        return
+    canonical = match.group(1)
+    if canonical not in page.links:
+        failures.append(f"{page_path.relative_to(SITE)} lacks its canonical-source link")
+
+    for marker in MISLEADING:
+        if marker in text.lower():
+            failures.append(
+                f"{page_path.relative_to(SITE)} contains misleading marker {marker!r}"
+            )
+    if PROMPT.search(text):
+        failures.append(f"{page_path.relative_to(SITE)} contains internal prompt jargon")
+
+    if entry.get("decision") == "publish":
+        if APPROVED_MARKER not in text:
+            failures.append(
+                f"{page_path.relative_to(SITE)} lacks a publication approval marker"
+            )
+        for marker in DRAFT_MARKERS:
+            if marker in text:
+                failures.append(
+                    f"{page_path.relative_to(SITE)} still contains {marker!r}"
+                )
+
+
 def main() -> int:
     if not (SITE / "index.html").is_file():
         raise SystemExit("Build the site before running QA.")
@@ -121,14 +186,28 @@ def main() -> int:
     if not (SITE / "404.html").is_file():
         failures.append("404.html is missing")
 
-    if not EDITION.is_file():
-        failures.append("the academic-framework edition is not built")
+    try:
+        manifest = ps.load_manifest()
+    except ps.PublicationError as exc:
+        failures.append(f"the publication manifest could not be loaded: {exc}")
     else:
-        edition_text = " ".join(parsed[EDITION].text)
-        if CANONICAL not in edition_text and not any(
-            CANONICAL in link for link in parsed[EDITION].links
-        ):
-            failures.append("the edition lacks its canonical-source link")
+        for entry in manifest["entries"]:
+            if not isinstance(entry, dict):
+                failures.append("a publication manifest entry is not a mapping")
+                continue
+            destination = entry.get("destination")
+            try:
+                page_path = output_path(destination)
+            except ps.PublicationError as exc:
+                failures.append(f"invalid manifest destination {destination!r}: {exc}")
+                continue
+            if page_path not in parsed:
+                if entry.get("decision") == "publish":
+                    failures.append(
+                        f"{page_path.relative_to(SITE)} is missing for a publish entry"
+                    )
+                continue
+            check_edition(entry, page_path, parsed[page_path], failures)
 
     for name in ("index.html", "about/index.html"):
         page = SITE / name

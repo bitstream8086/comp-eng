@@ -5,3 +5,4 @@ __pycache__/
 site/
 website/site-docs/
 .tools/
+degree/operating-notes.local.md

@@ -2,6 +2,8 @@
 
 **Status:** Approved 2026-12-04. This policy governs website publication and release.
 
+**Revision:** 2026-12-05 — current-scope and canonical-record wording corrected; the course-catalogue and knowledge-architecture editions were publication-approved. The publication gates are unchanged.
+
 ## 1. Purpose
 
 The website is a curated public edition of the Computer Engineering curriculum project. The Git repository remains the canonical working record. The website is not a mirror of the repository and must never be built by copying whole directories.
@@ -39,7 +41,7 @@ The following are not website content by default:
 - Templates, internal generation standards, and governance documents until their public value, context, and publication rights have been reviewed.
 - Secrets, credentials, private contact details, or any information that should not be made permanently public.
 
-The current knowledge architecture contains a learner-specific starting-level baseline and must not be copied directly to the site. The current course catalogue holds academic approval (2026-12-04) but no publication approval; it is not eligible for publication until separately reviewed.
+The current knowledge architecture and course catalogue are public academic documents. Learner-specific operating detail is maintained in a local, untracked operating record and is not part of those public academic documents. The current course catalogue holds academic approval (2026-12-04), and its public edition holds publication approval (2026-12-05).
 
 ## 5. Manifest requirements
 
@@ -52,7 +54,7 @@ The manifest is the only publication allowlist. Every entry must name:
 
 Duplicate destinations, path traversal, symbolic-link sources, wildcard entries, and sources outside the approved authoring directories must fail the build.
 
-The production-release switch remains false until the website and its contents have been reviewed as a whole. A release build must fail closed when this switch is false or when an approved content hash no longer matches.
+The production-release switch was enabled only after the website and its contents were reviewed as a whole. A release build must fail closed when this switch is false or when an approved content hash no longer matches.
 
 ## 6. Preview and production separation
 
@@ -65,7 +67,7 @@ A production deployment requires a later, separately reviewed change that:
 - Does not deploy pull-request builds.
 - Records approval of the exact release contents.
 
-The current prototype has no deployment workflow and no Pages write permissions.
+The Pages workflow is restricted to `main`, uses the `github-pages` environment with `pages: write` and `id-token: write`, and does not deploy pull-request builds.
 
 ## 7. Change control
 
@@ -81,4 +83,6 @@ Remove a page from the manifest when its publication approval is withdrawn. A ge
 
 ## 8. Current scope
 
-The prototype contains two newly authored pages (an overview and an explanation of the publication model) and one sanitised public edition of the academic framework. All three hold publication approval dated 2026-12-04. Production deployment is authorised through the Pages workflow, which runs only from `main` and deploys only entries recorded as `publish`. The course catalogue and prerequisite graph hold academic approval dated 2026-12-04; that does not authorise publication.
+The published site contains six pages: the overview, About, the academic-framework edition, the curriculum-architecture edition, the course-catalogue edition and the knowledge-architecture edition. The first four hold publication approval dated 2026-12-04; the course-catalogue and knowledge-architecture editions hold publication approval dated 2026-12-05. Production deployment is authorised through the Pages workflow, which runs only from `main` and deploys only entries recorded as `publish`.
+
+The course catalogue and knowledge architecture hold academic approval dated 2026-12-04 and 2026-12-03 respectively. Their public editions now also hold publication approval dated 2026-12-05.

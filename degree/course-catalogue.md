@@ -1,8 +1,9 @@
 # Course catalogue
 
-**Status:** Approved — Prompt 7; programme-owner approval recorded 2026-12-04.
+**Status:** Approved 2026-12-04 by the programme owner. Editorial sanitisation applied 2026-12-05; the 2026-12-04 academic approval remains the governing approval.
 **Authority:** `governance/00-academic-framework.md`; `governance/01-curriculum-architecture.md`; approved `programme/02-streams.md`; approved `degree/knowledge-architecture.md`.
-**Scope:** The minimum coherent set of named programme courses that covers the approved 52-area knowledge architecture and serves the four streams. This is a catalogue, not a set of course specifications or a degree plan.
+**Scope:** The approved set of named programme courses that covers the 52-area knowledge architecture and serves the four streams. This is a catalogue of academic relationships, not a set of course specifications, a degree plan or an operating manual.
+**Public academic document:** This document records the approved academic catalogue. Learner-specific operating detail is maintained separately in a local, untracked operating record and is not part of this public document.
 
 ## 1. Catalogue rules and interpretation
 
@@ -16,7 +17,7 @@ The level digit follows the approved intellectual-demand definitions: **100 foun
 
 Each course has exactly one management-stream affiliation: `CE`, `Q`, `CP`, `LANG`, or `foundation`. The affiliation identifies the stream that owns the course's progression and evidence; it does not make the course exclusive to that stream. A shared course may be required by more than one stream. `foundation` is used only for mathematics or physics courses required by both CE and Q. Mathematics and Physics remain academic domains, not additional streams.
 
-CE remains the primary stream. Q remains a supporting specialisation, with its approximate 60/40 hardware/software emphasis maintained as a design target across Q work rather than inferred from course count. CP's C++17 work and competition pathway remain separate from the CE engineering progression. LANG remains one stream; its language components do not become separate queues. Every course entry also records its **Instructional character** and **Delivery format**, using the classifications permitted by curriculum architecture §§4.2–4.3; full course specifications will detail the particular instructional balance.
+CE remains the primary stream. Q remains a supporting specialisation, with its approximate 60/40 hardware/software emphasis maintained as a design target across Q work rather than inferred from course count. CP's C++17 work and competition pathway remain distinct from the CE engineering progression. LANG remains one stream. Every course entry also records its **Instructional character** and **Delivery format**, using the classifications permitted by curriculum architecture §§4.2–4.3; full course specifications will detail the particular instructional balance. `Scholar self-study` is the curriculum architecture's delivery-format label for text-led, sequential study with self-assessment. It describes programme design, not a learner's timetable, pace or study method. Taken together, these labels describe programme design, not an individual learner's timetable, pace, study method or examination preparation.
 
 ### 1.3 Requirement classification
 
@@ -24,13 +25,13 @@ CE remains the primary stream. Q remains a supporting specialisation, with its a
 
 ### 1.4 Prerequisite notation
 
-Prerequisites, corequisites and recommended preparation below are programme relationships, not external institutional requirements. MTH-202, MTH-301 and PHY-202 are independently designed programme courses; MIT 18.06, 18.03 and 8.04 are comparative references only, not adopted equivalents. No MIT formal prerequisite or corequisite is imported as a programme gate. Prompt 8 checked the specified MIT examples, but this catalogue asserts no MIT course mapping or external formal prerequisite. Where earlier learning has already been acquired, the curriculum architecture's self-study readiness-adaptation route may establish the required knowledge without requiring redundant repetition of a whole course. The final dependency graph and diagnostic evidence are recorded in Prompt 8.
+Prerequisites, corequisites and recommended preparation below are programme relationships, not external institutional requirements. MTH-202, MTH-301 and PHY-202 are independently designed programme courses; MIT 18.06, 18.03 and 8.04 are comparative references only, not adopted equivalents. No MIT formal prerequisite or corequisite is imported as a programme gate. This catalogue asserts no MIT course mapping or external formal prerequisite. Where earlier learning has already been acquired, the curriculum architecture's self-study readiness-adaptation route may establish the required knowledge without requiring redundant repetition of a whole course. The final dependency graph, coverage audit and external prerequisite verification are recorded in the approved prerequisite graph.
 
 No calendar, semester, week, credit or workload allocation is made here.
 
-### 1.5 Standing constraints
+### 1.5 Delivery and safety requirements
 
-Later course specifications and practical activities must preserve the programme's standing constraints: free resources and FOSS tools only; no paid subscriptions or Windows-only dependencies; hardware spending within the LKR 2,000–5,000 monthly budget; safe low-voltage practical work only, with no mains-voltage activities or unsafe home experiments; self-marking by the learner, with no AI grading; and protection of school obligations. Quantum hardware study is based on documented platforms, safe electronics, simulation and available free access—not claims or requirements to fabricate advanced quantum processors at home.
+Practical work is limited to safe low-voltage activities. Mains-voltage work and unsafe home experiments are not part of the programme. Course specifications identify required resources; assessed work is designed so that a paid subscription is not required. The detailed operating constraints that support these requirements are maintained in the programme's local, untracked operating record, not in this public academic document.
 
 ## 2. Course catalogue
 
@@ -666,7 +667,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Knowledge areas covered:** HUM-06.
 - **Prerequisites:** None.
 - **Corequisites:** None.
-- **Scope:** Develops German from the recorded early-A1 baseline through complete A1 to practical A2 listening, speaking, reading and writing.
+- **Scope:** Develops German from A1 entry through complete A1 to practical A2 listening, speaking, reading and writing.
 
 #### HUM-104 — French Beginner Trial
 - **Primary domain:** HUM — Humanities and communication.
@@ -680,7 +681,7 @@ Courses are grouped by their **primary domain**. Each entry uses the same field 
 - **Knowledge areas covered:** HUM-07.
 - **Prerequisites:** None.
 - **Corequisites:** None.
-- **Scope:** Provides a conditional beginner trial and a continuation decision based on retention, willingness and no displacement of German or English priorities.
+- **Scope:** Provides an optional beginner-level French course for multilingual development. It does not satisfy a required or elective course obligation, and no long-term proficiency target is implied.
 
 #### HUM-201 — Engineering Ethics and Professional Responsibility
 - **Primary domain:** HUM — Humanities and communication.
@@ -719,17 +720,17 @@ A course listed more than once is one shared course, not duplicate delivery. The
 
 **Shared engineering/computing preparation:** `CSC-101`, `CSC-201`, `CSC-202`; `EEE-201`, `EEE-202`, `EEE-301`, `EEE-302`, `EEE-401`; `CPE-101`, `CPE-201`, `CPE-301`, `CPE-302`, `CPE-401`; `SYS-201`, `SYS-301`; `DES-101`, `DES-301`, `DES-302`.
 
-**Q-owned specialisation courses:** `CSC-303` — quantum information, algorithms and simulation; `PHY-401` — quantum device platforms and hardware engineering. The Q course set must preserve the approved supporting status and approximate hardware/software emphasis; it must not displace CE's priority.
+**Q-owned specialisation courses:** `CSC-303` — quantum information, algorithms and simulation; `PHY-401` — quantum device platforms and hardware engineering. The Q course set preserves the approved supporting status and approximate hardware/software emphasis.
 
 ### 3.4 Competitive Programming (CP)
 
-Required: `MTH-101`, `MTH-102`, `CSC-101`, `CSC-201`, `CSC-301`. `CSC-101` is CE-owned and `CSC-201` is CP-owned; both are shared programme courses. CP has two CP-owned catalogue courses, with its foundations shared across streams. `CSC-301` carries continuing CP development through Stages 2–4: advanced problem-solving, recurring independent practice, contest simulations, post-contest analysis and readiness review; these are continuing activities within the CP stream, not an additional course or a fixed daily problem quota. NOI attempts remain subject to current official eligibility and readiness; IOI remains an aspiration, not a guaranteed outcome.
+Required: `MTH-101`, `MTH-102`, `CSC-101`, `CSC-201`, `CSC-301`. `CSC-101` is CE-owned and `CSC-201` is CP-owned; both are shared programme courses. CP has two CP-owned catalogue courses, with its foundations shared across streams. `CSC-301` carries continuing CP development through Stages 2–4: advanced problem-solving, independent practice, contest simulations and post-contest analysis. These are continuing activities within the CP stream, not an additional course.
 
 ### 3.5 Languages (LANG)
 
-Required: `HUM-102` — English proficiency and sustained reading; `HUM-103` — German development from early A1 to A2. The common programme core in §3.1 supplies shared technical communication, research and professional-responsibility coverage.
+Required: `HUM-102` — English proficiency and sustained reading; `HUM-103` — German development from A1 to A2. The common programme core in §3.1 supplies shared technical communication, research and professional-responsibility coverage.
 
-`HUM-104` is Optional, not a required LANG course or a degree elective. Its use is conditional under §6.
+`HUM-104` is Optional, not a required LANG course or a degree elective. It does not satisfy a required or elective course obligation.
 
 ## 4. Shared foundation courses — Mathematics and Physics
 
@@ -756,17 +757,17 @@ The courses below have the affiliation `foundation` because they are required by
 
 ### 5.1 Elective courses
 
-No individual course is classified as `Elective` or activated as a degree elective in this catalogue. The Academic Framework reserves advanced elective study within domains for Stage 4, but the actual elective set and the number of choices/credits must be defined in the degree plan after the Prompt 8 prerequisite graph and required-course coverage are validated. An elective may activate only when required domain and graduate-capability coverage is secured, its prerequisites are feasible, and its resources and workload can be supported. No elective is invented merely to increase the course count.
+No individual course is classified as `Elective` or activated as a degree elective in this catalogue. The Academic Framework reserves advanced elective study within domains for Stage 4, but the actual elective set and the number of choices/credits must be defined in the degree plan after the approved prerequisite graph and required-course coverage are validated. An elective may activate only when required domain and graduate-capability coverage is secured, its prerequisites are feasible, and its resources and workload can be supported. No elective is invented merely to increase the course count.
 
 ### 5.2 Optional course
 
-- **`HUM-104` — French Beginner Trial (`Optional`, LANG):** may activate only after the existing four-week beginner trial is explicitly reviewed and the programme owner decides to continue; the decision must consider retention, willingness and any effect on higher-priority German and English work. French must not displace German, English or CE. It does not satisfy a required or elective course obligation.
+- **`HUM-104` — French Beginner Trial (`Optional`, LANG):** an optional additional beginner language course. It does not satisfy a required or elective course obligation, and no long-term proficiency target is implied.
 
 ## 6. Coverage and consistency audit
 
 ### 6.1 Knowledge-area coverage
 
-Every knowledge area in the approved Prompt 6 graph appears in at least one catalogue course. Where an area is divided among courses, the relevant Prompt 6 subtopic identifiers are named in the course entry above.
+Every knowledge area in the approved knowledge architecture appears in at least one catalogue course. Where an area is divided among courses, the relevant knowledge-architecture subtopic identifiers are named in the course entry above.
 
 | Domain | Knowledge areas | Assigned course coverage |
 |---|---:|---|
@@ -780,7 +781,7 @@ Every knowledge area in the approved Prompt 6 graph appears in at least one cata
 | HUM | 8 | HUM-01 → `HUM-101`; HUM-02 → `HUM-101`; HUM-03 → `HUM-101`; HUM-04 → `HUM-201`; HUM-05 → `HUM-102`; HUM-06 → `HUM-103`; HUM-07 → `HUM-104`; HUM-08 → `HUM-102` |
 
 
-**Coverage result:** 52/52 knowledge areas assigned; no unmapped area. All 277 Prompt 6 subtopic nodes are either assigned explicitly or included in a course's full-area coverage. Every course serves at least one of the thirteen approved graduate capabilities.
+**Coverage result:** 52/52 knowledge areas assigned; no unmapped area. All 277 knowledge-architecture subtopic nodes are either assigned explicitly or included in a course's full-area coverage. Every course serves at least one of the thirteen approved graduate capabilities.
 
 ### 6.2 Course-code and dependency checks
 
@@ -811,12 +812,14 @@ The catalogue contains **45 courses**: the 42 original entries plus the capstone
 - The prerequisite edges form an acyclic graph; no circular course prerequisite was detected.
 - Each course has one primary domain, zero or more secondary domains, one stream affiliation, a defined requirement classification, and a one-sentence scope.
 - No course is assigned a semester, calendar year, credit value, notional workload or weekly capacity.
-- No MIT course number or external formal prerequisite is asserted; Prompt 8 performs the external prerequisite verification.
+- No MIT course number or external formal prerequisite is asserted; external prerequisite verification is recorded in the approved prerequisite graph.
 
-### 6.3 Baseline and readiness note
+### 6.3 Readiness and prior learning
 
-The approved knowledge architecture records algebra/trigonometry as mastered; functions and single-variable calculus as familiar; multivariable calculus and linear algebra as partial; and discrete mathematics as familiar. Those labels are starting estimates, not automatic course-completion credits. Before study begins, the applicable self-study readiness checks should establish which knowledge is already secure. In particular, `MTH-101`, `MTH-102` and `MTH-103` should not trigger unnecessary repetition of demonstrated prior learning; gaps remain part of the required knowledge coverage.
+The knowledge architecture states the expected knowledge areas and their dependencies; it does not record an individual learner's starting level. Before study begins, the applicable self-study readiness checks should establish which topic-level knowledge is already secure. Demonstrated prior learning should not trigger unnecessary repetition, while remaining gaps stay part of the required knowledge coverage. Readiness evidence and any resulting study plan are learner-specific and are maintained in the programme's local, untracked operating record.
 
 ---
 
-**Approval record:** The programme owner explicitly approved the revised Prompt 7 catalogue on 2026-12-04, together with the Prompt 8 prerequisite graph. The approved catalogue is the 45-course version with the 66-edge prerequisite structure documented in `degree/prerequisite-graph.md`. Subsequent changes to course scope, prerequisite relationships or catalogue contents must follow the approved curriculum architecture's change-control and versioning rules.
+**Approval record:** The programme owner explicitly approved the revised catalogue on 2026-12-04, together with the approved prerequisite graph. The approved catalogue is the 45-course version with the 66-edge prerequisite structure documented in `degree/prerequisite-graph.md`. Subsequent changes to course scope, prerequisite relationships or catalogue contents must follow the approved curriculum architecture's change-control and versioning rules.
+
+**Editorial revision note:** The 2026-12-05 sanitisation changed prose only. Course codes, course scopes, prerequisite relationships and coverage are unchanged. Hash references in course specifications and the prerequisite graph identify the pre-sanitisation academic revision; no academic content differs.

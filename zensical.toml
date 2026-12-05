@@ -44,6 +44,8 @@ nav = [
   { "Programme" = [
     { "Academic framework" = "programme/academic-framework.md" },
     { "Curriculum architecture" = "programme/curriculum-architecture.md" },
+    { "Course catalogue" = "programme/course-catalogue.md" },
+    { "Knowledge architecture" = "programme/knowledge-architecture.md" },
   ] },
   { "About" = "about.md" },
 ]

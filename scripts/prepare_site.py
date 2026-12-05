@@ -146,17 +146,21 @@ def navigation_paths(config_path: Path | None = None) -> set[str]:
 
 
 def check_navigation(destinations: set[str], config_path: Path | None = None) -> None:
-    """Require navigation and the manifest destinations to agree exactly."""
+    """Require navigation and the publishable destinations to agree exactly.
+
+    Preview entries are staged for inspection but need not appear in navigation;
+    navigation must never contain a page that a release build cannot stage.
+    """
     nav = navigation_paths(config_path)
     missing_pages = sorted(nav - destinations)
     missing_nav = sorted(destinations - nav)
     if missing_pages:
         raise PublicationError(
-            "Navigation entries have no staged page: " + ", ".join(missing_pages)
+            "Navigation entries have no publishable page: " + ", ".join(missing_pages)
         )
     if missing_nav:
         raise PublicationError(
-            "Staged pages are absent from navigation: " + ", ".join(missing_nav)
+            "Publishable pages are absent from navigation: " + ", ".join(missing_nav)
         )
 
 
@@ -223,6 +227,7 @@ def prepare(mode: str) -> int:
 
     prefixes = withheld_prefixes(manifest)
     staged: list[tuple[Path, PurePosixPath, str]] = []
+    publish_destinations: set[str] = set()
     seen_destinations: set[str] = set()
 
     for index, entry in enumerate(entries):
@@ -241,6 +246,8 @@ def prepare(mode: str) -> int:
         if destination_key in seen_destinations:
             raise PublicationError(f"Duplicate destination path: {destination.as_posix()}.")
         seen_destinations.add(destination_key)
+        if decision == "publish":
+            publish_destinations.add(destination.as_posix())
 
         reject_withheld(relative_parts(source, "source"), prefixes, str(source))
         source_path, content = source_file(source)
@@ -258,7 +265,7 @@ def prepare(mode: str) -> int:
     if not staged:
         raise PublicationError(f"No pages were eligible for the {mode} build.")
 
-    check_navigation({destination.as_posix() for _, destination, _ in staged})
+    check_navigation(publish_destinations)
 
     if OUTPUT.is_symlink():
         raise PublicationError(f"Generated documentation directory may not be a symlink: {OUTPUT}.")

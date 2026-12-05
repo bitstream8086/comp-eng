@@ -2,9 +2,9 @@
 
 **Public edition.** Derived from the knowledge architecture approved by the programme owner on 2026-12-03.
 
-**Publication status:** Draft for review — not yet publication-approved. This page is not yet published.
+**Publication status:** Publication approved 2026-12-05.
 
-**Canonical document:** [`degree/knowledge-architecture.md`](https://github.com/bitstream8086/comp-eng/blob/main/degree/knowledge-architecture.md). The canonical document is authoritative; this edition removes learner-specific starting-level diagnostic information and internal cross-references, and generalises or condenses some programme-specific detail. It does not add academic content.
+**Canonical document:** [`degree/knowledge-architecture.md`](https://github.com/bitstream8086/comp-eng/blob/main/degree/knowledge-architecture.md). The canonical academic document is public and authoritative; it is not itself a website publication. This edition is a presentation version: it omits internal cross-references and condenses some programme detail. It does not add academic content. Learner-specific operating records are maintained separately and are not part of this public edition.
 
 ---
 
@@ -12,7 +12,7 @@
 
 ## 1. Purpose and boundaries
 
-This document answers **what knowledge must exist, what it depends on, and what the learner's recorded starting position is**. It is the subject-matter map from which later curriculum design can derive teachable structures. It is not a list of courses.
+This document answers **what knowledge must exist and what it depends on**. It is the subject-matter map from which later curriculum design can derive teachable structures. It is not a list of courses.
 
 The architecture covers all eight mandatory academic domains:
 
@@ -49,15 +49,11 @@ Each knowledge area has a stable area identifier, such as `MTH-03`. Each subtopi
 
 A dependency is a knowledge requirement, not an assumed course order or calendar sequence. It must be justified by the concepts used. If a relationship is useful but not essential, it is not a prerequisite edge.
 
-### 2.2 Starting-level determination
+### 2.2 Readiness and prior learning
 
-The canonical document records a learner-specific starting-level baseline derived from `sources/clarification.md`. That baseline is deliberately omitted from this public edition: starting levels are personal diagnostic information and must be established by each learner against the subtopic lists and their prerequisites.
+This public architecture specifies the knowledge areas, subtopics and dependencies only. It does not state or imply any particular starting level, and it does not publish an individual learner's readiness results.
 
-The public architecture therefore specifies the knowledge areas, subtopics and dependencies only. It does not state, imply or require any particular starting level. A learner (or an instructor) determines readiness against the subtopic lists using the programme's self-study readiness-adaptation route.
-
-### 2.3 Baseline evidence
-
-Baseline evidence and the resulting starting-level labels are learner-specific and are not part of this public edition. They remain in the canonical document and in the learner's own records.
+Prior learning is established through the programme's self-study readiness-adaptation route against the subtopic lists and their prerequisites. A claim of prior knowledge does not waive a prerequisite: the relevant topic-level knowledge must be demonstrated before dependent progression is treated as satisfied. Readiness evidence and any resulting study plan are learner-specific and are maintained in the programme's local, untracked operating record.
 
 ## 3. Cross-domain dependency overview
 
@@ -717,7 +713,7 @@ HUM develops the ability to communicate accurately, reason from evidence, invest
 
 ### HUM-05 — English proficiency and technical register
 
-**Programme role:** Improve speaking fluency, pronunciation, natural phrasing, writing craft, grammar, syntax, precision and contextual vocabulary. This is proficiency development, not O/L English Language examination preparation.
+**Programme role:** Improve speaking fluency, pronunciation, natural phrasing, writing craft, grammar, syntax, precision and contextual vocabulary for academic and technical communication.
 
 | Subtopic node | Knowledge required | Direct prerequisites |
 |---|---|---|
@@ -729,33 +725,33 @@ HUM develops the ability to communicate accurately, reason from evidence, invest
 
 ### HUM-06 — German language
 
-**Programme role:** Progress from the reported early-A1 starting point toward independent everyday communication at A2. German has priority over French.
+**Programme role:** Develop independent everyday communication at A2 in German, from an A1 entry level.
 
 | Subtopic node | Knowledge required | Direct prerequisites |
 |---|---|---|
-| HUM-06.1 | Core A1 grammar and vocabulary; present tense; articles; basic cases; word order; everyday phrases | Existing early-A1 knowledge; verify through diagnostic |
+| HUM-06.1 | Core A1 grammar and vocabulary; present tense; articles; basic cases; word order; everyday phrases | A1 entry level; established before A2 work begins |
 | HUM-06.2 | A1 completion; accusative and dative use; modal and separable verbs; questions and negation; everyday past reference | HUM-06.1 |
 | HUM-06.3 | A2 sentence structure; subordinate clauses; conjunctions; Perfekt and other required everyday tense use | HUM-06.2 |
 | HUM-06.4 | A2 listening and speaking; everyday conversation; response to familiar questions and situations | HUM-06.2, HUM-06.3 |
 | HUM-06.5 | A2 reading and writing; coherent paragraphs, messages and summaries; correction of recurring grammar errors | HUM-06.2, HUM-06.3, HUM-08.1 |
 | HUM-06.6 | Self-checking against official CEFR-aligned sample material and demonstrating A2-level ability | HUM-06.4, HUM-06.5 |
 
-The approved LANG constraints remain in force: no Nicos Weg and no flashcards. Learning evidence comes from comprehension, contextual vocabulary, listening, speaking, writing and self-checking.
+Learning evidence comes from comprehension, contextual vocabulary, listening, speaking, writing and self-checking.
 
 ### HUM-07 — French language
 
-**Programme role:** Conditional beginner trial only. It must not displace German or English, and no long-term proficiency target is implied.
+**Programme role:** Optional beginner course. No long-term proficiency target is implied.
 
 | Subtopic node | Knowledge required | Direct prerequisites |
 |---|---|---|
 | HUM-07.1 | Introductory sound/spelling correspondences; greetings; introductions; basic classroom and everyday expressions | None within this graph |
 | HUM-07.2 | Foundational A1 patterns; common verbs; articles; questions; negation; simple present-tense statements | HUM-07.1 |
 | HUM-07.3 | Short introductory listening, speaking and writing; simple unscripted exchange | HUM-07.1, HUM-07.2 |
-| HUM-07.4 | Trial evaluation: retention, willingness to continue and effect on German and English priorities | HUM-07.1, HUM-07.2, HUM-07.3, LANG priority rules |
+| HUM-07.4 | Optional-course consolidation: short reading, listening and writing review; self-check of beginner outcomes | HUM-07.1, HUM-07.2, HUM-07.3 |
 
 ### HUM-08 — Sustained and critical reading
 
-**Programme role:** Maintain the approved daily reading habit and develop comprehension of literary, argumentative and technical material.
+**Programme role:** Develop comprehension of literary, argumentative and technical material.
 
 | Subtopic node | Knowledge required | Direct prerequisites |
 |---|---|---|
@@ -765,7 +761,7 @@ The approved LANG constraints remain in force: no Nicos Weg and no flashcards. L
 | HUM-08.4 | Technical reading; definitions, diagrams, equations, methods, results and limitations | HUM-08.1, HUM-01.2, HUM-03.5 |
 | HUM-08.5 | Summarising, synthesising and discussing what has been read, with evidence from the text | HUM-08.2, HUM-08.3, HUM-08.4, HUM-01.1 |
 
-The daily reading routine remains 15 minutes. The graph defines comprehension and synthesis knowledge; it does not create a diary, checklist or additional stream.
+The graph defines comprehension and synthesis knowledge; it does not create a diary, checklist or additional stream.
 
 ---
 
@@ -796,8 +792,8 @@ These paths show how knowledge from several domains combines into the capabiliti
 5. **Prerequisites are knowledge-based.** Each direct dependency identifies the specific prior concepts. No edge exists solely because a topic is conventionally taught earlier.
 6. **The graph must remain acyclic.** A future edit must not create a circular dependency. When a topic is mutually informative with another, identify the actual minimum prerequisite and treat the other connection as a related or reinforcing relationship rather than a circular gate.
 7. **Recommended exposure is not a prerequisite.** A useful prior topic must not become a hard gate unless the later topic cannot be learned to the required depth without it.
-8. **Self-study readiness may establish prior knowledge.** The approved curriculum architecture's readiness-adaptation rule applies; a diagnostic can establish internal readiness but does not claim external course credit.
-9. **No unapproved baseline is assumed.** The status labels are planning estimates. Later readiness checks must verify topic-level knowledge before a dependent progression is treated as satisfied.
+8. **A readiness check may establish prior knowledge.** The approved curriculum architecture's readiness-adaptation rule applies; a check can establish internal readiness but does not claim external course credit.
+9. **No unverified prior knowledge is assumed.** Later readiness checks must verify topic-level knowledge before a dependent progression is treated as satisfied.
 10. **Depth follows the Academic Framework.** Knowledge must support the thirteen graduate capabilities and the five governing principles. A topic is not complete merely because its name appears in this graph.
 11. **Theory and implementation remain connected.** Technical knowledge must eventually be evidenced through an appropriate explanation and artefact, measurement, proof, analysis or other checkable output.
 12. **No course or semester decisions are made here.** Course identities, course groupings, academic stages and degree planning remain downstream decisions.
@@ -817,6 +813,6 @@ These decisions must use this knowledge architecture without treating its area i
 
 ---
 
-**Approval record:** Prompt 6 was approved by the programme owner on 2026-12-03. This approved knowledge architecture is the authoritative coverage basis for Prompt 7's course catalogue. Its approval does not assign courses, semesters or a degree plan.
+**Approval record:** The knowledge architecture was approved by the programme owner on 2026-12-03. This approved knowledge architecture is the authoritative coverage basis for the course catalogue. Its approval does not assign courses, semesters or a degree plan.
 
-**Canonical source and revision.** This public edition is derived from the approved knowledge architecture in the project repository. If this page and the canonical document differ, the canonical document governs. Publication review pending.
+**Canonical source and revision.** This public edition is derived from the approved knowledge architecture in the project repository. If this page and the canonical document differ, the canonical document governs. Publication approved 2026-12-05.
