@@ -37,6 +37,8 @@ Every template must visibly separate three layers. This is the prerequisite for 
 | **Authoring** | Identity tables, version/status, credit breakdown, prerequisite records, QA audits, revision history, shared record | No (or admin-only) | `[authoring]` |
 | **Governance** | `governance/...` references, section numbers, standard citations | No | `[governance]` |
 
+**Step 2.0 — Version bump.** This restructure changes the template structure such that courses built under v1.0.0 templates are not equivalent to courses built under the new templates. Bump `course-template.md`, `unit-template.md`, `laboratory-template.md`, `project-template.md`, and `assessment-template.md` from 1.0.0 to 2.0.0. Courses built before the restructure retain their v1.0.0 label. Courses built after carry v2.0.0. The generation standard is updated to reference v2.0.0 templates only.
+
 ### 2.1 Implementation steps
 
 - **Step 2.1** — Add a layer tag to every field in all five templates. Use a consistent prefix: `<!-- layer: learner -->`, `<!-- layer: authoring -->`, `<!-- layer: governance -->` as HTML comments before each field or section.
@@ -78,6 +80,12 @@ The unit template's §5.1 lists ten instructional functions as *location referen
 - [ ] Every session record has `next_session` and `previous_session` URL pointers.
 - [ ] A generator can produce a complete session page from the template without inventing content.
 
+### 3.6 Session storage contract
+
+> **Session storage contract.** A unit record contains exactly one `session_content` block per session, embedded within the unit file under a `### Session Uxx-Syy: [title]` sub-heading. Instructional prose is written inline as Markdown. Video and external resources are referenced by Resource ID (per §11 of the course template) rather than embedded. Worked examples are written inline. Practice exercises and their feedback are written inline, with answers in a `!!! note` admonition. No session content lives outside the unit file.
+
+This is a commitment the rest of the plan depends on. Without it, "session content" is a name, not a contract. The generator cannot make per-course decisions about storage format — the contract must be stated in the template.
+
 ---
 
 ## 4. Navigation and sequencing declarations
@@ -91,7 +99,7 @@ Coursera-style traversal requires explicit navigation data. Currently, sequence 
   welcome → U01 → U01 sessions (S01–S04) → assessment A-01 → U02 → U02 sessions (S01–S03) → assessment A-02 → … → final assessment → completion
   ```
   This is what the generator uses to build the sidebar and "next" buttons.
-- **Step 4.2** — **Course template:** Add `welcome` section (learner layer) — first-person introduction, expected path, expected time (bounded, not per-minute), explicit "start here: U01-S01" pointer.
+- **Step 4.2** — **Course template:** Add `welcome` section (learner layer) — first-person introduction, expected path, and an output-based scope signal (number of units, sessions, assessments, and artefact deliverables the learner will produce). Do not state a time estimate of any form (no "60 hours," "3 weeks," "about a month"). State scope as: "This course is six units, eighteen sessions, four assessments, and two artefacts." The scope signal gives planning information without a clock target, which is both constraint-compliant and more accurate than a time estimate.
 - **Step 4.3** — **Course template:** Add `completion` section (learner layer) — summary of what the learner can now do (mapped to course outcomes), evidence they should have produced, next steps (next course, portfolio entry, or congratulations).
 - **Step 4.4** — **Unit template:** Add `module_overview` section (learner layer) — outcomes, session list with titles, assessment summary, "begin session 1" button. This is the opening screen of the module.
 - **Step 4.5** — **Unit template:** Convert "Previous/Following unit" from descriptive text to navigable URL pointers (`previous_unit`, `next_unit`).
@@ -107,6 +115,10 @@ Coursera-style traversal requires explicit navigation data. Currently, sequence 
   After U02 + U03: assessment A-03 (cumulative)
   ```
 - **Step 4.10** — Add a **cross-course sequence check** to the course template's QA section: verify every session has a `next_session` that exists, every unit's `next_unit` matches the previous unit's `following_unit`, every assessment's `sequence_position` matches the course map, and total session count matches sum of per-unit counts.
+
+- **Step 4.11 — Build-time sequence validation.** The site build must run a validation pass over every rendered course that verifies: (a) every `next_session` pointer resolves to an existing page; (b) every `previous_session` pointer resolves; (c) every `next_unit` matches the previous unit's `following_unit`; (d) the total session count in `course_map` equals the sum of session counts across units; (e) every assessment's `sequence_position` matches the position it holds in the course map. Any failure aborts the build. This is the only way the sequence can be guaranteed — a checklist that says "verify X" is a wish; a build step that fails on broken pointers is a guarantee.
+
+- **Step 4.12 — Template consistency check.** After all templates are updated, verify: (a) the session count declared in course-template's `course_map` example matches the session record format in unit-template; (b) the assessment placement declared in course-template's `course_map` example matches the `sequence_position` schema in assessment-template; (c) the layer tags are applied consistently across all five templates (no field with a different layer in different templates for the same concept).
 
 ### 4.2 Acceptance criteria
 
@@ -124,18 +136,21 @@ These changes make the templates reliably fillable by AI agents.
 
 ### 5.1 Implementation steps
 
-- **Step 5.1** — **YAML front matter:** Add to all five templates:
-  ```yaml
-  ---
-  title: [Template name]
-  description: [One-line purpose]
-  nav_order: [integer]
-  status: [lifecycle status]
-  version: [MAJOR.MINOR.PATCH]
-  canonical_source: [repository path]
-  layer: [learner|authoring|governance]
-  ---
+- **Step 5.1a — Declare the front-matter schema.** At the top of each template, add an HTML comment block declaring the required YAML fields for filled instances:
+  ```html
+  <!-- FRONT MATTER SCHEMA (required in every instance):
+  title: string (required)
+  description: string (1-2 sentences, required)
+  canonical_source: repository path (required)
+  status: lifecycle status (required)
+  version: MAJOR.MINOR.PATCH (required)
+  nav_order: integer (required)
+  layer_visibility: { learner: [sections], authoring: [sections] } (required)
+  -->
   ```
+  The template file itself does not have front matter — it has a schema comment.
+
+- **Step 5.1b — Require front matter in every instance.** State that a filled template must begin with a YAML front-matter block conforming to the schema. The generator validates it before rendering.
 - **Step 5.2** — **HTML comments for instructions:** Convert all `[REQUIRED: …]` placeholders to HTML comments:
   ```markdown
   <!-- REQUIRED: One sentence naming the course's primary academic purpose. -->
@@ -165,7 +180,9 @@ These changes make the templates reliably fillable by AI agents.
 
 ---
 
-## 6. Web-rendering improvements
+## 6. Learner-experience rendering
+
+**§6.0 — Target shape.** A course on the site is traversable as a Coursera/MIT-OCW-style sequence: the learner lands on a welcome page, clicks Start, walks through sessions and assessments in declared order, and reaches a completion page. Every page declares where the learner is, what comes next, and what they have completed. All §6 acceptance criteria are measurable against this shape.
 
 These changes make the templates publishable as web pages.
 
@@ -288,6 +305,11 @@ Follow this order. Each step depends on the previous.
 | 7 | Update course-generation standard to reference new template structure | Steps 2–6 | Low |
 | 8 | Regenerate one pilot course using new templates | Step 7 | High |
 | 9 | Review pilot against all three lenses | Step 8 | Medium |
+
+### Pilot course specification (Step 8)
+
+- **Course:** `CPE-101` (Digital Logic). Entry-level, no prerequisites, exercises every template type (sessions, assessments, a laboratory, and a project).
+- **Pass criteria:** (a) the welcome page renders and loads; (b) the Start button navigates to session 1; (c) every session has a Next button that resolves to the correct next page; (d) the course map and per-unit session counts agree; (e) every assessment has a `sequence_position` that resolves; (f) the completion page appears after the final assessment; (g) no authoring metadata appears on any learner-facing page.
 | 10 | Approve or iterate | Step 9 | Decision |
 
 ---
@@ -314,16 +336,16 @@ These are correct and must be preserved:
 
 ## 10. Estimated effort
 
-| Phase | Templates affected | Estimated effort |
-|---|---|---|
-| Layer separation | All 5 | 2–3 hours |
-| Session content | Unit | 2–3 hours |
-| Navigation/sequencing | All 5 | 2–3 hours |
-| Agent-generation improvements | All 5 | 3–4 hours |
-| Web-rendering improvements | All 5 | 2–3 hours |
-| Standard update | Generation standard | 1–2 hours |
-| Pilot course regeneration | 1 course | 4–6 hours |
-| **Total** | | **16–24 hours** |
+| Phase | Templates affected | Plan estimate | Realistic estimate | Why |
+|---|---|---|---|---|
+| Layer separation | All 5 | 2–3 h | 4–6 h | Every field in 5 templates needs reading, tagging, moving, and re-verifying render |
+| Session content | Unit | 2–3 h | 3–4 h | Storage contract (§3.6) addition and testing |
+| Navigation/sequencing | All 5 | 2–3 h | 3–4 h | Build-time validation (§4.11) is additional engineering |
+| Agent-generation improvements | All 5 | 3–4 h | 4–6 h | HTML comment conversion is mechanical, but global rules need testing against real generation |
+| Learner-experience rendering | All 5 | 2–3 h | 3–4 h | Wide-table conversion and admonition wrapping |
+| Standard update | Generation standard | 1–2 h | 2–3 h | Standard has ~8 sections that reference templates |
+| Pilot course regeneration | 1 course | 4–6 h | 8–10 h | First-time execution always takes longer; includes review cycles |
+| **Total** | | **16–24 h** | **27–37 h** | +~50%; include review cycles between each phase |
 
 ---
 
@@ -347,3 +369,36 @@ The templates are conformant but structurally wrong for their three consumers. T
 The single most important change is **adding `session_content` to the unit template** — without it, no session page can exist, and without session pages, there is no course to traverse. The second is **layer separation** — without it, the edition step cannot render a learner-facing site without per-course decisions.
 
 Everything else is refinement on top of those two.
+
+---
+
+## 13. Migration strategy for existing course packages
+
+If any courses were approved under v1.0.0 templates (check the repository), state how they are handled:
+
+- **Retained under v1.0.0:** Existing approved packages keep their v1.0.0 label and are not re-authored. They are not re-rendered under the new template structure.
+- **New courses use v2.0.0:** All courses commissioned after the restructure use v2.0.0 templates exclusively.
+- **No incremental migration:** Packages are not partially migrated. A course is either v1.0.0 or v2.0.0, never a mix.
+- **Version label on every package:** Every course package's front matter declares its template version. Reviewers check this before any other field.
+
+The generation standard is updated to reference v2.0.0 templates only. v1.0.0 templates remain in the repository for historical reference but are not used for new generation.
+
+## 14. Rollback procedure
+
+If the restructure produces worse outcomes than expected (e.g., the agent produces worse filler, or the pilot course reveals a design flaw):
+
+1. **Do not delete v2.0.0 templates.** Retain them in the repository.
+2. **Revert the generation standard** to reference v1.0.0 templates.
+3. **New courses revert to v1.0.0** templates for generation.
+4. **Existing v2.0.0 packages** are retained as-is (they are approved documents) but are not re-generated.
+5. **Document the rollback reason** in the revision history of each affected template.
+6. **Re-evaluate** after identifying the specific flaw that triggered the rollback. Address it in a v2.1.0 revision rather than abandoning the restructure.
+
+This procedure ensures the restructure is reversible without data loss.
+
+## 15. Pilot review — who and how
+
+- **Reviewer:** The programme owner conducts the pilot review. A second reviewer (independent of the generation) verifies the traversal experience (Steps 8 pass criteria (a)–(g)).
+- **Review method:** Walk through the pilot course as a learner: land on welcome, click Start, traverse every session and assessment, reach completion. Note every point where the path is unclear, a pointer is broken, or authoring metadata leaks onto a learner page.
+- **Review gate:** The pilot passes only when all seven pass criteria (Step 8) are met. A single failure returns the pilot to revision.
+- **Review output:** A short review note (1–2 pages) documenting what worked, what failed, and what needs iteration before the next course is generated.
