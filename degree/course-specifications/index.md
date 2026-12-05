@@ -9,11 +9,11 @@ This directory contains one course-specific planning baseline for every course i
 
 **Drafted:** curriculum justification, prerequisite record, draft measurable outcomes, scope and syllabus units/subtopics (workflow Stages 1–5).
 
-**Stage 6 complete for fourteen courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203 and PHY-201 have twenty-three unit records and one hundred and thirty-seven fully specified sessions. Six simulation-only laboratory records and one bounded DES-101 design brief are present. Five courses remain `developing`; MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203 and PHY-201 remain `planned` pending explicit owner approval of a lifecycle transition.
+**Stage 6 complete for fifteen courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201 and PHY-202 have twenty-four unit records and one hundred and fifty-five fully specified sessions. Six simulation-only laboratory records, two additional virtual/computational laboratory records and one bounded DES-101 design brief are present. Five courses remain `developing`; MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201 and PHY-202 remain `planned` pending explicit owner approval of a lifecycle transition.
 
 **Not completed for the remaining 31 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
 
-Five courses are `developing`; nine courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The remaining 31 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
+Five courses are `developing`; ten courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The remaining 30 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
 
 ## 2. Source authority snapshot
 
@@ -36,9 +36,11 @@ The approved catalogue and knowledge architecture govern identity and mapped con
 |---|---:|
 | Catalogue courses | 45 |
 | Course specification files | 45 |
-| Stage 6 instructional packages complete | 14 |
-| Learning unit records created | 23 |
-| Learning sessions created | 137 |
+| Stage 6 instructional packages complete | 15 |
+| Learning unit records created | 24 |
+| Learning sessions created | 155 |
+| Simulation-only laboratory records | 6 |
+| Additional virtual/computational laboratory records | 2 |
 | Bounded design activity records | 1 |
 | Stage 7 assessment instruments completed | 0 |
 | Formal Stage 8 audits completed | 0 |
@@ -64,7 +66,7 @@ The stage-aware topological sort placed every hard prerequisite before its depen
 13. Stage 2 — MTH-202: Linear Algebra and Complex Methods; prerequisites: MTH-103; recommended: None.
 14. Stage 2 — MTH-203: Probability and Statistics; prerequisites: MTH-102, MTH-103; recommended: None.
 15. Stage 2 — PHY-201: Electricity, Magnetism, Waves and Optics; prerequisites: PHY-101, MTH-201; recommended: None.
-16. Stage 2 — PHY-202: Modern Physics and Quantum Foundations; prerequisites: PHY-201; recommended: MTH-202, MTH-203, PHY-202.
+16. Stage 2 — PHY-202: Modern Physics and Quantum Foundations; prerequisites: PHY-201; recommended: MTH-202, MTH-203.
 17. Stage 2 — CSC-201: Data Structures and Algorithmic Foundations; prerequisites: CSC-101, MTH-102; recommended: None.
 18. Stage 2 — CSC-202: Software Construction, Testing and Maintenance; prerequisites: CSC-101; recommended: None.
 19. Stage 2 — EEE-201: Circuit Theory and Analysis; prerequisites: PHY-201, MTH-202; recommended: MTH-301.
@@ -97,7 +99,7 @@ The stage-aware topological sort placed every hard prerequisite before its depen
 
 ## 5. QA and approval state
 
-Every course file contains five preliminary audit-readiness entries. Fourteen courses have Stage 6 materials; all preliminary audit entries remain NEEDS REVIEW pending Stage 7 and independent validation. These are not completed Stage 8 audits.
+Every course file contains five preliminary audit-readiness entries. Fifteen courses have Stage 6 materials; all preliminary audit entries remain NEEDS REVIEW pending Stage 7 and independent validation. These are not completed Stage 8 audits.
 
 | State | Count |
 |---|---:|
@@ -108,7 +110,7 @@ Every course file contains five preliminary audit-readiness entries. Fourteen co
 
 ## 6. Next production stages
 
-1. Complete Stage 6: author course instruction; create unit/session records using templates/unit-template.md; select and verify free resources; create laboratory/project records where required.
+1. Complete Stage 6 for the remaining 30 courses: author course instruction; create unit/session records using templates/unit-template.md; select and verify free resources; create laboratory/project records where required.
 2. Complete Stage 7: create assessment instruments using templates/assessment-template.md; provide verified answers/rubrics; map outcomes and assessments in both directions; verify reproducibility and self-marking.
 3. Reconstruct workload from actual activities; only then decide whether internal whole-number credit is defensible.
 4. Submit complete packages for five independent Stage 8 audits, recording evidence, findings, corrections and re-audits.
