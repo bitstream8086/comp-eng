@@ -11,9 +11,9 @@ This directory contains one course-specific planning baseline for every course i
 
 **Stage 6 complete for twenty courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201, CSC-202, EEE-201, CPE-201 and SYS-201 have thirty-one unit records and two hundred and fifty-one fully specified sessions. Six simulation-only laboratory records, thirteen additional virtual/computational laboratory records and two bounded design activity records are present. Five courses remain `developing`; MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201, CSC-202, EEE-201, CPE-201 and SYS-201 remain `planned` pending explicit owner approval of a lifecycle transition.
 
-**Stage 7 complete for MTH-101, DES-101, HUM-101, HUM-102 and HUM-103:** twenty-four assessment instruments have been created across the first five courses in prerequisite order. Stage 7 remains outstanding for the other 40 courses; Stage 6 remains outstanding for 25 courses. No course is approved or active.
+**Stage 7 complete for MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102 and MTH-103:** twenty-eight assessment instruments have been created across the first seven courses in prerequisite order. Stage 7 remains outstanding for the other 38 courses; Stage 6 remains outstanding for 25 courses. No course is approved or active.
 
-Five courses are `developing`; fifteen courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. MTH-101, DES-101, HUM-101, HUM-102 and HUM-103 have completed Stage 7 and remain `developing` pending submission and programme-owner status transition to review. The remaining 25 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
+Seven courses are `developing`; thirteen courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102 and MTH-103 have completed Stage 7 and remain `developing` pending submission and programme-owner status transition to review. The remaining 25 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
 
 ## 2. Source authority snapshot
 
@@ -42,7 +42,7 @@ The approved catalogue and knowledge architecture govern identity and mapped con
 | Simulation-only laboratory records | 6 |
 | Additional virtual/computational laboratory records | 13 |
 | Bounded design activity records | 2 |
-| Stage 7 assessment instruments completed | 24 (MTH-101, DES-101, HUM-101, HUM-102, HUM-103) |
+| Stage 7 assessment instruments completed | 28 (MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103) |
 | Formal Stage 8 audits completed | 0 |
 | Courses approved | 0 |
 | Courses active | 0 |
@@ -111,7 +111,7 @@ Every course file contains five preliminary audit-readiness entries. Twenty cour
 ## 6. Next production stages
 
 1. Continue Stage 6 for the remaining 25 courses in prerequisite order, using the approved unit, laboratory and project templates where applicable.
-2. Continue Stage 7 in the same prerequisite order. MTH-101, DES-101, HUM-101, HUM-102 and HUM-103 are the first five courses with Stage 7 complete (24 instruments total); continue the remaining course instruments using templates/assessment-template.md, with answers/criteria, two-way outcome mapping and learner self-marking.
+2. Continue Stage 7 in the same prerequisite order. MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102 and MTH-103 are the first seven courses with Stage 7 complete (28 instruments total); continue the remaining course instruments using templates/assessment-template.md, with answers/criteria, two-way outcome mapping and learner self-marking.
 3. Reconstruct workload from actual activities; only then decide whether internal whole-number credit is defensible.
 4. Submit complete packages for five independent Stage 8 audits, recording evidence, findings, corrections and re-audits.
 5. Stage 9 remains a separate programme-owner decision for the exact reviewed version.
