@@ -8,7 +8,7 @@
 **Session ID:** U02-S02  
 **Project ID:** PRJ-01  
 **Project title:** Offline study-material catalogue — bounded design activity  
-**Assessment ID:** Ungraded practice/project; separate formative assessment instrument reserved for Stage 7.  
+**Assessment ID:** A-DES-101-F-U02 — formative-feedback link only; this bounded activity itself remains ungraded.  
 **Project classification:** Bounded design activity, not a major project. It develops requirements, architecture and trade-off reasoning; no implementation or major-project rubric is required.
 
 ## 1. Project purpose and outcome mapping
@@ -221,7 +221,7 @@ Retain the original problem statement, requirement table, diagram source/export,
 
 ### 11.1 Assessment reference
 
-Ungraded practice/project. No marks or weighting are assigned. Stage 7 will define the formal formative and unit assessment instruments that evaluate the relevant unit outcomes.
+Ungraded practice/project. No marks or weighting are assigned. The formal formative and unit assessment instruments are A-DES-101-F-U02 and A-DES-101-U-U02. PRJ-01 remains ungraded and carries no marks or course weighting.
 
 ### 11.2 Rubric
 
