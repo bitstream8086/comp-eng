@@ -1,7 +1,7 @@
 # Course specification planning baselines
 
 **Generation date:** 2026-12-04  
-**Status:** Draft planning baselines; no course is approved or active.
+**Status:** Draft course packages under generation; no course is approved or active.
 
 ## 1. Scope and generation boundary
 
@@ -11,9 +11,9 @@ This directory contains one course-specific planning baseline for every course i
 
 **Stage 6 complete for twenty courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201, CSC-202, EEE-201, CPE-201 and SYS-201 have thirty-one unit records and two hundred and fifty-one fully specified sessions. Six simulation-only laboratory records, thirteen additional virtual/computational laboratory records and two bounded design activity records are present. Five courses remain `developing`; MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201, CSC-202, EEE-201, CPE-201 and SYS-201 remain `planned` pending explicit owner approval of a lifecycle transition.
 
-**Not completed for the remaining 31 courses:** Stage 6 learning materials and Stage 7 assessments. No course is approved or active.
+**Stage 7 complete for MTH-101 only:** five assessment instruments have been created. Stage 7 remains outstanding for the other 44 courses; Stage 6 remains outstanding for 25 courses. No course is approved or active.
 
-Five courses are `developing`; fifteen courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The remaining 25 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
+Five courses are `developing`; fifteen courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. MTH-101 has completed Stage 7 and remains `developing` pending submission and programme-owner status transition to review. The remaining 25 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
 
 ## 2. Source authority snapshot
 
@@ -42,7 +42,7 @@ The approved catalogue and knowledge architecture govern identity and mapped con
 | Simulation-only laboratory records | 6 |
 | Additional virtual/computational laboratory records | 13 |
 | Bounded design activity records | 2 |
-| Stage 7 assessment instruments completed | 0 |
+| Stage 7 assessment instruments completed | 5 (MTH-101) |
 | Formal Stage 8 audits completed | 0 |
 | Courses approved | 0 |
 | Courses active | 0 |
@@ -110,8 +110,8 @@ Every course file contains five preliminary audit-readiness entries. Twenty cour
 
 ## 6. Next production stages
 
-1. Complete Stage 6 for the remaining 25 courses: author course instruction; create unit/session records using templates/unit-template.md; select and verify free resources; create laboratory/project records where required.
-2. Complete Stage 7: create assessment instruments using templates/assessment-template.md; provide verified answers/rubrics; map outcomes and assessments in both directions; verify reproducibility and self-marking.
+1. Continue Stage 6 for the remaining 25 courses in prerequisite order, using the approved unit, laboratory and project templates where applicable.
+2. Continue Stage 7 in the same prerequisite order. MTH-101 is the first course with five assessment instruments; generate the remaining course instruments using templates/assessment-template.md, with verified answers/rubrics, two-way outcome mapping and learner self-marking.
 3. Reconstruct workload from actual activities; only then decide whether internal whole-number credit is defensible.
 4. Submit complete packages for five independent Stage 8 audits, recording evidence, findings, corrections and re-audits.
 5. Stage 9 remains a separate programme-owner decision for the exact reviewed version.
