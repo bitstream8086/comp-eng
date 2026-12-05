@@ -1,25 +1,33 @@
 # Design and project template
 
-**Template status:** Approved 2026-12-03 — Prompt 5; programme-owner approval recorded.  
+**Template status:** Draft — v2.0.0; awaiting programme-owner approval for restructure. v1.0.0 was approved 2026-12-03 — Prompt 5. Not executable until approved.  
 **Template revision:** 2.0.0  
 **Governing authority:** governance/01-curriculum-architecture.md §8; governance/02-course-generation-standard.md §§3–6 and 11–13.  
 **Use:** One record per design or implementation project. Attach it to the parent course and, where applicable, its unit/session. A major project must use a complete deliverable list and a rubric with performance descriptors for every criterion in every performance band.
 
-<!-- FRONT MATTER SCHEMA (required in every instance):
-title: string (required)
-description: string (1-2 sentences, required)
-canonical_source: repository path (required)
-status: lifecycle status (required)
-version: MAJOR.MINOR.PATCH (required)
-nav_order: integer (required)
-layer_visibility: { learner: [sections], authoring: [sections] } (required)
+<!-- FRONT MATTER SCHEMA — the filled instance MUST begin with this YAML block:
+
+---
+title: <string>
+description: <string, 1-2 sentences>
+canonical_source: <repository path>
+status: <lifecycle status>
+version: <MAJOR.MINOR.PATCH>
+nav_order: <integer>
+layer_visibility:
+  learner: [<sections rendered to learner>]
+  authoring: [<sections rendered only under /admin>]
+---
+
+The block above is required. Instances without it fail validation.
 -->
 
 <!-- GLOBAL RULES (apply to every field in this template):
 1. FILL ORDER: outcomes -> scope -> assessment -> identity -> resources -> QA. Do not fill section 1 before sections 4 and 10 exist.
 2. UNKNOWN FACTS: write [UNKNOWN: what is missing] and stop. Do not invent, do not paraphrase the instruction.
 3. NO ADDITIONS: do not add sections not listed. Do not add a summary, conclusion or notes section.
-4. N/A CONVENTION: if a field is inapplicable, write N/A — [reason]. Do not leave blank.
+4. PREFER REFERENCES: for session instruction, reference existing resources (videos, textbook chapters, problem sets, standards) by Resource ID. Generate original prose only when no suitable reference exists. Step-by-step guidance pointing to real materials is preferred over generated explanations.
+5. N/A CONVENTION: if a field is inapplicable, write N/A — [reason]. Do not leave blank. Where a section specifies its own convention (e.g. "No programme prerequisites"), follow it. Otherwise, use this global convention.
 -->
 
 ---

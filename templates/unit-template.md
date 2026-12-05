@@ -1,25 +1,33 @@
 # Learning unit template
 
-**Template status:** Approved 2026-12-03 — Prompt 5; programme-owner approval recorded.  
+**Template status:** Draft — v2.0.0; awaiting programme-owner approval for restructure. v1.0.0 was approved 2026-12-03 — Prompt 5. Not executable until approved.  
 **Template revision:** 2.0.0  
 **Governing authority:** governance/02-course-generation-standard.md, especially §§3–4; governance/01-curriculum-architecture.md.  
 **Use:** One record per learning unit. The unit is a coherent component of one course, not a calendar week, term, course stage or additional course. Replace every bracketed instruction. Use the exact course identifiers and Version and status value from the parent course.
 
-<!-- FRONT MATTER SCHEMA (required in every instance):
-title: string (required)
-description: string (1-2 sentences, required)
-canonical_source: repository path (required)
-status: lifecycle status (required)
-version: MAJOR.MINOR.PATCH (required)
-nav_order: integer (required)
-layer_visibility: { learner: [sections], authoring: [sections] } (required)
+<!-- FRONT MATTER SCHEMA — the filled instance MUST begin with this YAML block:
+
+---
+title: <string>
+description: <string, 1-2 sentences>
+canonical_source: <repository path>
+status: <lifecycle status>
+version: <MAJOR.MINOR.PATCH>
+nav_order: <integer>
+layer_visibility:
+  learner: [<sections rendered to learner>]
+  authoring: [<sections rendered only under /admin>]
+---
+
+The block above is required. Instances without it fail validation.
 -->
 
 <!-- GLOBAL RULES (apply to every field in this template):
 1. FILL ORDER: outcomes -> scope -> assessment -> identity -> resources -> QA. Do not fill section 1 before sections 4 and 10 exist.
 2. UNKNOWN FACTS: write [UNKNOWN: what is missing] and stop. Do not invent, do not paraphrase the instruction.
 3. NO ADDITIONS: do not add sections not listed. Do not add a summary, conclusion or notes section.
-4. N/A CONVENTION: if a field is inapplicable, write N/A — [reason]. Do not leave blank.
+4. PREFER REFERENCES: for session instruction, reference existing resources (videos, textbook chapters, problem sets, standards) by Resource ID. Generate original prose only when no suitable reference exists. Step-by-step guidance pointing to real materials is preferred over generated explanations.
+5. N/A CONVENTION: if a field is inapplicable, write N/A — [reason]. Do not leave blank. Where a section specifies its own convention (e.g. "No programme prerequisites"), follow it. Otherwise, use this global convention.
 -->
 
 ---
@@ -30,10 +38,12 @@ layer_visibility: { learner: [sections], authoring: [sections] } (required)
 
 [REQUIRED: this is the opening screen of the module. Consolidate outcomes, session list with titles, assessment summary, and a "begin session 1" pointer. (3-6 sentences)]
 
+**Note:** §1 Unit identity is declared in the Authoring appendix (section A.1) below, because it is authoring metadata. This module overview references it by summary.
+
 **What this module is for:** [REQUIRED: 1-2 sentences]  
 **Sessions in this module:** [REQUIRED: list session IDs and titles]  
 **Assessment:** [REQUIRED: assessment ID and summary, or "No formal assessment in this unit"]  
-**Begin here:** [REQUIRED: pointer to first session, e.g. U01-S01]
+**Begin here:** [REQUIRED: URL pointer to first session, e.g. /courses/CPE-101/units/U01#session-U01-S01]
 
 ---
 
@@ -55,9 +65,7 @@ layer_visibility: { learner: [sections], authoring: [sections] } (required)
 ### 2.3 Alignment check
 [REQUIRED: explain how each unit outcome contributes to one or more parent course outcomes. Do not create a unit outcome that falls outside the approved course scope. (2-4 sentences)]
 
-<!-- layer: governance -->
-
-**Format illustration only:** U01-LO-01 → LO-02. This shows the mapping format; it is not a prescribed outcome.
+<!-- Format illustration only: U01-LO-01 → LO-02. This shows the mapping format; it is not a prescribed outcome. -->
 
 ---
 
@@ -112,18 +120,18 @@ For each session, write the actual learner-facing content below. This is the con
 #### Session Uxx-Syy: [title]
 
 **Navigation:**
-- **previous_session:** [URL pointer to previous session, or "None — first session" with reason]
-- **next_session:** [URL pointer to next session, or "None — last session" with reason]
+- **previous_session:** [URL pointer to previous session, e.g. /courses/CPE-101/units/U01#session-U01-S01, or "None — first session" with reason]
+- **next_session:** [URL pointer to next session, e.g. /courses/CPE-101/units/U01#session-U01-S03, or "None — last session" with reason]
 
 **In this session you will:** [REQUIRED: 2-3 sentences stating what the learner will learn and be able to do]
 
-**Instructional prose:** [REQUIRED: the explanation, reasoning, methods or procedures. Written inline as Markdown. (150-400 words)]
+**Step-by-step instructions:** [REQUIRED: numbered steps the learner follows. Each step references a real resource by Resource ID (video, textbook chapter/section, problem set, standard, or interactive tool). Format: "1. Watch [RES-XX] §3.2 (video, 12 min). 2. Read [RES-YY] pp. 45-52. 3. Attempt [RES-ZZ] problem set Q1-Q5. 4. Check your answers against [RES-WW]." Generate original prose only when no suitable reference exists — and flag it as [GENERATED: no reference found for this step].]
 
-**Worked examples:** [REQUIRED: at least one annotated example or subject-appropriate exemplar/demonstration. Written inline.]
+**Worked examples:** [REQUIRED: at least one annotated example. Prefer a worked example from a referenced textbook or video (cite RES-ID and location). Write inline only if no referenced example exists.]
 
-**Practice exercises:** [REQUIRED: guided and independent practice activities. Written inline.]
+**Practice exercises:** [REQUIRED: guided and independent practice activities. Prefer referencing an existing problem set (cite RES-ID). Write inline problems only when no suitable reference exists.]
 
-**Feedback/answers:** [REQUIRED: worked solution, explanation, answer key, rubric or reproducible test result. Written inline, with answers in a `!!! note` admonition.]
+**Feedback/answers:** [REQUIRED: worked solution, explanation, answer key, rubric or reproducible test result. Prefer referencing an existing solution (cite RES-ID). Write inline answers only when no referenced solution exists. Answers in a `!!! note` admonition.]
 
 **You're ready to move on when:** [REQUIRED: readiness gate — what the learner should be able to do or produce. (1-2 sentences)]
 
@@ -221,6 +229,8 @@ The Unit assessment must check the unit's stated outcomes. The learner retains t
 
 The sections below are authoring and governance metadata. They are not rendered on the learner-facing site unless explicitly included under `/admin`.
 
+**Note:** Unit identity fields (ID, title, version, status, position) are declared in the Shared record above rather than in a separate §1, because they are authoring metadata. The learner-facing Module overview references them by summary.
+
 ---
 
 <!-- layer: authoring -->
@@ -237,27 +247,12 @@ The sections below are authoring and governance metadata. They are not rendered 
 **Navigation pointers:**  
 - **previous_unit:** [URL pointer to previous unit, or "None — first unit" with reason]  
 - **next_unit:** [URL pointer to next unit, or "None — last unit" with reason]  
-- **start_here:** [URL pointer to first session, e.g. /courses/CPE-101/units/U01/sessions/S01]  
+- **start_here:** [URL pointer to first session, e.g. /courses/CPE-101/units/U01#session-U01-S01]  
 - **end_of_unit:** [URL pointer to next assessment or unit after this unit completes]
 
+**Session URLs.** All sessions in this unit render as anchors on the unit page. Session pointers use the form `/courses/[course]/units/[unit]#session-[session-id]`. The `next_session` and `previous_session` pointers in §5.1 use the same form. If a future restructure splits sessions into separate pages, the pointer schema must be updated and all existing pointers migrated.
+
 Formal hierarchy: **Course → Learning unit → Learning session**. A laboratory, project or assessment is a practical or assessment component attached to the course or a unit; it is not a fourth learning-hierarchy level.
-
----
-
-<!-- layer: authoring -->
-
-## 1. Unit identity and position
-
-| Field | Required value |
-|---|---|
-| Course code | [Parent course code] |
-| Course title | [Parent course title] |
-| Version and status | [Same version and lifecycle status as parent course] |
-| Unit ID | [Stable unit ID; do not reuse] |
-| Unit title | [Exact unit title] |
-| Sequence position | [Position in the course's ordered unit sequence] |
-| Previous unit(s) | [Unit IDs or "None — first unit" with reason] |
-| Following unit(s) | [Known dependent unit IDs or "Not yet determined"] |
 
 ---
 
@@ -269,8 +264,4 @@ Unit ID and Session IDs must match the parent course's Syllabus, Learning plan, 
 
 ---
 
-<!-- layer: governance -->
-
-## Format illustration only (governance)
-
-**Format illustration only:** U01-LO-01 → LO-02. This shows the mapping format; it is not a prescribed outcome.
+<!-- Format illustration only: U01-LO-01 → LO-02. This shows the mapping format; it is not a prescribed outcome. -->

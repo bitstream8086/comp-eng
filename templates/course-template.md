@@ -1,46 +1,34 @@
 # Course specification template
 
-**Template status:** Approved 2026-12-03 — Prompt 5; programme-owner approval recorded.  
+**Template status:** Draft — v2.0.0; awaiting programme-owner approval for restructure. v1.0.0 was approved 2026-12-03 — Prompt 5. Not executable until approved.  
 **Template revision:** 2.0.0  
 **Governing authority:** governance/00-academic-framework.md; governance/01-curriculum-architecture.md; governance/02-course-generation-standard.md.  
 **Use:** One file per course. Replace every bracketed instruction with course-specific information. Do not leave an unexplained blank, guessed value or generic "to be completed" note. If a field is genuinely inapplicable, use the standard's explicit Not applicable rule and give the reason and consequence.
 
-<!-- FRONT MATTER SCHEMA (required in every instance):
-title: string (required)
-description: string (1-2 sentences, required)
-canonical_source: repository path (required)
-status: lifecycle status (required)
-version: MAJOR.MINOR.PATCH (required)
-nav_order: integer (required)
-layer_visibility: { learner: [sections], authoring: [sections] } (required)
+<!-- FRONT MATTER SCHEMA — the filled instance MUST begin with this YAML block:
+
+---
+title: <string>
+description: <string, 1-2 sentences>
+canonical_source: <repository path>
+status: <lifecycle status>
+version: <MAJOR.MINOR.PATCH>
+nav_order: <integer>
+layer_visibility:
+  learner: [<sections rendered to learner>]
+  authoring: [<sections rendered only under /admin>]
+---
+
+The block above is required. Instances without it fail validation.
 -->
 
 <!-- GLOBAL RULES (apply to every field in this template):
 1. FILL ORDER: outcomes -> scope -> assessment -> identity -> resources -> QA. Do not fill section 1 before sections 4 and 10 exist.
 2. UNKNOWN FACTS: write [UNKNOWN: what is missing] and stop. Do not invent, do not paraphrase the instruction.
 3. NO ADDITIONS: do not add sections not listed. Do not add a summary, conclusion or notes section.
-4. N/A CONVENTION: if a field is inapplicable, write N/A — [reason]. Do not leave blank.
+4. PREFER REFERENCES: for session instruction, reference existing resources (videos, textbook chapters, problem sets, standards) by Resource ID. Generate original prose only when no suitable reference exists. Step-by-step guidance pointing to real materials is preferred over generated explanations.
+5. N/A CONVENTION: if a field is inapplicable, write N/A — [reason]. Do not leave blank. Where a section specifies its own convention (e.g. "No programme prerequisites"), follow it. Otherwise, use this global convention.
 -->
-
----
-
-<!-- layer: learner -->
-
-## Learner-facing course homepage
-
-This is the learner-facing entry view, not an additional numbered specification section. Populate it from the authoritative sections below. Do not create competing facts in this view.
-
-**Course title:** [REQUIRED: exact title from §1 Identity] (1 sentence)  
-**Course code and level:** [REQUIRED: code and level from §1 Identity]  
-**Course description:** [REQUIRED: concise summary from §2 Description] (1-3 sentences)  
-**Prerequisites:** [REQUIRED: concise summary from §3 Prerequisites] (1-2 sentences)  
-**Learning objectives:** [REQUIRED: concise outcome summary from §4 Learning outcomes; preserve approved meaning] (one bullet per outcome, 1 sentence each)  
-**Structure overview:** [REQUIRED: ordered units and session route from §6 Syllabus and §7 Learning plan]  
-**Expected workload:** [REQUIRED: credits and workload summary from §1 Identity]  
-**Resources:** [REQUIRED: link or route to §11 Resources]  
-**Assessment overview:** [REQUIRED: Entry, Formative, Unit and Cumulative functions plus course assessments from §10 Assessment]  
-**Study instructions:** [REQUIRED: how to use sessions, practice and feedback from §§7-9] (2-4 sentences)  
-**Completion requirements:** [REQUIRED: concise statement from §12 Completion] (1-2 sentences)
 
 ---
 
@@ -48,9 +36,21 @@ This is the learner-facing entry view, not an additional numbered specification 
 
 ## Welcome
 
+This is the learner-facing entry page. It merges the former homepage and welcome into a single page.
+
 [REQUIRED: first-person introduction to the course. State what the course covers, how it is organised, and what the learner will be able to do at the end. Include the expected path (which sections to read first), and an explicit "start here" pointer to the first session. State the course's scope in bounded-output terms: number of units, number of sessions, number of assessments, and number of practical/artefact deliverables. Do not state a time estimate of any form (no "60 hours," "3 weeks," "about a month").]
 
-**Start here:** [REQUIRED: pointer to first session, e.g. U01-S01]  
+**Course title:** [REQUIRED: exact title from A.1 Identity]  
+**Course code and level:** [REQUIRED: code and level from A.1 Identity]  
+**Course description:** [REQUIRED: concise summary from §2 Description] (1-3 sentences)  
+**Prerequisites:** [REQUIRED: concise summary from A.2 Prerequisites] (1-2 sentences)  
+**Learning objectives:** see §4 Learning outcomes  
+**Structure overview:** [REQUIRED: ordered units and session route from §6 Syllabus and §7 Learning plan]  
+**Resources:** [REQUIRED: link or route to §11 Resources]  
+**Assessment overview:** [REQUIRED: Entry, Formative, Unit and Cumulative functions plus course assessments from §10 Assessment]  
+**Study instructions:** [REQUIRED: how to use sessions, practice and feedback from §§7-9] (2-4 sentences)  
+**Completion requirements:** [REQUIRED: concise statement from §12 Completion] (1-2 sentences)  
+**Start here:** [REQUIRED: URL pointer to first session, e.g. /courses/CPE-101/units/U01#session-U01-S01]  
 **Scope:** [REQUIRED: e.g. "This course is six units, eighteen sessions, four assessments, and two artefacts."]
 
 ---
@@ -59,13 +59,31 @@ This is the learner-facing entry view, not an additional numbered specification 
 
 ## Course map
 
-[REQUIRED: declare the linear learning sequence as a navigable list of pointers. This is what the generator uses to build the sidebar and "Next" buttons. Place assessments explicitly in the sequence.]
+[REQUIRED: declare the linear learning sequence as a structured list of pointers. This is what the generator uses to build the sidebar and "Next" buttons. Place assessments explicitly in the sequence. Sessions render as anchors on the unit page (see Session URLs note below).]
 
+```yaml
+course_map:
+  - page: welcome
+    next: /courses/[course]/units/U01
+  - unit: U01
+    sessions:
+      - /courses/[course]/units/U01#session-U01-S01
+      - /courses/[course]/units/U01#session-U01-S02
+    next: /courses/[course]/assessments/A-01
+  - assessment: A-01
+    next: /courses/[course]/units/U02
+  - unit: U02
+    sessions:
+      - /courses/[course]/units/U02#session-U02-S01
+    next: /courses/[course]/assessments/A-02
+  - assessment: A-02
+    next: /courses/[course]/completion
+  - page: completion
 ```
-welcome -> U01 -> U01 sessions (S01-Sxx) -> assessment A-xx (unit assessment)
--> U02 -> U02 sessions (S01-Sxx) -> assessment A-xx
--> ... -> final assessment -> completion
-```
+
+**Session URLs.** All sessions in a unit render as anchors on the unit page. Session pointers use the form `/courses/[course]/units/[unit]#session-[session-id]`. If a future restructure splits sessions into separate pages, the pointer schema must be updated and all existing pointers migrated.
+
+**Note:** §1 Identity and §3 Prerequisites are declared in the Authoring appendix (sections A.1 and A.2) below, because they are authoring metadata. The learner-facing Welcome section references them by summary.
 
 [REQUIRED: replace the template above with the actual course sequence. Every pointer must resolve to an existing page.]
 
@@ -78,12 +96,15 @@ welcome -> U01 -> U01 sessions (S01-Sxx) -> assessment A-xx (unit assessment)
 ### 2.1 Overview
 [REQUIRED: describe the subject and the central learning purpose in a concise paragraph. (2-4 sentences)]
 
+<!-- layer: authoring -->
 ### 2.2 Programme purpose
 [REQUIRED: identify the graduate capability or domain contribution and why this course is needed. Refer to the approved curriculum justification. (2-4 sentences)]
 
+<!-- layer: learner -->
 ### 2.3 Intended learner
 [REQUIRED: describe the learner profile using the validated prerequisites and readiness assumptions. Do not assume unstated knowledge. (2-4 sentences)]
 
+<!-- layer: authoring -->
 ### 2.4 Role in the programme
 [REQUIRED: explain the course's role in the relevant stream(s), domain(s) and prerequisite progression. Do not assign it to a calendar year or stage unless an approved programme record does so. (2-4 sentences)]
 
@@ -183,7 +204,7 @@ Describe the ordered learner route. Use units, sessions and concrete outputs, no
 ## 8. Instruction
 
 ### 8.1 Instructional package
-[REQUIRED: describe how the approved syllabus is taught through complete independent-study material. Identify the instructional media and explain how each is used. (2-4 sentences)]
+[REQUIRED: describe how the approved syllabus is taught through complete independent-study material. Prefer referencing existing resources (videos, textbook chapters, problem sets, standards) by Resource ID. Identify the instructional media and explain how each is used. Generate original prose only when no suitable reference exists. (2-4 sentences)]
 
 ### 8.2 Session inventory
 [REQUIRED: list all sessions under their parent unit. The detailed session specification belongs in the unit record.]
@@ -196,7 +217,7 @@ Describe the ordered learner route. Use units, sessions and concrete outputs, no
 Every session must address the ten functions in governance/02-course-generation-standard.md Part 2, §3.4: learning objectives, prerequisite reminder, instructional content, lecture or equivalent, notes, worked examples, guided practice, independent practice, feedback and further reading. A function may be combined with another only when both are clearly identifiable. Any Not applicable decision must state a subject-specific reason and an equivalent or justification.
 
 ### 8.4 Adequacy of instruction
-[REQUIRED: show that the course package itself provides the explanations, definitions, assumptions, reasoning, demonstrations and limitations needed for the outcomes. A resource link alone is not instruction. (2-4 sentences)]
+[REQUIRED: show that the course package itself provides the explanations, definitions, assumptions, reasoning, demonstrations and limitations needed for the outcomes. Where original prose is generated (because no reference exists), it must be flagged [GENERATED]. A resource link alone is not instruction — but a step-by-step guide pointing to real resources with clear "what to do with each" instructions is. (2-4 sentences)]
 
 ---
 
@@ -267,7 +288,7 @@ Every required resource must be real, verified, free to access and fit for its s
 [Where applicable: list required equipment, availability, safe operating limits and budget implications. State a valid alternative and which outcomes remain unverified if equipment is unavailable. (2-4 sentences)]
 
 ### 11.3 Resource-balance note
-[If there is a material deviation from the preferred approximately 60% video / 40% text balance, explain it here and record the deviation in §14 Quality control. (1-2 sentences)]
+[If there is a material deviation from the preferred approximately 60% video / 40% text balance, explain it here and record the deviation in A.4 Quality control. (1-2 sentences)]
 
 ---
 
@@ -302,13 +323,15 @@ Every required resource must be real, verified, free to access and fit for its s
 
 ## Authoring appendix
 
+**Note:** §1 Identity and §3 Prerequisites are declared here (sections A.1 and A.2) rather than in the learner flow above, because they are authoring metadata. The learner-facing Welcome section references them by summary.
+
 The sections below are authoring and governance metadata. They are not rendered on the learner-facing site unless explicitly included under `/admin`.
 
 ---
 
 <!-- layer: authoring -->
 
-## 1. Identity
+## A.1 Identity
 
 Declare the complete course record here. This is the authoritative source for course identity, classification, workload and version/status metadata.
 
@@ -336,17 +359,15 @@ Declare the complete course record here. This is the authoritative source for co
 
 **Status distinction:** Requirement status classifies the course as Required, Elective or Optional. The status paired with Version and status is the lifecycle state: planned, specified, developing, review, approved, active or deprecated. Do not substitute one for the other.
 
-<!-- layer: governance -->
-
-**Format illustration only:** Version and status = 0.1.0 / developing. This illustrates the field format, not a course record.
+<!-- Format illustration only: Version and status = 0.1.0 / developing. This illustrates the field format, not a course record. -->
 
 ---
 
 <!-- layer: authoring -->
 
-## 3. Prerequisites
+## A.2 Prerequisites
 
-This is the authoritative section for all entry dependencies and preparation categories. Connections in §13 must reference this section rather than restate its content.
+This is the authoritative section for all entry dependencies and preparation categories. Connections in A.3 must reference this section rather than restate its content.
 
 ### 3.1 Programme prerequisites
 [REQUIRED: list each hard dependency.]
@@ -375,15 +396,13 @@ If none: state "No corequisites" and give the reason.
 ### 3.5 Recommended preparation
 [REQUIRED: list useful but non-mandatory background. State explicitly that it is not a progression gate. If none, state "None".]
 
-<!-- layer: governance -->
-
-**Format illustration only:** [Prerequisite knowledge] -> required by [LO-02] -> checked by [diagnostic ID]. This is the expected trace format, not a prescribed prerequisite.
+<!-- Format illustration only: [Prerequisite knowledge] -> required by [LO-02] -> checked by [diagnostic ID]. This is the expected trace format, not a prescribed prerequisite. -->
 
 ---
 
 <!-- layer: authoring -->
 
-## 13. Connections
+## A.3 Connections
 
 This section records relationships and academic connections. It must not duplicate the authoritative prerequisite declarations in §3.
 
@@ -401,7 +420,7 @@ This section records relationships and academic connections. It must not duplica
 
 <!-- layer: governance -->
 
-## 14. Quality control
+## A.4 Quality control
 
 ### 14.1 Specification completeness and consistency
 [REQUIRED: confirm all fourteen sections exist, all required fields are present, identifiers are stable and the homepage is derived from the authoritative specification. (1-2 sentences)]

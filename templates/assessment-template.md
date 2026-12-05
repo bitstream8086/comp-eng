@@ -1,34 +1,44 @@
 # Assessment specification template
 
-**Template status:** Approved 2026-12-03 — Prompt 5; programme-owner approval recorded.  
+**Template status:** Draft — v2.0.0; awaiting programme-owner approval for restructure. v1.0.0 was approved 2026-12-03 — Prompt 5. Not executable until approved.  
 **Template revision:** 2.0.0  
 **Governing authority:** governance/02-course-generation-standard.md §§4–5 and 11–13; governance/01-curriculum-architecture.md.  
 **Use:** One record per assessment instrument or clearly separable assessment component. Use the same Assessment ID in the course, unit, laboratory and project records. The learner self-marks using supplied solutions, explanations, criteria or reproducible tests. AI must not grade or assign marks.
 
-<!-- FRONT MATTER SCHEMA (required in every instance):
-title: string (required)
-description: string (1-2 sentences, required)
-canonical_source: repository path (required)
-status: lifecycle status (required)
-version: MAJOR.MINOR.PATCH (required)
-nav_order: integer (required)
-layer_visibility: { learner: [sections], authoring: [sections] } (required)
+<!-- FRONT MATTER SCHEMA — the filled instance MUST begin with this YAML block:
+
+---
+title: <string>
+description: <string, 1-2 sentences>
+canonical_source: <repository path>
+status: <lifecycle status>
+version: <MAJOR.MINOR.PATCH>
+nav_order: <integer>
+layer_visibility:
+  learner: [<sections rendered to learner>]
+  authoring: [<sections rendered only under /admin>]
+---
+
+The block above is required. Instances without it fail validation.
 -->
 
 <!-- GLOBAL RULES (apply to every field in this template):
 1. FILL ORDER: outcomes -> scope -> assessment -> identity -> resources -> QA. Do not fill section 1 before sections 4 and 10 exist.
 2. UNKNOWN FACTS: write [UNKNOWN: what is missing] and stop. Do not invent, do not paraphrase the instruction.
 3. NO ADDITIONS: do not add sections not listed. Do not add a summary, conclusion or notes section.
-4. N/A CONVENTION: if a field is inapplicable, write N/A — [reason]. Do not leave blank.
+4. PREFER REFERENCES: for session instruction, reference existing resources (videos, textbook chapters, problem sets, standards) by Resource ID. Generate original prose only when no suitable reference exists. Step-by-step guidance pointing to real materials is preferred over generated explanations.
+5. N/A CONVENTION: if a field is inapplicable, write N/A — [reason]. Do not leave blank. Where a section specifies its own convention (e.g. "No programme prerequisites"), follow it. Otherwise, use this global convention.
 -->
 
 ---
 
 <!-- layer: learner -->
 
-## How to take this assessment
+## §0. How to take this assessment (orientation, unnumbered)
 
 [REQUIRED: Coursera-style UI description. State how the learner approaches this assessment: attempt order, what to prepare, how to submit/retain evidence, and how to self-check. (3-6 sentences)]
+
+**Note:** §9 Assessment quality control is declared in the Authoring appendix (section A.9) below, because it is authoring/governance metadata.
 
 **Sequence position:** [REQUIRED: where this assessment sits in the course sequence, e.g. "After U02, before U03"]  
 **Start here:** [REQUIRED: pointer to first task or section]
@@ -65,9 +75,7 @@ Every scored task and assessment component must map to at least one course Learn
 
 For an Entry assessment, separately identify the prerequisite knowledge being tested and the current course outcome(s) that depend on it. Do not claim that an entry diagnostic demonstrates achievement of a new course outcome.
 
-<!-- layer: governance -->
-
-**Format illustration only:** A-01-T01 → LO-02 and U01-LO-01. This shows the mapping pattern, not assessment content.
+<!-- Format illustration only: A-01-T01 → LO-02 and U01-LO-01. This shows the mapping pattern, not assessment content. -->
 
 ---
 
@@ -142,8 +150,8 @@ Add one row for every criterion/performance-band combination. Every criterion mu
 
 ## 6. Answer key, solution and self-check
 
-!!! note "Answer key"
-    The answer key below is for self-checking. Attempt the assessment before reading this section.
+!!! note "Answer key — attempt first"
+    The answer key below is for self-checking after you have attempted the assessment. Do not read this section before attempting the tasks.
 
 ### 6.1 Answer material
 [REQUIRED for determinate tasks: supply the correct answers with reasoning, derivations, intermediate steps, units, assumptions or test logic as appropriate. (2-4 sentences per task)]
@@ -163,6 +171,7 @@ Add one row for every criterion/performance-band combination. Every criterion mu
 
 ## 7. Verification, reproducibility and safety
 
+<!-- layer: authoring -->
 ### 7.1 Solution verification record
 [REQUIRED: document how the answer key, model solution, numerical result, expected output or rubric was checked. Use independent calculation, derivation, execution, tests, invariants or another suitable method.]
 
@@ -172,6 +181,7 @@ Add one row for every criterion/performance-band combination. Every criterion mu
 
 Do not claim execution, testing or reproduction that did not occur. Mark incomplete checks NEEDS REVIEW.
 
+<!-- layer: learner -->
 ### 7.2 Reproducibility
 [For programming, computational or practical assessments: provide exact run/build/setup instructions, environment and versions, test inputs, expected behaviour and edge cases. (2-4 sentences)]
 
@@ -211,6 +221,8 @@ Do not claim execution, testing or reproduction that did not occur. Mark incompl
 
 The sections below are authoring and governance metadata. They are not rendered on the learner-facing site unless explicitly included under `/admin`.
 
+**Note:** §9 Assessment quality control is declared here (section A.9) rather than in the learner flow above, because it is authoring/governance metadata.
+
 ---
 
 <!-- layer: authoring -->
@@ -232,7 +244,7 @@ The sections below are authoring and governance metadata. They are not rendered 
 
 <!-- layer: governance -->
 
-## 9. Assessment quality control and record
+## A.9 Assessment quality control and record
 
 ### 9.1 Assessment-specific validation
 [REQUIRED: record checks for outcome mapping, task validity, marks, answer correctness, criteria sufficiency, self-markability, resource accessibility and reproducibility where relevant. (2-4 sentences)]

@@ -1,25 +1,33 @@
 # Laboratory and experimental-work template
 
-**Template status:** Approved 2026-12-03 — Prompt 5; programme-owner approval recorded.  
+**Template status:** Draft — v2.0.0; awaiting programme-owner approval for restructure. v1.0.0 was approved 2026-12-03 — Prompt 5. Not executable until approved.  
 **Template revision:** 2.0.0  
 **Governing authority:** governance/01-curriculum-architecture.md §8, especially §8.2; governance/02-course-generation-standard.md §§5, 7–9 and 11–13.  
 **Use:** One record per laboratory or experimental activity. Attach it to a course and, where applicable, a learning unit/session and assessment. A simulation is not physical measurement.
 
-<!-- FRONT MATTER SCHEMA (required in every instance):
-title: string (required)
-description: string (1-2 sentences, required)
-canonical_source: repository path (required)
-status: lifecycle status (required)
-version: MAJOR.MINOR.PATCH (required)
-nav_order: integer (required)
-layer_visibility: { learner: [sections], authoring: [sections] } (required)
+<!-- FRONT MATTER SCHEMA — the filled instance MUST begin with this YAML block:
+
+---
+title: <string>
+description: <string, 1-2 sentences>
+canonical_source: <repository path>
+status: <lifecycle status>
+version: <MAJOR.MINOR.PATCH>
+nav_order: <integer>
+layer_visibility:
+  learner: [<sections rendered to learner>]
+  authoring: [<sections rendered only under /admin>]
+---
+
+The block above is required. Instances without it fail validation.
 -->
 
 <!-- GLOBAL RULES (apply to every field in this template):
 1. FILL ORDER: outcomes -> scope -> assessment -> identity -> resources -> QA. Do not fill section 1 before sections 4 and 10 exist.
 2. UNKNOWN FACTS: write [UNKNOWN: what is missing] and stop. Do not invent, do not paraphrase the instruction.
 3. NO ADDITIONS: do not add sections not listed. Do not add a summary, conclusion or notes section.
-4. N/A CONVENTION: if a field is inapplicable, write N/A — [reason]. Do not leave blank.
+4. PREFER REFERENCES: for session instruction, reference existing resources (videos, textbook chapters, problem sets, standards) by Resource ID. Generate original prose only when no suitable reference exists. Step-by-step guidance pointing to real materials is preferred over generated explanations.
+5. N/A CONVENTION: if a field is inapplicable, write N/A — [reason]. Do not leave blank. Where a section specifies its own convention (e.g. "No programme prerequisites"), follow it. Otherwise, use this global convention.
 -->
 
 ---
@@ -98,8 +106,8 @@ Include, where relevant: instruments and probes, components, power sources, prot
 
 ## 5. Safety requirements and operating limits
 
-!!! warning "Safety"
-    Complete this section before beginning the activity. Do not proceed if any required control, protective measure or safe operating limit is missing.
+!!! warning "Read before beginning"
+    Complete this section and confirm every required control before starting the activity. Do not proceed if any required control, protective measure or safe operating limit is missing.
 
 ### 5.1 Hazard and control record
 [REQUIRED: identify relevant electrical, chemical, mechanical, thermal, optical, environmental or other hazards. Use only hazards relevant to the actual activity.]
@@ -109,11 +117,13 @@ Include, where relevant: instruments and probes, components, power sources, prot
 | [Hazard or "None identified" with basis] | [Voltage/current/temperature/force/chemical limit or N/A] | [Specific control] | [Condition requiring stop] | [Requirement] |
 
 ### 5.2 Programme safety constraints
-- No mains-voltage activities.
-- No unsafe home experiments.
-- Do not use equipment or materials whose safe limits, condition or operation cannot be established.
-- Do not proceed when a required control, protective measure or safe operating limit is missing.
-- State voltage, current, chemical, mechanical and thermal limits where relevant; "be careful" is not a safety procedure.
+
+!!! danger "Prohibited"
+    - No mains-voltage activities.
+    - No unsafe home experiments.
+    - Do not use equipment or materials whose safe limits, condition or operation cannot be established.
+    - Do not proceed when a required control, protective measure or safe operating limit is missing.
+    - State voltage, current, chemical, mechanical and thermal limits where relevant; "be careful" is not a safety procedure.
 
 ### 5.3 Emergency and stop procedure
 [REQUIRED where a hazard exists: state safe stop conditions and the appropriate response. Do not instruct the learner to improvise hazardous repairs. (2-4 sentences)]
@@ -158,9 +168,7 @@ For computational work, data includes test cases, expected-versus-observed resul
 ### 7.3 Measurement/evidence classification
 [REQUIRED: label each result as physically measured, simulator-produced, calculated, inferred or externally sourced. A simulation result is not physical measurement. (1-2 sentences)]
 
-<!-- layer: governance -->
-
-**Format illustration only:** DATA-01: source = [instrument/software/model]; classification = [measured/simulated/calculated/inferred]. This is the expected recording form, not a real result.
+<!-- Format illustration only: DATA-01: source = [instrument/software/model]; classification = [measured/simulated/calculated/inferred]. This is the expected recording form, not a real result. -->
 
 ---
 
@@ -207,8 +215,11 @@ For computational work, data includes test cases, expected-versus-observed resul
 ### 10.1 Required report or equivalent record
 [REQUIRED: state the expected output and its necessary parts: objective, method, setup, raw data, calculations, analysis, uncertainty/error where relevant, interpretation, limitations and sources. (2-4 sentences)]
 
+<!-- layer: authoring -->
 ### 10.2 Assessment mapping
 [REQUIRED: cite Assessment ID(s), mapped outcomes, evidence, marks and evaluation criteria. Use the canonical Assessment template for scored assessment. (1-3 sentences)]
+
+<!-- layer: learner -->
 
 ### 10.3 Self-check material
 [REQUIRED: provide expected observations/ranges or a reasoned evaluation rubric where appropriate. Do not present unverified results as authoritative. The learner checks their own work; AI does not grade it. (2-4 sentences)]
