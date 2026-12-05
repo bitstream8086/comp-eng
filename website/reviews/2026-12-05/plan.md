@@ -82,7 +82,7 @@ The unit template's §5.1 lists ten instructional functions as *location referen
 
 ### 3.6 Session storage contract
 
-> **Session storage contract.** A unit record contains exactly one `session_content` block per session, embedded within the unit file under a `### Session Uxx-Syy: [title]` sub-heading. Instructional prose is written inline as Markdown. Video and external resources are referenced by Resource ID (per §11 of the course template) rather than embedded. Worked examples are written inline. Practice exercises and their feedback are written inline, with answers in a `!!! note` admonition. No session content lives outside the unit file.
+> **Session storage contract.** A unit record contains exactly one `session_content` block per session, embedded within the unit file under a `### Session Uxx-Syy: [title]` sub-heading. Each `session_content` block uses `### Session Uxx-Syy: [title]` as its heading. Sub-sections within a session (prose, worked examples, practice) use `####` headings. Instructional prose is written inline as Markdown. Video and external resources are referenced by Resource ID (per §11 of the course template) rather than embedded. Worked examples are written inline. Practice exercises and their feedback are written inline, with answers in a `!!! note` admonition. No session content lives outside the unit file.
 
 This is a commitment the rest of the plan depends on. Without it, "session content" is a name, not a contract. The generator cannot make per-course decisions about storage format — the contract must be stated in the template.
 
@@ -169,7 +169,7 @@ These changes make the templates reliably fillable by AI agents.
 
 ### 5.2 Acceptance criteria
 
-- [ ] All five templates have YAML front matter.
+- [ ] All five templates declare the front-matter schema in an HTML comment block at the top, and require YAML front matter in every filled instance.
 - [ ] All instructions are in HTML comments, not bracketed text.
 - [ ] N/A convention is stated once at top of each template.
 - [ ] Three global rules appear at top of each template.
@@ -177,6 +177,7 @@ These changes make the templates reliably fillable by AI agents.
 - [ ] All cross-references use full file paths.
 - [ ] QA audit table does not permit agent self-certification.
 - [ ] Rubric band count has a default with override rule.
+- [ ] All 'Format illustration only' notes are in HTML comments, not visible content.
 
 ---
 
@@ -215,7 +216,7 @@ These changes make the templates publishable as web pages.
 | Add `welcome` section | New (before §1) | learner |
 | Add `course_map` section | New (after welcome) | learner |
 | Add `completion` section | New (end of learner content) | learner |
-| Add YAML front matter | Top | authoring |
+| Add front-matter schema comment | Top | governance |
 | Convert instructions to HTML comments | All | governance |
 | Add global rules | Top | governance |
 | Add output caps | §2.1, §2.2, §5.3 | governance |
@@ -236,7 +237,7 @@ These changes make the templates publishable as web pages.
 | Add `next_session`/`previous_session` pointers | §5 | learner |
 | Add `start_here`/`end_of_unit` pointers | §1 | learner |
 | Convert "Previous/Following unit" to URL pointers | §3 | learner |
-| Add YAML front matter | Top | authoring |
+| Add front-matter schema comment | Top | governance |
 | Convert instructions to HTML comments | All | governance |
 | Add global rules | Top | governance |
 | Add output caps | §2.1, §2.2 | governance |
@@ -251,7 +252,7 @@ These changes make the templates publishable as web pages.
 | Add `sequence_position` field | §1 | learner |
 | Convert safety table to admonition | §5 | learner |
 | Convert equipment table (6 cols) | §4 | learner |
-| Add YAML front matter | Top | authoring |
+| Add front-matter schema comment | Top | governance |
 | Convert instructions to HTML comments | All | governance |
 | Add global rules | Top | governance |
 | Add output caps | §2, §3 | governance |
@@ -266,7 +267,7 @@ These changes make the templates publishable as web pages.
 | Add `sequence_position` field | §1 | learner |
 | Specify default rubric bands (4) | §11.2 | governance |
 | Convert rubric table (7 cols) | §11.2 | learner |
-| Add YAML front matter | Top | authoring |
+| Add front-matter schema comment | Top | governance |
 | Convert instructions to HTML comments | All | governance |
 | Add global rules | Top | governance |
 | Add output caps | §2, §3 | governance |
@@ -282,7 +283,7 @@ These changes make the templates publishable as web pages.
 | Specify default rubric bands (4) | §5.2 | governance |
 | Convert answer key to admonition | §6.1 | learner |
 | Convert rubric table (7 cols) | §5.2 | learner |
-| Add YAML front matter | Top | authoring |
+| Add front-matter schema comment | Top | governance |
 | Convert instructions to HTML comments | All | governance |
 | Add global rules | Top | governance |
 | Add output caps | §3.1, §3.2 | governance |
@@ -305,12 +306,12 @@ Follow this order. Each step depends on the previous.
 | 7 | Update course-generation standard to reference new template structure | Steps 2–6 | Low |
 | 8 | Regenerate one pilot course using new templates | Step 7 | High |
 | 9 | Review pilot against all three lenses | Step 8 | Medium |
+| 10 | Approve or iterate | Step 9 | Decision |
 
 ### Pilot course specification (Step 8)
 
 - **Course:** `CPE-101` (Digital Logic). Entry-level, no prerequisites, exercises every template type (sessions, assessments, a laboratory, and a project).
 - **Pass criteria:** (a) the welcome page renders and loads; (b) the Start button navigates to session 1; (c) every session has a Next button that resolves to the correct next page; (d) the course map and per-unit session counts agree; (e) every assessment has a `sequence_position` that resolves; (f) the completion page appears after the final assessment; (g) no authoring metadata appears on any learner-facing page.
-| 10 | Approve or iterate | Step 9 | Decision |
 
 ---
 
@@ -374,14 +375,16 @@ Everything else is refinement on top of those two.
 
 ## 13. Migration strategy for existing course packages
 
-If any courses were approved under v1.0.0 templates (check the repository), state how they are handled:
+If any courses were approved under v1.0.0 templates (check the repository), state how they are handled.
+
+**Current state as of 2026-12-05:** The check has not been performed. The migration strategy is dormant until a v1.0.0 course package exists.
 
 - **Retained under v1.0.0:** Existing approved packages keep their v1.0.0 label and are not re-authored. They are not re-rendered under the new template structure.
 - **New courses use v2.0.0:** All courses commissioned after the restructure use v2.0.0 templates exclusively.
 - **No incremental migration:** Packages are not partially migrated. A course is either v1.0.0 or v2.0.0, never a mix.
 - **Version label on every package:** Every course package's front matter declares its template version. Reviewers check this before any other field.
 
-The generation standard is updated to reference v2.0.0 templates only. v1.0.0 templates remain in the repository for historical reference but are not used for new generation.
+The generation standard is updated in Step 7 (per §8 implementation order). v2.0.0 templates are not usable until Step 7 completes. v1.0.0 templates remain in the repository for historical reference but are not used for new generation.
 
 ## 14. Rollback procedure
 
@@ -402,3 +405,5 @@ This procedure ensures the restructure is reversible without data loss.
 - **Review method:** Walk through the pilot course as a learner: land on welcome, click Start, traverse every session and assessment, reach completion. Note every point where the path is unclear, a pointer is broken, or authoring metadata leaks onto a learner page.
 - **Review gate:** The pilot passes only when all seven pass criteria (Step 8) are met. A single failure returns the pilot to revision.
 - **Review output:** A short review note (1–2 pages) documenting what worked, what failed, and what needs iteration before the next course is generated.
+
+**Pass/fail determination:** The second reviewer's traversal verification (criteria b, c, e, f, g) must be independently recorded. The programme owner's review (criteria a, d) must be recorded. The pilot passes only if both records are complete and both show no failures. Either reviewer's failure returns the pilot to revision.
