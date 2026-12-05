@@ -1,7 +1,7 @@
 # Course specification planning baselines
 
 **Generation date:** 2026-12-05  
-**Status:** Draft course packages under generation; 45 catalogue course baselines exist. Stage 6 is complete for 21 courses; Stage 7 is confirmed complete for ten courses. No course is approved or active.
+**Status:** Draft course packages under generation; 45 catalogue course baselines exist. Stage 6 is complete for 22 courses; Stage 7 is confirmed complete for eleven courses. No course is approved or active.
 
 ## 1. Scope and generation boundary
 
@@ -11,9 +11,9 @@ This directory contains one course-specific planning baseline for every course i
 
 **Stage 6 complete for twenty courses:** MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201, CSC-202, EEE-201, CPE-201 and SYS-201 have thirty-one unit records and two hundred and fifty-one fully specified sessions. Six simulation-only laboratory records, thirteen additional virtual/computational laboratory records and two bounded design activity records are present. Five courses remain `developing`; MTH-102, MTH-103, PHY-101, CSC-101, CPE-101, MTH-201, MTH-202, MTH-203, PHY-201, PHY-202, CSC-201, CSC-202, EEE-201, CPE-201 and SYS-201 remain `planned` pending explicit owner approval of a lifecycle transition.
 
-**Stage 7 complete for MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, CPE-201 and SYS-201:** thirty-two assessment instruments are registered as complete across nine courses. HUM-104 is now the tenth Stage 7-complete course, with three additional instruments; the confirmed total is 35 instruments across ten courses. Stage 7 remains outstanding for 35 courses. No course is approved or active.
+**Stage 7 complete for MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, CPE-201, SYS-201, HUM-104 and HUM-201:** 38 assessment instruments are registered as complete across eleven courses. Stage 7 remains outstanding for 34 courses. No course is approved or active.
 
-Ten courses are `developing`; eleven courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The Stage 7-complete courses are MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, CPE-201, SYS-201 and HUM-104. The remaining 25 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
+Eleven courses are `developing`; eleven courses have Stage 6 materials but remain `planned` pending owner approval of a lifecycle transition. The Stage 7-complete courses are MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, CPE-201, SYS-201, HUM-104 and HUM-201. The remaining 25 baselines remain planned. No course is approved or active. No internal credits or workload hours are assigned pending activity inventories. Resource verification is recorded in completed packages; remaining resources are not yet verified.
 
 ## 2. Source authority snapshot
 
@@ -42,7 +42,7 @@ The approved catalogue and knowledge architecture govern identity and mapped con
 | Simulation-only laboratory records | 6 |
 | Additional virtual/computational laboratory records | 13 |
 | Bounded design activity records | 2 |
-| Stage 7 assessment instruments completed | 35 (MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, CPE-201, SYS-201, HUM-104) |
+| Stage 7 assessment instruments completed | 38 (MTH-101, DES-101, HUM-101, HUM-102, HUM-103, MTH-102, MTH-103, CPE-201, SYS-201, HUM-104, HUM-201) |
 | Formal Stage 8 audits completed | 0 |
 | Courses approved | 0 |
 | Courses active | 0 |
